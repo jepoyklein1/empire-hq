@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "throughWeek": 11,
- "current": "sunday",
+ "throughWeek": 12,
+ "current": "tuesday",
  "order": [
   "sunday",
   "thursday",
@@ -13,36 +13,36 @@
    "team": "Sheev",
    "mgr": "HollywoodJK",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pf": 1604.36,
-   "pa": 1566.36,
-   "max": 1793.08,
-   "streak": "3W"
+   "pf": 1692.98,
+   "pa": 1665.02,
+   "max": 1898.18,
+   "streak": "1L"
   },
   {
    "id": 2,
    "team": "God Bless Vodka",
    "mgr": "GodBlessVodka",
-   "w": 2,
+   "w": 3,
    "l": 9,
    "t": 0,
-   "pf": 1207.94,
-   "pa": 1613.42,
-   "max": 1462.76,
-   "streak": "4L"
+   "pf": 1343.18,
+   "pa": 1717.84,
+   "max": 1600.1,
+   "streak": "1W"
   },
   {
    "id": 3,
    "team": "Send Nudes",
    "mgr": "RandleSavage",
    "w": 8,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "pf": 1902.04,
-   "pa": 1477.54,
-   "max": 2004.7,
-   "streak": "1L",
+   "pf": 2041.12,
+   "pa": 1657.48,
+   "max": 2175.06,
+   "streak": "2L",
    "champ": true
   },
   {
@@ -50,108 +50,108 @@
    "team": "ClutchJuice",
    "mgr": "ClutchJuice",
    "w": 3,
-   "l": 8,
+   "l": 9,
    "t": 0,
-   "pf": 942.68,
-   "pa": 1428.56,
-   "max": 985.02,
-   "streak": "4L"
+   "pf": 1047.1,
+   "pa": 1563.8,
+   "max": 1089.44,
+   "streak": "5L"
   },
   {
    "id": 5,
    "team": "brimley",
    "mgr": "brimley",
    "w": 8,
-   "l": 3,
+   "l": 4,
    "t": 0,
-   "pf": 1740.94,
-   "pa": 1617.88,
-   "max": 1917.3,
-   "streak": "7W"
+   "pf": 1878.38,
+   "pa": 1806.16,
+   "max": 2080.36,
+   "streak": "1L"
   },
   {
    "id": 6,
    "team": "Panic Trade Project",
    "mgr": "bhegg97",
    "w": 4,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pf": 985.66,
-   "pa": 1463.46,
-   "max": 1115.56,
-   "streak": "4L"
+   "pf": 1136.1,
+   "pa": 1637.34,
+   "max": 1292.2,
+   "streak": "5L"
   },
   {
    "id": 7,
    "team": "#StopAsianHate",
    "mgr": "MasturBasian",
-   "w": 6,
+   "w": 7,
    "l": 5,
    "t": 0,
-   "pf": 1602.48,
-   "pa": 1460.48,
-   "max": 1834.9,
-   "streak": "3W"
+   "pf": 1782.42,
+   "pa": 1599.56,
+   "max": 2033.04,
+   "streak": "4W"
   },
   {
    "id": 8,
    "team": "Bijan Your Face 🍆💦",
    "mgr": "BlackSheepFF",
-   "w": 10,
+   "w": 11,
    "l": 1,
    "t": 0,
-   "pf": 1991.68,
-   "pa": 1358.26,
-   "max": 2182.8,
-   "streak": "1W"
+   "pf": 2179.96,
+   "pa": 1495.7,
+   "max": 2389.36,
+   "streak": "2W"
   },
   {
    "id": 9,
    "team": "Very Naughty Boys",
    "mgr": "poulbri",
-   "w": 0,
+   "w": 1,
    "l": 11,
    "t": 0,
-   "pf": 1079.06,
-   "pa": 1478.06,
-   "max": 1208.64,
-   "streak": "11L"
+   "pf": 1177.72,
+   "pa": 1566.68,
+   "max": 1315.7,
+   "streak": "1W"
   },
   {
    "id": 10,
    "team": "Stroke The Post",
    "mgr": "RhinosFF",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "t": 0,
-   "pf": 1779.99,
-   "pa": 1333.26,
-   "max": 1998.58,
-   "streak": "4W"
+   "pf": 1975.2,
+   "pa": 1395.72,
+   "max": 2220.48,
+   "streak": "5W"
   },
   {
    "id": 11,
    "team": "Ben Football Team",
    "mgr": "BenFootballTeam",
-   "w": 8,
+   "w": 9,
    "l": 3,
    "t": 0,
-   "pf": 1406.14,
-   "pa": 1373.2,
-   "max": 1561.0,
-   "streak": "2W"
+   "pf": 1580.02,
+   "pa": 1523.64,
+   "max": 1756.12,
+   "streak": "3W"
   },
   {
    "id": 12,
    "team": "Jackie aCHANe",
    "mgr": "Churboy323",
    "w": 5,
-   "l": 6,
+   "l": 7,
    "t": 0,
-   "pf": 1169.96,
-   "pa": 1242.46,
-   "max": 1424.98,
-   "streak": "3L"
+   "pf": 1232.42,
+   "pa": 1437.66,
+   "max": 1513.74,
+   "streak": "4L"
   }
  ],
  "weekly": {
@@ -308,10 +308,161 @@
    "10": 161.84,
    "11": 143.62,
    "12": 92.12
+  },
+  "12": {
+   "1": 88.62,
+   "2": 135.24,
+   "3": 139.08,
+   "4": 104.42,
+   "5": 137.44,
+   "6": 150.44,
+   "7": 179.94,
+   "8": 188.28,
+   "9": 98.66,
+   "10": 195.2,
+   "11": 173.88,
+   "12": 62.46
   }
  },
  "movesNote": "Weeks 11 and 12",
  "moves": [
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 7,
+     "adds": [],
+     "drops": [
+      "DJ Giddens"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 7,
+     "adds": [],
+     "drops": [
+      "Deshaun Watson"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 5,
+     "adds": [
+      "Darren Waller"
+     ],
+     "drops": [
+      "MarShawn Lloyd"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 4,
+     "adds": [
+      "Trevor Etienne"
+     ],
+     "drops": [
+      "Jordan Watkins"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 10,
+     "adds": [
+      "Josh Johnson"
+     ],
+     "drops": [
+      "Tyreek Hill"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 7,
+     "adds": [
+      "DJ Giddens"
+     ],
+     "drops": [],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 1,
+     "adds": [
+      "DJ Uiagalelei"
+     ],
+     "drops": [
+      "Max Hurleman"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 11,
+     "adds": [
+      "Michael Mayer"
+     ],
+     "drops": [],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "waiver",
+   "leg": 12,
+   "sides": [
+    {
+     "team": 2,
+     "adds": [
+      "Josh Cameron"
+     ],
+     "drops": [
+      "Dohnte Meyers"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 71
+  },
   {
    "type": "free_agent",
    "leg": 12,
@@ -1563,135 +1714,135 @@
   "tuesday": {
    "key": "tuesday",
    "label": "Tuesday Edition",
-   "week": 11,
-   "published": "Tue, Nov 24, 2026 · final scores added Nov 25",
+   "week": 12,
+   "published": "Tue, Dec 1, 2026",
    "scoreboard": {
     "mode": "final",
-    "label": "Week 11",
+    "label": "Week 12",
     "sublabel": "Final",
     "games": [
      {
+      "a": 1,
+      "b": 9,
+      "aPts": 88.62,
+      "bPts": 98.66,
+      "status": "Final"
+     },
+     {
       "a": 3,
-      "b": 11,
-      "aPts": 141.1,
-      "bPts": 143.62,
+      "b": 7,
+      "aPts": 139.08,
+      "bPts": 179.94,
       "status": "Final"
      },
      {
       "a": 10,
-      "b": 4,
-      "aPts": 161.84,
-      "bPts": 46.4,
+      "b": 12,
+      "aPts": 195.2,
+      "bPts": 62.46,
+      "status": "Final"
+     },
+     {
+      "a": 6,
+      "b": 11,
+      "aPts": 150.44,
+      "bPts": 173.88,
       "status": "Final"
      },
      {
       "a": 5,
-      "b": 2,
-      "aPts": 151.58,
-      "bPts": 135.36,
+      "b": 8,
+      "aPts": 137.44,
+      "bPts": 188.28,
       "status": "Final"
      },
      {
-      "a": 1,
-      "b": 9,
-      "aPts": 146.66,
-      "bPts": 126.32,
-      "status": "Final"
-     },
-     {
-      "a": 7,
-      "b": 12,
-      "aPts": 111.56,
-      "bPts": 92.12,
-      "status": "Final"
-     },
-     {
-      "a": 8,
-      "b": 6,
-      "aPts": 142.86,
-      "bPts": 56.74,
+      "a": 2,
+      "b": 4,
+      "aPts": 135.24,
+      "bPts": 104.42,
       "status": "Final"
      }
     ]
    },
    "lead": {
-    "flag": "Front page · Tuesday Edition · Week 11",
-    "headline": "The Champ Benched the Win",
-    "deck": "Ben Football Team beat Send Nudes 143.62 to 141.10 while Baker Mayfield's 19.08 points sat on the defending champion's bench, and the race for the last playoff spots just got very crowded."
+    "flag": "Front page · Tuesday Edition · Week 12",
+    "headline": "Winless No More: Naughty Boys Stun the Commish",
+    "deck": "Very Naughty Boys beat Sheev 98.66 to 88.62 for their first win of the season, Stroke The Post posted a week-high 195.20, and Jahmyr Gibbs scored 48.2, the best game by any starter this year, in a 40-point Send Nudes loss."
    },
    "stories": [
     {
      "writer": "Margaret Lee",
      "role": "Matchup Recaps",
-     "kicker": "Week 11 recap",
+     "kicker": "Week 12 recap",
      "avatar": "margaret",
      "color": "blue",
      "serif": true,
-     "headline": "Six Games, One Lineup Decision That Swung the Standings",
-     "intro": [
-      "Week 11 had two blowouts over 85 points, one game decided by less than a field goal, and a playoff picture that now has four teams tied at 8-3 behind Bijan Your Face. Here is how every game was won and lost, with three regular-season weeks left before the playoffs start in Week 15."
-     ],
+     "headline": "A First Win, a Record Game Wasted, and a Bye Race",
      "paragraphs": [],
+     "intro": [
+      "Week 12 gave us the season's best individual game, a winless team's first win, and a seven-game streak snapped. With two regular-season weeks left before the playoffs start in Week 15, the field is nearly set: five teams have eight or more wins, and Jackie aCHANe, the closest team outside the top six at 5-7, can win seven at most. Those five are in. #StopAsianHate, at 7-5, needs one more win or one Jackie loss to join them. Here is how every game was won and lost."
+     ],
      "sections": [
-      {
-       "a": 3,
-       "b": 11,
-       "tag": "Game of the week",
-       "p": [
-        "Ben Football Team won 143.62 to 141.10, and Send Nudes will be looking at this lineup for a while. Kirk Cousins started at quarterback and scored 8.4. Baker Mayfield scored 19.08 on the bench, and Aaron Rodgers added 15.98 there too. Start Mayfield over Cousins and Send Nudes wins by about eight.",
-        "Everything else went to plan for the champ: Jahmyr Gibbs scored 27.8, Mike Evans 22.9, Joe Burrow 19.9 and Derrick Henry 19.1. Ja'Marr Chase managed only 8.1 and Tyler Warren 3.2. Ben won with balance: Chuba Hubbard 26.0, Patrick Mahomes 24.96, Emmett Johnson 24.3 and Jared Goff 20.36. DK Metcalf's 1.2 nearly gave it back."
-       ],
-       "note": "Both teams are now 8-3. Jeff Longwood called this one as his Upset of the Week, with Ben as a 15-point underdog."
-      },
-      {
-       "a": 10,
-       "b": 4,
-       "tag": "Week's high and low",
-       "p": [
-        "Stroke The Post scored 161.84, the most of anyone this week, and ClutchJuice scored 46.40, the least. The 115.44-point margin was the week's widest.",
-        "Stroke's damage came everywhere: CeeDee Lamb 30.2, Travis Kelce 25.4, Javonte Williams 24.1, Chris Olave 19.2 and James Cook 17.2. ClutchJuice played without Drake Maye, who is out with an ankle injury, and Anthony Richardson scored 0.2 in his place. Isaiah Davis added zero."
-       ],
-       "note": "Stroke has won four straight and sits at 8-3. ClutchJuice is 3-8, and every loss improves its own 2027 first."
-      },
-      {
-       "a": 5,
-       "b": 2,
-       "tag": "Streak watch",
-       "p": [
-        "brimley beat God Bless Vodka 151.58 to 135.36 for its seventh straight win. Remember when brimley was 1-2 and facing the toughest schedule in the league? It's 8-3 now.",
-        "DJ Moore led brimley with 23.1, Bucky Irving added 19.0 and Malik Nabers 18.5, and Ted Hurst III scored 22.6 on the bench without costing anything. Vodka got 22.44 from Justin Herbert, 22.22 from Cam Ward and 19.3 from Jameson Williams, but started Tyler Allgeier (2.3) while Xavier Worthy scored 11.8 on the bench. That swap alone wasn't enough to close a 16-point gap."
-       ],
-       "note": "Vodka has lost four straight and is 2-9."
-      },
       {
        "a": 1,
        "b": 9,
-       "tag": "Sunday",
+       "tag": "Finally",
        "p": [
-        "Sheev won 146.66 to 126.32 for a third straight win, and the George Pickens trade paid off immediately: Pickens scored 23.8 in his first week. Brock Purdy added 22.2, Tetairoa McMillan 19.1, Breece Hall 19.0 and Parker Washington 18.3.",
-        "Very Naughty Boys had the week's biggest running back game, Jonah Coleman's 34.9, plus 22.8 from Jack Bech and 21.2 from Antonio Williams. But J.K. Dobbins started and scored zero, and rookie Fernando Mendoza scored 23.88 on the bench while J.J. McCarthy started and scored 14.22."
+        "Very Naughty Boys are 1-11, and nobody in that clubhouse will ever apologize for the 1. They beat Sheev 98.66 to 88.62 without anything spectacular: Sam Darnold scored 17.04, Jacory Croskey-Merritt 15.7, Jonah Coleman 15.2 and J.J. McCarthy 13.62. Colston Loveland finished at -0.5 and is now listed out with a knee injury. This time the quarterback call went right: Fernando Mendoza scored 11.96 on the bench, less than McCarthy.",
+        "Sheev's 88.62 was its lowest score of the season, and the win was sitting on its bench. Brenton Strange scored 10.8 and Tank Dell 10.4 while Isaiah Likely (4.0) and Breece Hall (2.3) started. Make those two swaps and Sheev scores 103.52 and wins. Jayden Daniels managed 8.1, and George Pickens followed his 23.8-point debut with 11.7."
        ],
-       "note": "Very Naughty Boys is 0-11. Sheev is 4-7, two games out of sixth with three to play."
+       "note": "Sheev is 4-8 and can no longer reach seven wins, so the commissioner is out of the playoff race. Very Naughty Boys own Sheev's 2027 first, and that pick just got a little better."
       },
       {
-       "a": 7,
+       "a": 3,
+       "b": 7,
+       "tag": "Biggest upset",
+       "p": [
+        "#StopAsianHate scored 179.94, its best total of the season, and beat Send Nudes by 40.86 after Jeff Longwood had it as a 33.5-point underdog on Sunday. Rhamondre Stevenson scored 42.0 out of a flex spot, Blake Corum 28.5, Jaxon Smith-Njigba 26.8, C.J. Stroud 24.54 and Zay Flowers 22.0. Emeka Egbuka scored 20.4 on the bench and wasn't needed.",
+        "Jahmyr Gibbs scored 48.2, the best game by any starter in this league all season, and Send Nudes still lost by 40. The pass catchers disappeared: Ja'Marr Chase 2.5, Mike Evans 5.9, Mike Gesicki 2.1. For the second straight week Kirk Cousins (10.24) started while Baker Mayfield (16.92) sat, and Deebo Samuel Sr. (16.9) and Tyler Warren (12.3) were on the bench too. Send Nudes left 31.28 points there, the most of any team this week, but even its best possible lineup (170.36) loses this game."
+       ],
+       "note": "#StopAsianHate has won four straight and is 7-5. Send Nudes has lost two straight and is 8-4, but its playoff spot is already clinched."
+      },
+      {
+       "a": 10,
        "b": 12,
-       "tag": "Sixth seed on the line",
+       "tag": "Week's high and low",
        "p": [
-        "This was the game with the most at stake, and #StopAsianHate won it 111.56 to 92.12. Jackie aCHANe led 25.46 to 21.46 after Thursday night. Sunday belonged to #StopAsianHate: Ladd McConkey scored 20.7 and Zay Flowers 16.4 to go with C.J. Stroud's 21.46.",
-        "Jackie's lineup did the rest of the damage. Courtland Sutton started and scored zero, while Kayshon Boutte put up 12.0 on the bench. Justice Hill (17.6) and Bryce Young (16.96) were the only Jackie starters above 16."
+        "Stroke The Post scored 195.20, the most of anyone this week, and beat Jackie aCHANe by 132.74, the third-widest margin of the season. Javonte Williams scored 33.3, Jonathan Taylor 32.9, Caleb Williams 25.3, CeeDee Lamb 20.4, Chris Olave 19.9 and James Cook III 19.5. The frightening part is what didn't count: D'Andre Swift scored 29.2 on the bench, and Matthew Stafford started at superflex for 4.6 while Michael Penix Jr. scored 9.7 on the bench.",
+        "Jackie scored 62.46, the week's low. Bryce Young (20.16) and Justice Hill (14.5) were the only starters in double figures. Kyler Murray, Daniel Jones and Malik Willis combined for zero, so Tai Felton filled the superflex spot and scored 1.1. Ashton Dulin added zero and Courtland Sutton 1.4, while Cade Otton (11.0) and Elic Ayomanor (10.8) sat."
        ],
-       "note": "#StopAsianHate is 6-5 and holds the sixth seed alone. Jackie drops to 5-6, one game back."
+       "note": "Stroke has won five straight and is 9-3. Jackie has lost four straight at 5-7 and needs to win out while #StopAsianHate loses out just to force a tiebreaker for the sixth seed."
       },
       {
-       "a": 8,
-       "b": 6,
-       "tag": "Mismatch",
+       "a": 6,
+       "b": 11,
+       "tag": "Jeff's upset hits",
        "p": [
-        "Bijan Your Face won 142.86 to 56.74. Dak Prescott scored 35.9 at superflex, the best individual game in the league this week, and Ashton Jeanty added 27.9.",
-        "Panic Trade Project had little to work with. Joe Milton started at quarterback and scored 6.34, Kyle Monangai 1.8, Devin Singletary 2.0 and Ja'Kobi Lane zero. Carnell Tate's 13.8 led the team."
+        "Ben Football Team won 173.88 to 150.44, and Jeff Longwood's Upset of the Week cashed on Ben for the second straight Sunday. Chuba Hubbard scored 44.0 out of the flex, Chris Rodriguez Jr. 21.8, Emmett Johnson 19.6, Ollie Gordon II 18.3 and Jared Goff 16.82. Jaylen Waddle scored 10.3 in his first week with Ben. Patrick Mahomes managed 7.16, and Michael Mayer, picked up in free agency Sunday morning, scored 18.3 on the bench.",
+        "Panic Trade Project scored a season-high 150.44 and lost anyway. Joe Milton scored 31.74, Jalen Coker 28.2, Rome Odunze 26.7 and Carnell Tate 22.1, with Makai Lemon at superflex for 16.1. But Keon Coleman and Ja'Kobi Lane both started and scored zero, while Marvin Harrison Jr. put up 16.3 on the bench. Panic's best possible lineup scored 176.64, enough to win."
        ],
-       "note": "Bijan is 10-1 and has clinched a playoff spot: only four other teams can still reach 10 wins. Panic has lost four straight."
+       "note": "Ben has won three straight and is 9-3. Panic has lost five straight and is eliminated at 4-8."
+      },
+      {
+       "a": 5,
+       "b": 8,
+       "tag": "Streak snapped",
+       "p": [
+        "Bijan Your Face won 188.28 to 137.44 and ended brimley's seven-game winning streak. DeVonta Smith scored 43.0, Dak Prescott 26.54, Bijan Robinson 26.3, Amon-Ra St. Brown 21.6 and Christian McCaffrey 19.1. T.J. Hockenson, who came over from Ben with a 2028 second for Waddle, scored 18.3 in his Bijan debut. The only quiet spot was Josh Allen, 5.54 at superflex.",
+        "brimley never got going. Saquon Barkley scored 0.7 and is now listed questionable with a neck injury, DJ Moore scored 3.5 and Jordan Love 10.62. Bucky Irving (29.7) and Trey McBride (18.7) did their part. Jacoby Brissett scored 14.44 on the bench, more than Love, and Stefon Diggs (13.6), Mack Hollins (12.2) and Travis Etienne Jr. (11.9) sat too. brimley left 25.62 on the bench, and its best lineup still loses by about 25."
+       ],
+       "note": "Bijan is 11-1 and has clinched a top-two seed. brimley falls to 8-4 with its playoff spot clinched."
+      },
+      {
+       "a": 2,
+       "b": 4,
+       "tag": "Toilet bowl",
+       "p": [
+        "God Bless Vodka beat ClutchJuice 135.24 to 104.42 and snapped a four-game losing streak. Cam Ward scored 24.42, Omarion Hampton 19.9, Tyler Allgeier 16.6, Nico Collins 16.2 and Jameson Williams 14.0. Josh Cameron, claimed Friday for $71, the biggest FAAB bid of the season, scored 10.8 in his first start.",
+        "ClutchJuice set the only perfect lineup of the week: nothing on its bench outscored a starter. Malachi Fields scored 24.0, Anthony Richardson Sr. 18.42 and Mac Jones 17.8, but Isaiah Davis scored zero for the second straight week and Kyle Pitts Sr. managed 4.9."
+       ],
+       "note": "ClutchJuice has lost five straight and is 3-9. Vodka moves to 3-9 as well, and its win does Bijan no favors: Bijan owns Vodka's 2027 first."
       }
      ]
     },
@@ -1701,14 +1852,14 @@
      "kicker": "Hot takes",
      "avatar": "kenny",
      "color": "red",
-     "headline": "Ben Is 8-3 and I Still Don't Believe It",
+     "headline": "Ben Is 9-3 and the Luck Meter Is Smoking",
      "paragraphs": [
-      "Ben Football Team is 8-3. Ben Football Team's all-play record says it's a 5-6 team. That's a luck factor of +2.82, the biggest in the league by almost a full win. Ben isn't good. Ben is a guy who keeps hitting on 17 and drawing a four. Enjoy it, Ben. The house always collects.",
-      "Meanwhile the commissioner, Sheev, is 4-7 with an all-play record of nearly 7-4. That's -2.73 in luck, the worst in the league, on the fifth-most points scored. Somebody check whether the commish is getting reverse-rigged by his own league settings.",
-      "Send Nudes lost by 2.52 points with 19.08 sitting on the bench. I want that lineup framed and hung in the league office. Right next to it: Very Naughty Boys starting J.K. Dobbins for a zero.",
-      "Jeff Longwood went 6 for 6 on Sunday, including Ben as his Upset of the Week. Six for six. I've been doing this for years and I've never gone 6 for 6 on anything, including a grocery list.",
-      "brimley has won seven straight. Nobody is talking about brimley. Everybody should be talking about brimley. It's 8-3 with the fourth-best all-play mark in the league, and unlike Ben, it actually earned it.",
-      "And Very Naughty Boys is 0-11, which, honestly, is going great. It owns its own 2027 first and Sheev's. Lose out, collect two premium picks, laugh at all of us in 2028."
+      "Ben Football Team is 9-3. Ben Football Team is seventh in the league in points scored, behind a 4-8 Sheev. Ben's all-play record says it's a 6-6 team, and its luck number is now +3.09, the biggest in the league by more than a full win. I said last week the house always collects. The house is apparently on vacation. Fine. Ben plays Stroke The Post on Sunday for the inside track to the second bye, and Stroke just scored 195.20 with 29.2 points of D'Andre Swift on the bench. Ben, the bill is coming.",
+      "Very Naughty Boys won a football game. Write it down. And they did it against the commissioner, who posted 88.62, his lowest score of the year, with Brenton Strange and Tank Dell scoring 21.2 combined on his bench. The best part? Very Naughty Boys own Sheev's 2027 first. They beat Sheev and improved Sheev's pick in the same afternoon. That's not a win, that's a two-for-one coupon.",
+      "Jahmyr Gibbs scored 48.2 points, the best game by any starter in this league all season, and Send Nudes lost by 40. Also, for the second week in a row, Kirk Cousins started over Baker Mayfield. Week 11: Cousins 8.4, Mayfield 19.08. Week 12: Cousins 10.24, Mayfield 16.92. That's 17.36 points in two weeks left at one position. At some point it's not a lineup decision, it's a relationship.",
+      "God Bless Vodka bid $71 on Josh Cameron. The next-highest bid in that waiver run was $5. Vodka didn't outbid the league, it outbid the league by $66, for the guy #StopAsianHate dropped. Cameron scored 10.8, which works out to $6.57 a point. Vodka won, so I'll allow it. Bijan, which owns Vodka's 2027 first, will not.",
+      "Jeff Longwood went 4-2 on Sunday, and the upset hit again: Ben over Panic. That's 10-2 over the last two weeks. The two misses were Send Nudes and Sheev, which means Jeff, like the rest of us, did not see a Very Naughty Boys win coming. Nobody did. Their own manager probably set the lineup expecting to lose.",
+      "And #StopAsianHate is the team nobody wants in Week 15. Four straight wins, a season-high 179.94, and Emeka Egbuka's 20.4 points on the bench as a spare. It's 7-5, one win from clinching, with brimley up next. Mark it down: the six seed wins a playoff game."
      ]
     }
    ],
