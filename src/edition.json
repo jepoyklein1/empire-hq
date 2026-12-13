@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "throughWeek": 13,
- "current": "thursday",
+ "current": "sunday",
  "order": [
   "sunday",
   "thursday",
@@ -345,6 +345,131 @@
    "leg": 14,
    "sides": [
     {
+     "team": 9,
+     "adds": [],
+     "drops": [
+      "Jahan Dotson"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 9,
+     "adds": [],
+     "drops": [
+      "Austin Ekeler"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "free_agent",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 9,
+     "adds": [],
+     "drops": [
+      "Dawson Knox"
+     ],
+     "picks": []
+    }
+   ]
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 4,
+     "adds": [
+      "Will Shipley"
+     ],
+     "drops": [
+      "Trevor Etienne"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 4,
+     "adds": [
+      "Keon Coleman"
+     ],
+     "drops": [
+      "Mac Jones"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 4,
+     "adds": [
+      "Quentin Johnston"
+     ],
+     "drops": [
+      "Jaydn Ott"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 10,
+     "adds": [
+      "Michael Pittman Jr."
+     ],
+     "drops": [],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 7,
+     "adds": [
+      "Pat Freiermuth"
+     ],
+     "drops": [
+      "Devin Singletary"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "free_agent",
+   "leg": 14,
+   "sides": [
+    {
      "team": 7,
      "adds": [],
      "drops": [
@@ -353,6 +478,40 @@
      "picks": []
     }
    ]
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 3,
+     "adds": [
+      "Kayshon Boutte"
+     ],
+     "drops": [
+      "AJ Barner"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 2
+  },
+  {
+   "type": "waiver",
+   "leg": 14,
+   "sides": [
+    {
+     "team": 3,
+     "adds": [
+      "Jaylen Wright"
+     ],
+     "drops": [
+      "Sam Roush"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 3
   },
   {
    "type": "waiver",
@@ -710,249 +869,217 @@
     }
    ],
    "bid": 3
-  },
-  {
-   "type": "waiver",
-   "leg": 12,
-   "sides": [
-    {
-     "team": 8,
-     "adds": [
-      "Chig Okonkwo"
-     ],
-     "drops": [
-      "Mark Andrews"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 9
-  },
-  {
-   "type": "waiver",
-   "leg": 12,
-   "sides": [
-    {
-     "team": 6,
-     "adds": [
-      "Kaleb Johnson"
-     ],
-     "drops": [],
-     "picks": []
-    }
-   ],
-   "bid": 0
   }
  ],
  "editions": {
   "sunday": {
    "key": "sunday",
    "label": "Sunday Edition",
-   "week": 13,
-   "published": "Sun, Dec 6, 2026",
+   "week": 14,
+   "published": "Sun, Dec 13, 2026",
    "scoreboard": {
     "mode": "live",
-    "label": "Week 13",
+    "label": "Week 14",
     "sublabel": "Thursday final",
     "games": [
      {
-      "a": 6,
-      "b": 12,
+      "a": 1,
+      "b": 2,
       "aPts": 0,
       "bPts": 0,
-      "aProj": 96.4,
-      "bProj": 81.1,
+      "aProj": 129.5,
+      "bProj": 123.5,
       "status": "Upset of the week"
      },
      {
-      "a": 10,
-      "b": 11,
-      "aPts": 16.64,
-      "bPts": 21.2,
-      "aProj": 142.4,
-      "bProj": 118.9,
+      "a": 3,
+      "b": 5,
+      "aPts": 16.24,
+      "bPts": 15.3,
+      "aProj": 137.6,
+      "bProj": 149.1,
       "status": "Game of the week"
      },
      {
-      "a": 1,
-      "b": 4,
-      "aPts": 0,
-      "bPts": 0,
-      "aProj": 142.7,
-      "bProj": 63.4,
+      "a": 6,
+      "b": 10,
+      "aPts": 0.0,
+      "bPts": 11.0,
+      "aProj": 96.9,
+      "bProj": 147.2,
       "status": "Lock of the week"
      },
      {
-      "a": 2,
+      "a": 4,
       "b": 9,
-      "aPts": 16.6,
-      "bPts": 0,
-      "aProj": 133.8,
-      "bProj": 113.5,
+      "aPts": 4.82,
+      "bPts": 18.1,
+      "aProj": 74.8,
+      "bProj": 107.5,
       "status": "Toilet bowl"
      },
      {
-      "a": 3,
+      "a": 7,
       "b": 8,
-      "aPts": 8.8,
+      "aPts": 0,
       "bPts": 0,
-      "aProj": 136.5,
-      "bProj": 164.3,
+      "aProj": 154.7,
+      "bProj": 170.0,
       "status": "Sunday"
      },
      {
-      "a": 5,
-      "b": 7,
+      "a": 11,
+      "b": 12,
       "aPts": 0,
-      "bPts": 41.2,
-      "aProj": 161.3,
-      "bProj": 144.3,
+      "bPts": 0.0,
+      "aProj": 123.4,
+      "bProj": 83.5,
       "status": "Sunday"
      }
     ]
    },
    "lead": {
     "flag": "Front page · Sunday Edition · Game day",
-    "headline": "Two 9-3 Teams Fight for a Bye",
-    "deck": "Chiefs 17, Rams 10 left #StopAsianHate with a league-high 41.2 banked, Stroke The Post lays 23.5 to Ben Football Team with a first-round bye at stake, and Jeff Longwood takes 5-7 Jackie aCHANe plus 15.3 over Panic Trade Project."
+    "headline": "Final Sunday: Stroke Plays for the Bye",
+    "deck": "Vikings 10, Patriots 9 left Very Naughty Boys with a league-high 18.1 banked, Stroke The Post lays 50.3 to Panic Trade Project with the second bye at stake, and Jeff Longwood takes God Bless Vodka plus 6.0 over Sheev."
    },
    "stories": [
     {
      "writer": "Jeff Longwood",
      "role": "Sunday Picks · Never Met a Parlay He Didn't Like",
-     "kicker": "Week 13 locks",
+     "kicker": "Week 14 locks",
      "avatar": "jeff",
      "color": "gold",
-     "headline": "Take Jackie Plus 15.3, Lay 79.3 With Sheev, and Pray for Purdy",
+     "headline": "Take Vodka Plus Six, Lay 50.3 With Stroke, and Watch Gibbs",
      "upset": {
-      "team": 12,
-      "over": 6,
-      "why": "Panic Trade Project is a 15.3-point favorite, the smallest line on the board, but its two quarterbacks, Joe Milton and Kedon Slovis, play against each other in Eagles-Cardinals, a 38.5 total with Arizona implied for 17.0, and Makai Lemon is in the same game. None of Panic's starters is in an offense implied for 25 or more. Jackie has three, and its starters average a 23.4 implied total to Panic's 20.3. Matthew Golden and Tucker Kraft stack Green Bay's 24.5 against a Saints team starting Spencer Rattler, David Montgomery and Woody Marks are Houston's entire backfield, and Courtland Sutton is on a 16.5-point favorite. The risks: Kimani Vidal is out and still in Jackie's lineup, and Golden is questionable."
+      "team": 2,
+      "over": 1,
+      "why": "Sheev is a 6.0-point favorite, the smallest line on the board, but God Bless Vodka owns both sides of Titans-Lions, the highest total of the week at 53.5: Cam Ward on a 9.5-point underdog that will be throwing all day, and Jameson Williams in Detroit's 31.5. Vodka has four starters in offenses implied for 25 or more to Sheev's three, and its starters average a 24.0 implied total to Sheev's 22.6. Sheev has four starters in offenses implied for 20.5 or less, worth 50.75 projected points: Jayden Daniels, Breece Hall, Harold Fannin Jr. and Isaiah Likely, who is in the Giants' 15.5 in Seattle. The risks: Justin Herbert and Omarion Hampton are both in the Chargers' 20.0, and Josh Cameron plays Monday night."
      },
      "intro": [
-      "Chiefs 17, Rams 10 on Thursday night, and it played like two guys arguing over a parking spot. Kenneth Walker III's 5-yard touchdown with 10:55 left won it, and Patrick Mahomes threw for 315 yards and two interceptions. Here's the bank. #StopAsianHate has 41.2, the most in the league: Walker 19.0 on 100 total yards and the score, Blake Corum 13.0 on 107 rushing yards, Rashee Rice 9.2. Ben Football Team has 21.2 (Mahomes 15.2, Emmett Johnson 6.0). Stroke The Post has 16.64 (Matthew Stafford 10.24, Travis Kelce 6.4 with the two-point catch). God Bless Vodka has 16.6 from Josh Downs' eight catches for 86 yards. Send Nudes has 8.8: Konata Mumpfield 6.3 and Kyren Williams 2.5 on four carries. ClutchJuice started Jaydn Ott, and Jaydn Ott isn't in the box score. Zero. The Rams' only touchdown went to Max Klare, who is on ClutchJuice's taxi squad. You can't make this up.",
-      "Same system as always. Every starter who hasn't played gets the Vegas implied total for his offense, built from the spread and the total, and the averages in the betting strip cover only the guys still to play. The lines come from Fox Sports (bet365), ESPN (DraftKings), SportsbookReview, CBS Sports and VegasInsider, dated Dec. 3 to 5. Every source has the same favorite in every game. Where they split, I went with the majority or split it: Lions -5 with 54.5, Bears -3 with 44.5, Commanders -3.5 with 43.0, Buccaneers -6.5 with 41.5. CBS's Saturday totals ran high in a few games (48.5 on Commanders-Titans), so I didn't chase them. Lineups are as of our data pull at 1:51 a.m. Central.",
-      "The board in one breath. Detroit is implied for 29.75 in the 54.5 shootout in Atlanta, the biggest number on the board. Seattle is 29.0 on Monday night, San Francisco and Denver 26.5, Buffalo 26.0 and Minnesota 25.5. That's the 25-plus club. The sewer: Miami at 10.0, because Denver is a 16.5-point favorite with a 36.5 total and Miami is starting Kyle McCord, who is on Sheev's bench. Arizona is 17.0 with Kedon Slovis starting, the Chargers and Patriots 17.5, Cleveland 17.75 with Shedeur Sanders expected to start, and Pittsburgh 18.0. Baltimore, Indianapolis, Las Vegas and the Jets are on bye. Texans-Steelers is Sunday night at 38.5, and Cowboys-Seahawks is Monday night."
+      "Vikings 10, Patriots 9 on Thursday night, and I've seen more offense at a church raffle. Jordan Mason's 3-yard touchdown in the third quarter was the only one in the building, Andy Borregales kicked three field goals for New England, and Jacob Thomas picked off Tommy DeVito with 47 seconds left to end it. Kirk Cousins went 24 of 38 for 266 yards with two interceptions, and he now has 14, the most in the league. Here's the bank. Very Naughty Boys have 18.1, the most in the league: Jordan Addison 10.0 and DeMario Douglas 8.1. Send Nudes has 16.24, Aaron Jones Sr. 9.7 and Cousins 6.54, and Jones also coughed up a high pitch late in the third. brimley has 15.3 from Justin Jefferson's seven catches for 83 yards. Stroke The Post has Mason's 11.0. ClutchJuice has 4.82 from DeVito, the guy who threw the game-ending pick. Eli Raridon (Panic Trade Project) and Tai Felton (Jackie aCHANe) put up zeros.",
+      "Same system as always. Every starter who hasn't played gets the Vegas implied total for his offense, built from the spread and the total, and the averages in the betting strip cover only the guys still to play. The lines come from CBS Sports (DraftKings, Dec. 10), SportsbookReview (bet365, Dec. 11) and VegasInsider's consensus (updated Dec. 12). All three have the same favorite in every game, so I took the middle number of the three. Where they split: Bears -16.5 with 40.5 (the range was 15.5 to 17.5, and 39.5 to 43.5 on the total), Seahawks -8.5 with 39.5, Lions -9.5 with 53.5, Broncos -3 with 42.5, and Jaguars-Steelers at 38.5. Lineups are as of our data pull at 1:51 a.m. Central.",
+      "The board in one breath. Detroit is implied for 31.5 against Tennessee in the 53.5 shootout, the biggest number on the board. Chicago is 28.5, Buffalo 26.5 on Sunday night in Green Bay, San Francisco 26.0, and Kansas City and Carolina 25.5. That's the 25-plus club. The sewer: Miami at 12.0, because Chicago lays 16.5 and Miami is starting Kyle McCord, who is on Sheev's bench. The Giants are 15.5 in Seattle, Pittsburgh 16.0 on Monday night in Jacksonville, and Atlanta 16.75 with Andy Dalton, who is on Stroke The Post's bench, in a 36.5 total, the lowest of the week. Arizona and Dallas are on bye. This is the last week of the regular season: Bijan Your Face 🍆💦 has the top seed, Stroke The Post needs one win for the second bye, and brimley and Send Nudes play each other for seeding."
      ],
      "sections": [
       {
-       "a": 6,
-       "b": 12,
+       "a": 1,
+       "b": 2,
        "tag": "Upset of the week",
        "upset": true,
-       "pick": 12,
-       "note": "Jackie aCHANe. Panic's two quarterbacks are on opposite sides of a 38.5 total, and Jackie has three starters in 25-plus offenses to Panic's none.",
-       "p": [
-        "Nobody played Thursday, so this one starts at zero. Panic Trade Project is 4-8, has lost five straight and is out of the playoff race. Jackie aCHANe is 5-7, has lost four straight and is alive only on paper: it needs to win twice and have #StopAsianHate lose twice just to tie at 7-7, and it has scored exactly 550 fewer points. Sleeper projects Panic 96.4, Jackie 81.1. That's Panic by 15.3 with a 177.5 total, the smallest line and the lowest total on the board. That's my upset of the week.",
-        "Here's why. Panic's two quarterbacks are playing each other. Joe Milton (15.14) is with Philadelphia and Kedon Slovis (12.97) starts for Arizona with Carson Beck out, in Eagles-Cardinals, a 38.5 total with Arizona implied for 17.0. Makai Lemon (7.85) is in the same game. That's three Panic starters in one rock fight, and Panic is projected for 35.96 of its 96.4 from that one game. The backs are worse: Kyle Monangai (6.83) and Jonathon Brooks (5.03), and Brooks is Chuba Hubbard's backup. Eli Raridon (5.36) is in New England's 17.5. Marvin Harrison Jr. (6.13) is questionable with a hamstring on Sunday night in a 38.5 total. Panic's starters average a 20.3 implied total and not one of them is in an offense implied for 25.",
-        "Jackie's starters average 23.4, and three are in 25-plus offenses. Matthew Golden (16.86) and Tucker Kraft (11.51) are a stack in Green Bay's 24.5 against a Saints team starting Spencer Rattler for the injured Tyler Shough. David Montgomery (9.2) and Woody Marks (7.1) are Houston's whole backfield, so Jackie doesn't care who gets the carries. Courtland Sutton (6.17) is on a 16.5-point favorite implied for 26.5. Ty Johnson (5.63) is in Buffalo's 26.0 as an 8.5-point favorite, and backups on 8.5-point favorites get the fourth quarter. Now the honest part: Kimani Vidal is out with the knee and still in Jackie's lineup, which is a zero, and Golden is questionable with an ankle. If Golden is inactive at 10:30, I'm buying a new watch. If he plays, Jackie plus 15.3 is the best number on this card."
-       ],
-       "book": {
-        "line": "Panic Trade Project -15.3",
-        "total": 177.5,
-        "envA": 20.3,
-        "envB": 23.4,
-        "hiA": 0,
-        "hiB": 3
-       }
-      },
-      {
-       "a": 10,
-       "b": 11,
-       "tag": "Game of the week",
-       "pick": 10,
-       "note": "Stroke The Post. Ben's luck has carried it all year, but luck doesn't cover 125.8 projected points from Stroke's last eight.",
-       "p": [
-        "Two 9-3 teams, and a first-round bye is the prize. Stroke The Post has won five straight and scores 164.6 a game, third in the league. Ben Football Team scores 131.7, seventh, and its luck factor of +3.09 is the best in the league. Ben leads 21.2 to 16.64 after Thursday: Mahomes 15.2 and Emmett Johnson 6.0 against Stafford 10.24 and Kelce 6.4. Sleeper projects Stroke 142.4, Ben 118.9. Stroke by 23.5, total 261.3.",
-        "Ben's eight left are projected for 97.70, and some are in great spots. Jared Goff (19.45) and Sam LaPorta (12.72) are stacked in Detroit's 29.75, the best number on the board. Cooper Kupp (8.07) gets Seattle's 29.0 on Monday night, and Jaylen Waddle (11.54) is in Denver's 26.5. Then the potholes. Ollie Gordon II (9.43) is a Dolphins back in a 10.0 offense getting 16.5 points; running backs on 16-point dogs are holding clipboards by the third quarter. Chris Rodriguez Jr. (12.78) starts again with Bhayshul Tuten out, but Jacksonville is a three-point underdog at 20.75. DK Metcalf (8.35) is in Pittsburgh's 18.0 on Sunday night. Chuba Hubbard (15.36) is in Carolina's 19.0.",
-        "Stroke's eight are projected for 125.81. James Cook III (18.56) is on a Bills team favored by 8.5 and implied for 26.0, and Jordan Mason (11.38) is in Minnesota's 25.5. Caleb Williams (17.44) and D'Andre Swift (14.97) are both in Chicago's 23.75. CeeDee Lamb (17.51) and Javonte Williams (14.16) are in Dallas' 22.5 in Seattle on Monday night. The risk is Drake London (17.89): Michael Penix Jr. is questionable with his back, Andy Dalton took the first-team reps Friday, and Penix sits on Stroke's own bench. Chris Olave (13.90) gets Rattler. Ben has been lucky all year, but it needs its eight to beat Stroke's eight by 23.5, and I'm not paying for that. Stroke The Post, lay it."
-       ],
-       "book": {
-        "line": "Stroke The Post -23.5",
-        "total": 261.3,
-        "envA": 23.5,
-        "envB": 22.8,
-        "hiA": 2,
-        "hiB": 4
-       }
-      },
-      {
-       "a": 1,
-       "b": 4,
-       "tag": "Lock of the week",
-       "pick": 1,
-       "note": "Sheev. Even with Mason Rudolph in for Purdy, Sheev projects 133.7, more than double ClutchJuice's 63.4.",
-       "p": [
-        "4-8 against 3-9, and both are out of the playoff race. ClutchJuice has lost five straight and scores 87.3 a game, last in the league. Its Thursday starter, Jaydn Ott, isn't in the box score, so ClutchJuice enters Sunday with 0.0. Sleeper projects Sheev 142.7, ClutchJuice 63.4. Sheev by 79.3, the biggest line on the board. I'd put my car on it if I still had a car.",
-        "The only plot twist is in San Francisco. Brock Purdy (20.52) is questionable for personal reasons. He didn't travel Friday, the Bay Area News Group reported Saturday that he was flying to Newark, and Pro Football Talk reported he would play, but the 49ers hadn't confirmed it Saturday night. If he sits, Mac Jones starts, and Mac Jones is on ClutchJuice's bench, questionable himself with an ankle. Inactives are about 10:30. Sheev's fallback is Mason Rudolph (11.59) on Sunday night. The rest of Sheev is fine: Jayden Daniels (19.63) in Washington's 23.25, Zach Charbonnet (16.38) in Seattle's 29.0 with Jadarian Price done for the season, Luther Burden III (14.85) in Chicago's 23.75, Isaiah Likely (14.16) in the Giants' 20.0, George Pickens (13.42) and Tetairoa McMillan (13.41). Quinshon Judkins (11.15) and Harold Fannin Jr. (10.52) get Shedeur Sanders at quarterback in Cleveland's 17.75.",
-        "ClutchJuice's nine left are projected for 63.38. Tommy DeVito (12.49) is in New England's 17.5 against Buffalo. Caleb Douglas (8.1) is in Miami's 10.0. Kyle Pitts Sr. (9.85) might be catching passes from Andy Dalton. Trevor Etienne is projected for 0.42 and Tez Johnson for 3.3. Even if Purdy stays home and Rudolph plays, Sheev projects 133.7. Sheev, and the cherry on top: ClutchJuice owns Sheev's 2028 first, so it's the only team here with a reason to want Sheev good."
-       ],
-       "book": {
-        "line": "Sheev -79.3",
-        "total": 206.1,
-        "envA": 22.4,
-        "envB": 19.7,
-        "hiA": 2,
-        "hiB": 1
-       }
-      },
-      {
-       "a": 2,
-       "b": 9,
-       "tag": "Toilet bowl",
        "pick": 2,
-       "note": "God Bless Vodka. A 16.6-point head start, and from here the projections have the two teams within 3.6 of each other.",
+       "note": "God Bless Vodka. Vodka owns both sides of the 53.5 Titans-Lions shootout, and Sheev has four starters in offenses implied for 20.5 or less.",
        "p": [
-        "A 3-9 team against a 1-11 team, four wins combined, and both won last week. Very Naughty Boys got its first win, 98.66 to 88.62 over Sheev, and God Bless Vodka beat ClutchJuice 135.24 to 104.42. God Bless Vodka leads 16.6 to 0 on Josh Downs' eight catches for 86 yards. Sleeper projects God Bless Vodka 133.8, Very Naughty Boys 113.5. That's 20.3.",
-        "Very Naughty Boys has the better spots. It has four starters in 25-plus offenses to God Bless Vodka's two, and its starters average a 22.6 implied total to 21.6. Sam Darnold (19.08) gets Seattle's 29.0 on Monday night. Jonah Coleman (17.46) is the back on a 16.5-point favorite, and Denver will run the ball all second half. Dalton Kincaid (9.64) is off the report in Buffalo's 26.0, and Jordan Addison (8.34) is questionable after thumb surgery in Minnesota's 25.5. Treylon Burks (7.44) and Jacory Croskey-Merritt (10.72) are in Washington's 23.25 with Antonio Williams and Luke McCaffrey out. KC Concepcion Jr. (10.05) and Dylan Sampson (7.99) get Shedeur Sanders.",
-        "God Bless Vodka's nine: George Kittle (14.19) in San Francisco's 26.5 with Deebo Samuel out, Jameson Williams (13.46) in Detroit's 29.75, and Tyler Allgeier (13.47) as Arizona's lead back with Jeremiyah Love, who is on God Bless Vodka's own injured reserve, and Bam Knight both out. Justin Herbert (13.66) cleared the concussion protocol, and Omarion Hampton (12.83) gets more work with Kimani Vidal out, though both are in the Chargers' 17.5. Cam Ward (14.75) is in Tennessee's 19.75. Josh Cameron (8.54), the $71 receiver, starts with Parker Washington and Brenton Strange out, while Brian Thomas Jr. (5.88) sits on the bench. One more thing: Very Naughty Boys owns its own early 2027 first. God Bless Vodka's belongs to Bijan. Only one of these teams gains anything by losing. God Bless Vodka."
+        "Nobody played Thursday, so this starts at zero. Both teams are eliminated: Sheev is 5-8 and won last week, God Bless Vodka is 3-10. Neither has a reason to tank, either. Sheev's own 2027 first belongs to Very Naughty Boys and Vodka's belongs to Bijan Your Face 🍆💦, so a loss only helps somebody else. Sleeper projects Sheev 129.48, Vodka 123.51. That's Sheev by 6.0 with a 253.0 total, the smallest line on the board, and it's my upset of the week.",
+        "Here's why. Vodka owns both sides of Titans-Lions, the highest total on the board at 53.5. Cam Ward (16.4) is on a 9.5-point underdog implied for 22.0, and teams chasing 9.5 points throw the ball all afternoon. Jameson Williams (13.05) is on the other side, in Detroit's 31.5. Josh Downs (9.92) and Xavier Worthy (6.63) are in Kansas City's 25.5, and George Kittle (13.4) is in San Francisco's 26.0. That's four Vodka starters in 25-plus offenses to Sheev's three, and Vodka's starters average a 24.0 implied total to Sheev's 22.6.",
+        "Now Sheev's potholes. Four starters are in offenses implied for 20.5 or less, worth 50.75 projected points: Jayden Daniels (17.76) in Washington's 20.5 against Houston, Breece Hall (11.4) in the Jets' 19.75, Harold Fannin Jr. (10.09) in Cleveland's 19.75 in the lowest total of the week, and Isaiah Likely (11.5) in the Giants' 15.5 in Seattle. Tank Dell (7.94) is questionable and plays in the same Houston offense as Vodka's Nico Collins (15.2), and I'd rather have Collins. Sheev's best number is Brock Purdy (19.52), and he throws to Kittle, which helps Vodka too. The risks on my side: Justin Herbert (16.0) and Omarion Hampton (13.66) are both in the Chargers' 20.0 in Las Vegas, and Josh Cameron (9.36) waits for Monday night. I'll take the six points and I'll take Ward throwing 45 times. Vodka plus 6.0, and I'm betting the watch."
        ],
        "book": {
-        "line": "God Bless Vodka -20.3",
-        "total": 247.3,
-        "envA": 21.6,
-        "envB": 22.6,
-        "hiA": 2,
+        "line": "Sheev -6.0",
+        "total": 253.0,
+        "envA": 22.6,
+        "envB": 24.0,
+        "hiA": 3,
         "hiB": 4
        }
       },
       {
        "a": 3,
-       "b": 8,
-       "tag": "Sunday",
-       "pick": 8,
-       "note": "Bijan Your Face 🍆💦. Same four offenses on both sides, two more starters left for Bijan, and Josh Allen.",
+       "b": 5,
+       "tag": "Game of the week",
+       "pick": 5,
+       "note": "brimley. Cousins already left 10.92 points in Foxborough, and a fifth of Send Nudes' remaining projection rides on Gibbs' sprained ankle.",
        "p": [
-        "The defending champion against the 11-1 team. Bijan Your Face 🍆💦 scores 181.7 a game, the best in the league. Send Nudes is 8-4, has lost two straight and scores 170.1, second. Send Nudes banked 8.8 on Thursday and Bijan has nothing, but Bijan has ten starters left to Send Nudes' eight. Sleeper projects Bijan 164.3, Send Nudes 136.5. That's 27.8 with a 300.8 total.",
-        "It's a mirror match. Both teams have starters in the same four offenses. Detroit: Jahmyr Gibbs (27.75) against Amon-Ra St. Brown (21.01). Minnesota: Kirk Cousins (17.11) and Aaron Jones Sr. (11.9) against T.J. Hockenson (10.52). San Francisco: Mike Evans (17.08) and Keenan Allen (9.33) against Christian McCaffrey (21.04). Cincinnati: Joe Burrow (20.2) and Ja'Marr Chase (17.33) against Tee Higgins (14.31). Send Nudes has five starters in 25-plus offenses to Bijan's four and averages 25.9 to 24.6, so the environment favors the champs. Burrow is questionable with the ankle but expected to play, and Evans was limited Friday and is trending toward playing.",
-        "Bijan's edge is everybody else. Josh Allen (21.31) is in Buffalo's 26.0, Bijan Robinson (20.99) is in Atlanta's 24.75, Dak Prescott (16.47) plays Monday night, and Jakobi Meyers (10.8) gets more targets with Parker Washington and Brenton Strange out. The worry is the injury list: Higgins, DeVonta Smith (15.2) and Josh Jacobs (12.68) are all questionable, and Robinson's quarterback might be Andy Dalton. Send Nudes starts Sam Roush (7.01) at tight end. Bijan Your Face 🍆💦, and Send Nudes plays for seeding next week."
+        "Seeding's on the line. If Send Nudes wins, both teams finish 9-5 and Send Nudes, which has scored 136.24 more points, finishes ahead. If brimley wins, it's 10-4 and Send Nudes drops to 8-6. Thursday was a wash: Send Nudes has 16.24 and brimley has 15.3. The difference is that Kirk Cousins was projected for 17.46 and scored 6.54, so Send Nudes already burned 10.92 points of its projection. Sleeper now has brimley at 149.14 and Send Nudes at 137.61. brimley by 11.5, total 286.8.",
+        "Send Nudes' eight left are projected for 121.37, and 25.29 of that is Jahmyr Gibbs, the biggest projection of any starter this week, in Detroit's 31.5, the best spot on the board. He's also questionable with a low ankle sprain, missed Wednesday and Thursday, and was limited Friday. Joe Burrow (19.86) and Ja'Marr Chase (17.6) are a stack in Cincinnati's 23.0 against Kansas City, but Tee Higgins is back, so don't expect last week's 23 targets for Chase again. Mike Evans (14.43) is questionable in San Francisco's 26.0. Derrick Henry (14.39) gets Baltimore's 23.0 with Jacoby Brissett at quarterback, and Brissett is on brimley's bench. Konata Mumpfield (9.11) and Kyren Williams (10.29) are both Rams in a 20.5. Tyler Warren (10.4) is in Indianapolis' 19.75.",
+        "brimley's nine left are projected for 133.84. Jordan Love (18.35) and Christian Watson (16.31) stack Green Bay's 24.0 on Sunday night, and DJ Moore (12.49) is on the other side in Buffalo's 26.5, so brimley owns both sides of the second-highest total of the week. Bucky Irving (19.82) gets Tampa Bay's 20.5 in Baltimore, and Tony Pollard (16.25) is on a 9.5-point underdog in Detroit. The holes: Malik Nabers (12.6) in the Giants' 15.5, David Njoku (7.04) in the Chargers' 20.0, and Trevor Lawrence (17.86) on Monday night. I'll be honest: Send Nudes' starters average 23.4 implied points to brimley's 22.0, and if Gibbs plays a full game this is a coin flip. But Cousins already spent his money, and I'm not laying my rent on a sprained ankle. brimley. Send Nudes, if Gibbs is inactive at 10:30, Sione Vaki (5.87) is on your bench."
        ],
        "book": {
-        "line": "Bijan Your Face 🍆💦 -27.8",
-        "total": 300.8,
-        "envA": 25.9,
-        "envB": 24.6,
-        "hiA": 5,
+        "line": "brimley -11.5",
+        "total": 286.8,
+        "envA": 23.4,
+        "envB": 22.0,
+        "hiA": 2,
+        "hiB": 1
+       }
+      },
+      {
+       "a": 6,
+       "b": 10,
+       "tag": "Lock of the week",
+       "pick": 10,
+       "note": "Stroke The Post. Two quarterbacks to Panic's one, a 50.3-point cushion, and the bye on the line.",
+       "p": [
+        "Stroke The Post is 10-3, has won six straight, and a win clinches the second seed and the bye. If it loses and brimley wins, both are 10-4, and Stroke started the week 46.1 points ahead of brimley for the season. Jordan Mason's touchdown Thursday put 11.0 in the bank. Panic Trade Project's Thursday guy, Eli Raridon, gave it a zero. Sleeper projects Stroke 147.24, Panic 96.91. That's Stroke by 50.3 with a 244.2 total, the biggest line on the board.",
+        "Stroke's nine left are projected for 136.24. Caleb Williams (17.9) and D'Andre Swift (15.11) are in Chicago's 28.5 against a Miami team starting Kyle McCord. James Cook III (17.0) is in Buffalo's 26.5 and Travis Kelce (13.13) in Kansas City's 25.5. The rest are in so-so spots: Jonathan Taylor (17.69) and Garrett Wilson (13.8) in 19.75s, Matthew Stafford (13.92) in the Rams' 20.5, Chris Olave (13.36) catching from Spencer Rattler in a 20.0, and Drake London (14.33) in Atlanta's 16.75 with Andy Dalton throwing to him. Stroke paid $11 for Dalton last week. The risk is Swift, a true game-time decision with the knee. If he sits, the Bears' backfield goes to Kyle Monangai, who starts for Panic. Swift's in a flex, so Mark Andrews (7.29) is the noon fallback.",
+        "Here's the weird part. Panic's starters average 24.4 implied points to Stroke's 22.9, and Panic has four in 25-plus offenses too: Monangai (11.32) and Rome Odunze (11.81) in Chicago, Jalen Coker (12.8) and Jonathon Brooks (6.1) in Carolina. But a good neighborhood doesn't score points for you, touches do. Panic starts one quarterback, Joe Milton (15.87), because Kedon Slovis is on bye with Arizona, and Stroke starts two. Carnell Tate (14.93) is Panic's best receiver projection. Lay the 50.3. It's the lock, and I'm parlaying it with my landlord's patience."
+       ],
+       "book": {
+        "line": "Stroke The Post -50.3",
+        "total": 244.2,
+        "envA": 24.4,
+        "envB": 22.9,
+        "hiA": 4,
         "hiB": 4
        }
       },
       {
-       "a": 5,
-       "b": 7,
-       "tag": "Sunday",
-       "pick": 5,
-       "note": "brimley. #StopAsianHate's 41.2 is real, but brimley's ten outproject its seven by 58.1.",
+       "a": 4,
+       "b": 9,
+       "tag": "Toilet bowl",
+       "pick": 9,
+       "note": "Very Naughty Boys. ClutchJuice has an empty starting slot and nobody in an offense implied for 25.",
        "p": [
-        "#StopAsianHate is 7-5, has won four straight and holds the sixth playoff spot. It banked 41.2 on Thursday, the most in the league. brimley is 8-4 and has played the toughest schedule in the league, 150.5 against. Sleeper projects brimley 161.3, #StopAsianHate 144.3. brimley by 17.0, total 305.6, the biggest on the board.",
-        "brimley's ten are projected for 161.26. Bucky Irving (21.14) is in Tampa Bay's 24.0 against a Chargers offense implied for 17.5. Jordan Love (20.0) and Christian Watson (16.95), who cleared the concussion protocol Saturday, are stacked in Green Bay's 24.5. Justin Jefferson (17.06) is in Minnesota's 25.5 and DJ Moore (12.91) in Buffalo's 26.0. Trevor Lawrence (16.8) is in Jacksonville's 20.75. The soft spots: Malik Nabers (15.32) is questionable with a heel and his coach says he'll probably play. Trey McBride (15.55) has Kedon Slovis at quarterback in Arizona's 17.0. Travis Etienne Jr. (10.87) has Rattler, and Tony Pollard (14.66) is in Tennessee's 19.75.",
-        "#StopAsianHate's seven are projected for 103.12. Jaxon Smith-Njigba (26.64) gets Seattle's 29.0 on Monday night. Bo Nix (17.19) is in Denver's 26.5, but a 16.5-point favorite likes to run out the clock. C.J. Stroud (17.16) and Pat Freiermuth (7.05), questionable with an illness, are on opposite sides of Sunday night's 38.5. Rhamondre Stevenson (14.09) is in New England's 17.5, Ladd McConkey (11.01) in the Chargers' 17.5 and Emeka Egbuka (9.98) in Tampa's 24.0. #StopAsianHate needs those seven to beat their projection by 17. brimley, and even with a loss #StopAsianHate stays at least a game ahead of Jackie with one to play."
+        "ClutchJuice is 3-10 and has lost six straight. Very Naughty Boys are 2-11 and have won two straight. Both own their own 2027 firsts, so if the draft order follows the standings, a loss is the best thing that can happen to either of them. Very Naughty Boys lead 18.1 to 4.82 after Thursday, and ClutchJuice's 4.82 came from Tommy DeVito, who went 16 of 33 for 163 yards with two picks, including the one that lost the game. Sleeper projects Very Naughty Boys 107.49, ClutchJuice 74.83. Very Naughty Boys by 32.7, total 182.3, the lowest on the board.",
+        "ClutchJuice has an empty starting slot. In Wednesday's waiver run it cut Trevor Etienne, who was starting at running back, for Will Shipley, and Shipley (5.97, Eagles at noon) is on the bench. That's free points nobody's picking up. The rest of the lineup averages a 17.8 implied total, the worst in the league, and nobody's in a 25-plus offense. Caleb Douglas (8.17) is a Dolphins receiver in a 12.0 with McCord throwing, Malachi Fields (6.46) is in the Giants' 15.5, Germie Bernard (7.22) is a Steeler on Monday night in a 16.0, and Kyle Pitts Sr. (7.67) is questionable with a foot and catching from Dalton. Anthony Richardson Sr. (14.72) is the best thing here.",
+        "Very Naughty Boys have 89.39 left. Jonah Coleman (14.11) is in Denver's 22.75. Dylan Sampson (12.4) gets the Browns' backfield with Quinshon Judkins out, and KC Concepcion Jr. (10.79) is in the same offense. Dalton Kincaid (9.35) is in Buffalo's 26.5 on Sunday night. And Very Naughty Boys start both quarterbacks in Giants-Seahawks, Sam Darnold (15.22) and J.J. McCarthy (11.57). I'll take a team with ten real starters over a team with nine. Very Naughty Boys, and somebody tell ClutchJuice the waiver wire doesn't set your lineup for you."
        ],
        "book": {
-        "line": "brimley -17.0",
-        "total": 305.6,
-        "envA": 22.1,
-        "envB": 21.9,
+        "line": "Very Naughty Boys -32.7",
+        "total": 182.3,
+        "envA": 17.8,
+        "envB": 21.5,
+        "hiA": 0,
+        "hiB": 1
+       }
+      },
+      {
+       "a": 7,
+       "b": 8,
+       "tag": "Sunday",
+       "pick": 8,
+       "note": "Bijan Your Face 🍆💦. Three starters in 25-plus offenses and Amon-Ra St. Brown in Detroit's 31.5.",
+       "p": [
+        "Nothing's riding on this one. Bijan Your Face 🍆💦 is 12-1 and has the top seed, and #StopAsianHate is 7-6 and all but locked into sixth, 276.78 points behind Send Nudes for the season. Nobody played Thursday. Sleeper projects Bijan 169.95, #StopAsianHate 154.67. Bijan by 15.3, and the 324.6 total is the biggest on the board.",
+        "#StopAsianHate fixed its tight end hole. It re-signed Pat Freiermuth for $0 on Wednesday, three days after cutting him, and he projects 7.47 on Monday night in Pittsburgh's 16.0. The rest is loud. Kenneth Walker III (23.18) and Rashee Rice (13.2) are in Kansas City's 25.5 at Cincinnati. Jaxon Smith-Njigba (21.67) is in Seattle's 24.0 and C.J. Stroud (19.9) in Houston's 24.0. Zay Flowers (16.63) gets more targets with Rashod Bateman doubtful. Bo Nix (15.55) and RJ Harvey (8.76) are both in Denver's 22.75.",
+        "Bijan's ten are louder. Josh Allen (20.65) gets Buffalo's 26.5 on Sunday night, Amon-Ra St. Brown (20.4) gets Detroit's 31.5, and Christian McCaffrey (18.95) gets San Francisco's 26.0. Brock Bowers (18.16) is questionable with the ankle, but he practiced fully Friday and his coach expects him to play, next to Ashton Jeanty (15.57) in Las Vegas' 23.5. Tee Higgins (15.18) is back. The soft spots are Bijan Robinson (20.13) in Atlanta's 16.75 with Dalton, Spencer Rattler (13.05), and Josh Jacobs (12.85), questionable on Sunday night. Bijan's starters average 23.8 implied points to 22.4, three in 25-plus offenses to two. Bijan, lay the 15.3."
+       ],
+       "book": {
+        "line": "Bijan Your Face 🍆💦 -15.3",
+        "total": 324.6,
+        "envA": 22.4,
+        "envB": 23.8,
         "hiA": 2,
+        "hiB": 3
+       }
+      },
+      {
+       "a": 11,
+       "b": 12,
+       "tag": "Sunday",
+       "pick": 11,
+       "note": "Ben Football Team. Five starters in 25-plus offenses, the most on the board, against a team starting a tight end at superflex.",
+       "p": [
+        "Ben Football Team is 9-4 and in the playoffs, but it can't get a bye: a win puts it third or fourth. Jackie aCHANe is 5-8, eliminated, and has lost five straight. Tai Felton gave Jackie a zero on Thursday. Sleeper projects Ben 123.35, Jackie 83.5. Ben by 39.9, total 206.9.",
+        "Ben has five starters in offenses implied for 25 or more, the most of any team this week. Jared Goff (19.28) and Sam LaPorta (12.03) are stacked in Detroit's 31.5. Patrick Mahomes (20.6) and Emmett Johnson (7.51) are in Kansas City's 25.5, and Chuba Hubbard (19.3) is in Carolina's 25.5. The weak spots are DK Metcalf (8.57) in Pittsburgh's 16.0 on Monday night, Denzel Boston (9.74) in Cleveland's 19.75, Adonai Mitchell (8.04) with the Jets and Xavier Restrepo (7.78) with Tennessee.",
+        "Jackie starts one quarterback, Bryce Young (18.41), in the same Carolina offense as Ben's Hubbard. Its superflex is Cade Otton (6.78), a tight end, and Malik Willis sits on the bench because Miami didn't activate him. Jackie starts three tight ends: Otton, Tucker Kraft (10.51) and Zach Ertz (4.6), who gets more work with Dallas Goedert out. Woody Marks (11.68) is Houston's lead back with David Montgomery on injured reserve, and Matthew Golden (15.75) and Kraft play Sunday night. That's not enough. Ben, lay the 39.9."
+       ],
+       "book": {
+        "line": "Ben Football Team -39.9",
+        "total": 206.9,
+        "envA": 24.0,
+        "envB": 23.7,
+        "hiA": 5,
         "hiB": 2
        }
       }
@@ -966,109 +1093,134 @@
      "color": "teal",
      "serif": true,
      "injuries": true,
-     "headline": "Purdy Flies East, Penix Waits, and Vidal Leaves a Hole",
+     "headline": "Gibbs, Swift and Bowers Carry the Big Questions Into Week 14",
      "paragraphs": [
-      "Good morning. Inactive lists come out about 90 minutes before each kickoff: about 10:30 a.m. Central for the seven noon games, about 1:35 p.m. for Dolphins-Broncos and Eagles-Cardinals, about 1:55 p.m. for Bills-Patriots and Panthers-Vikings, about 5:50 p.m. for Texans-Steelers on Sunday night, and Monday evening for Cowboys-Seahawks. This week I read NFL.com's full report, NBC Sports' report updated Saturday evening, and Saturday reporting from Yahoo Sports, Yardbarker and TSN on the quarterbacks. As always, a designation tells you the risk, not who sits.",
-      "Three quarterback questions. Brock Purdy (Sheev) is questionable for personal reasons: his wife is expecting their second child, and he did not travel with the 49ers on Friday. On Saturday the Bay Area News Group reported he was flying to Newark and Pro Football Talk reported he would play, but the team had not confirmed it Saturday night. If he sits, Mac Jones (ClutchJuice bench, questionable, ankle) starts, and if neither can go, Kurtis Rourke does. That matters to Mike Evans and Keenan Allen (Send Nudes), George Kittle (God Bless Vodka) and Christian McCaffrey (Bijan Your Face 🍆💦). Michael Penix Jr. (Stroke The Post bench) is questionable with a back injury, had an MRI Friday and missed practice; Andy Dalton took the first-team reps. That matters to Drake London (Stroke The Post), Bijan Robinson (Bijan Your Face 🍆💦) and Kyle Pitts Sr. (ClutchJuice). Justin Herbert (God Bless Vodka) cleared the concussion protocol and is expected to start, according to NFL.com and NBC.",
-      "The outs that move work. Kimani Vidal (Jackie aCHANe) is out with a knee injury and was still in Jackie's starting lineup at our 1:51 a.m. data pull; Omarion Hampton (God Bless Vodka) gets more of the Chargers' backfield. Cam Skattebo (#StopAsianHate bench) is out with a calf injury, and NBC expects Devin Singletary to be the Giants' workhorse; #StopAsianHate claimed Singletary for $2 on Saturday morning. Tyler Shough (Bijan Your Face 🍆💦, injured reserve) is out with a shoulder injury and Spencer Rattler (Bijan bench) starts for New Orleans, which affects Chris Olave (Stroke The Post) and Travis Etienne Jr. (brimley). Carson Beck (ClutchJuice taxi) is out, so Kedon Slovis (Panic Trade Project) starts for Arizona, throwing to Trey McBride (brimley). Jeremiyah Love (God Bless Vodka, injured reserve) and Bam Knight are out, leaving Arizona's backfield to Tyler Allgeier (God Bless Vodka).",
-      "More absences. Bhayshul Tuten (Ben Football Team, injured reserve) is out again and Chris Rodriguez Jr. (Ben Football Team) starts. Parker Washington and Brenton Strange (both Sheev bench) are out, which leaves more for Jakobi Meyers (Bijan Your Face 🍆💦) and Josh Cameron (God Bless Vodka). Colston Loveland (Very Naughty Boys bench) is out with the knee, more for Sam Roush (Send Nudes). Antonio Williams (Very Naughty Boys bench) and Luke McCaffrey are out in Washington, more for Treylon Burks (Very Naughty Boys). Deebo Samuel Sr. (Send Nudes bench) is out with a shoulder injury. Jadarian Price (God Bless Vodka bench) tore his ACL in practice and is done for the season, which leaves Zach Charbonnet (Sheev) with Seattle's backfield on Monday night.",
-      "The questionables, sorted by my level of concern. Likely to play: Joe Burrow (Send Nudes), Tee Higgins (Bijan Your Face 🍆💦), who practiced Friday, Mike Evans (Send Nudes), limited Friday and trending toward playing, Carnell Tate (Panic Trade Project), who practiced Friday, and Josh Jacobs (Bijan Your Face 🍆💦), tentatively on track with the finger. Malik Nabers (brimley) did not practice Wednesday, but his coach says he'll probably play. Genuine uncertainty: Matthew Golden (Jackie aCHANe, ankle), DeVonta Smith (Bijan Your Face 🍆💦), listed with an abdomen injury on the official report after not practicing Wednesday, Jordan Addison (Very Naughty Boys), limited after thumb surgery, and two Sunday night players, Marvin Harrison Jr. (Panic Trade Project, hamstring) and Pat Freiermuth (#StopAsianHate, illness).",
-      "The cleared list. Christian Watson (brimley) cleared the concussion protocol Saturday. Harold Fannin Jr. (Sheev) cleared the protocol and will play. KC Concepcion Jr. and Dalton Kincaid (both Very Naughty Boys) came off the report Friday. C.J. Stroud (#StopAsianHate) is practicing in full. In Cleveland, Deshaun Watson's knee injury ends his season, according to NBC, and Shedeur Sanders (brimley taxi) is expected to start, throwing to Quinshon Judkins and Fannin (Sheev) and Concepcion and Dylan Sampson (Very Naughty Boys).",
-      "Long-term. Drake Maye (ClutchJuice) is out at least six weeks with the fibula, and Tommy DeVito (ClutchJuice) starts. TreVeyon Henderson (Sheev) and A.J. Brown (Send Nudes) are on injured reserve for at least four games. Lamar Jackson (Sheev) is likely out for the rest of the regular season, and Jacoby Brissett (brimley bench) is expected to start when Baltimore returns from its bye. From Thursday: Jaydn Ott (ClutchJuice) does not appear in the Chiefs' box score. My prescription: check Purdy, Penix and Golden at 10:30, move Vidal if you can, and remember that a questionable tag is a probability, not a verdict."
+      "Good morning, and welcome to the last Sunday of the regular season. Inactive lists come out about 90 minutes before each kickoff: about 10:30 a.m. Central for the nine noon games, about 1:35 p.m. for Chargers-Raiders, about 1:55 p.m. for Giants-Seahawks and Rams-49ers, about 5:50 p.m. for Bills-Packers on Sunday night, and Monday evening for Steelers-Jaguars. Arizona and Dallas are on bye. This week I read NFL.com's game-by-game report, CBS Sports' final report from Friday night, RotoWire's Friday update, Sports Illustrated's Saturday fantasy report, the Steelers' Saturday report and Saturday reporting on Miami's quarterback. As always, a designation tells you the risk, not who sits.",
+      "Three starters carry most of this week's risk. Jahmyr Gibbs (Send Nudes) has the highest projection of any starter, 25.29, and a low ankle sprain. He missed practice Wednesday and Thursday and was limited Friday, and Dan Campbell said that if he looks good and feels good there won't be restrictions. If he's inactive at 10:30, Sione Vaki is on Send Nudes' bench, and Isiah Pacheco (God Bless Vodka, injured reserve) is waiting on Detroit's decision about activating him. D'Andre Swift (Stroke The Post) was limited all week with a knee injury and is a true game-time decision. If he sits, Kyle Monangai (Panic Trade Project) leads Chicago's backfield, in the game where Panic plays Stroke. Brock Bowers (Bijan Your Face 🍆💦) was limited early in the week with the ankle, practiced fully Friday, and his coach expects him to play.",
+      "The rest of the questionables. Mike Evans (Send Nudes) practiced for the first time Friday with an Achilles injury; CBS listed him as limited and RotoWire as a full participant, so treat him as a 50-50 read until 1:55. Tank Dell (Sheev) practiced fully Friday and is trending up. Kyle Pitts Sr. (ClutchJuice) was limited Wednesday, missed Thursday and was limited Friday with a foot injury. Josh Jacobs (Bijan Your Face 🍆💦) was limited Thursday and Friday with finger and ankle injuries and plays Sunday night. Chris Godwin Jr. (Stroke The Post bench) practiced fully Friday, and Deebo Samuel Sr. (Send Nudes bench) was limited. For Monday, Rico Dowdle (Stroke The Post bench) did not practice Saturday after a full Friday and is questionable, and Bhayshul Tuten (Ben Football Team bench) was limited. Jacksonville's final designations weren't out as of Saturday afternoon, and Sleeper lists Parker Washington (Sheev bench) as out.",
+      "The outs that move work. Quinshon Judkins (Sheev bench) is out with a concussion, which hands Cleveland's backfield to Dylan Sampson (Very Naughty Boys). Dallas Goedert (#StopAsianHate, injured reserve) is out with the shoulder, which means more for Zach Ertz (Jackie aCHANe) and DeVonta Smith (Bijan Your Face 🍆💦). Ollie Gordon II (Ben Football Team bench) is doubtful with an ankle injury, so Miami's carries go to Jaylen Wright, whom Send Nudes claimed for $3 on Wednesday, and Kaytron Allen (Very Naughty Boys taxi). Rashod Bateman is doubtful with an illness, which helps Zay Flowers (#StopAsianHate). Kayshon Boutte, Send Nudes' $2 claim on Wednesday, is out with a hip injury. Kimani Vidal is out again, more for Omarion Hampton (God Bless Vodka), and Colston Loveland (Very Naughty Boys bench) is out.",
+      "The quarterbacks. Miami did not activate Malik Willis (Jackie aCHANe bench) from injured reserve Saturday, and NFL Network reports Kyle McCord (Sheev bench) starts against Chicago, throwing to Caleb Douglas (ClutchJuice). Michael Penix Jr. (Stroke The Post, injured reserve) is out with a shoulder injury and Andy Dalton (Stroke The Post bench) is confirmed as Atlanta's starter, which matters to Drake London (Stroke The Post), Bijan Robinson (Bijan Your Face 🍆💦) and Pitts. Tyler Shough (Bijan Your Face 🍆💦, injured reserve) is out, so Spencer Rattler (Bijan Your Face 🍆💦) starts again, throwing to Chris Olave (Stroke The Post). Lamar Jackson (Sheev, injured reserve) is out after thumb surgery, and Jacoby Brissett (brimley bench) has started Baltimore's last three games, for Derrick Henry (Send Nudes), Flowers and Justice Hill (Jackie aCHANe). Drake Maye (ClutchJuice, injured reserve) missed Thursday with the fibula. Jayden Daniels (Sheev) practiced fully Thursday and is cleared, and Joe Burrow (Send Nudes) carries no designation.",
+      "The cleared list. Tee Higgins (Bijan Your Face 🍆💦) returns after missing two games with a hamstring injury. Malik Nabers (brimley) is expected to play through a heel injury. Christian Watson and David Njoku (both brimley), Matthew Golden (Jackie aCHANe), Harold Fannin Jr. (Sheev), KC Concepcion Jr. (Very Naughty Boys), Denzel Boston (Ben Football Team), Kyren Williams (Send Nudes), Omar Cooper Jr. (Panic Trade Project), DeVonta Smith, Matthew Stafford (Stroke The Post) and Cam Skattebo (#StopAsianHate bench) are all cleared. In Houston, David Montgomery (Jackie aCHANe) is on injured reserve and Woody Marks (Jackie aCHANe) has the backfield. My prescription: check Gibbs and Swift at 10:30, Bowers at 1:35, Evans at 1:55 and Jacobs at 5:50. And ClutchJuice, the empty slot in your lineup isn't an injury. It's a lineup."
      ]
     }
    ],
    "injuries": [
     {
      "status": "q",
-     "player": "Brock Purdy",
-     "nfl": "SF · QB",
-     "injury": "Personal",
+     "player": "Jahmyr Gibbs",
+     "nfl": "DET · RB",
+     "injury": "Ankle",
      "teams": [
-      1,
-      4,
       3,
-      2,
-      8
+      5,
+      2
      ],
-     "impact": "Sheev starter. Reported flying to Newark Saturday; 49ers hadn't confirmed. If he sits, Mac Jones (ClutchJuice bench) starts."
+     "impact": "Send Nudes starter, the top projection of the week (25.29). DNP Wed-Thu, limited Fri. If out, Sione Vaki (Send Nudes bench) is next; Isiah Pacheco (God Bless Vodka IR) could be activated."
     },
     {
      "status": "q",
-     "player": "Michael Penix Jr.",
-     "nfl": "ATL · QB",
-     "injury": "Back",
-     "teams": [
-      10,
-      8,
-      4
-     ],
-     "impact": "Stroke The Post bench. Missed Friday; Andy Dalton took first-team reps. Affects Drake London, Bijan Robinson and Kyle Pitts Sr."
-    },
-    {
-     "status": "out",
-     "player": "Kimani Vidal",
-     "nfl": "LAC · RB",
+     "player": "D'Andre Swift",
+     "nfl": "CHI · RB",
      "injury": "Knee",
      "teams": [
-      12,
-      2
+      10,
+      6
      ],
-     "impact": "Jackie aCHANe starter at our 1:51 a.m. pull, a zero unless moved. More work for Omarion Hampton (God Bless Vodka)."
+     "impact": "Stroke The Post starter. Limited all week, true game-time decision. If out, Kyle Monangai (Panic Trade Project) leads the backfield in the Stroke-Panic matchup."
     },
     {
-     "status": "out",
-     "player": "Cam Skattebo",
-     "nfl": "NYG · RB",
-     "injury": "Calf",
-     "teams": [
-      7
-     ],
-     "impact": "#StopAsianHate bench. Devin Singletary, claimed by #StopAsianHate for $2 Saturday, is expected to lead the backfield."
-    },
-    {
-     "status": "out",
-     "player": "Tyler Shough",
-     "nfl": "NO · QB",
-     "injury": "Shoulder (AC joint)",
+     "status": "q",
+     "player": "Brock Bowers",
+     "nfl": "LV · TE",
+     "injury": "Ankle",
      "teams": [
       8,
-      10,
-      5
+      7
      ],
-     "impact": "Bijan Your Face 🍆💦 IR. Spencer Rattler (Bijan Your Face 🍆💦 bench) starts, throwing to Chris Olave (Stroke The Post); Travis Etienne Jr. (brimley) in a 19.0 offense."
+     "impact": "Bijan Your Face 🍆💦 starter. Full practice Friday; coach expects him to play. 3:05 p.m. kickoff."
     },
     {
-     "status": "out",
-     "player": "Carson Beck",
-     "nfl": "ARI · QB",
-     "injury": "Back",
+     "status": "q",
+     "player": "Josh Jacobs",
+     "nfl": "GB · RB",
+     "injury": "Finger, ankle",
      "teams": [
-      4,
-      6,
-      5
+      8
      ],
-     "impact": "ClutchJuice taxi. Kedon Slovis (Panic Trade Project) starts, throwing to Trey McBride (brimley)."
+     "impact": "Bijan Your Face 🍆💦 starter. Limited Thu-Fri. Sunday night; inactives about 5:50 p.m."
     },
     {
-     "status": "out",
-     "player": "Jeremiyah Love",
-     "nfl": "ARI · RB",
-     "injury": "Ankle (IR)",
+     "status": "q",
+     "player": "Mike Evans",
+     "nfl": "SF · WR",
+     "injury": "Achilles",
      "teams": [
+      3,
+      5
+     ],
+     "impact": "Send Nudes starter. First practice of the week Friday. 3:25 p.m. kickoff."
+    },
+    {
+     "status": "q",
+     "player": "Tank Dell",
+     "nfl": "HOU · WR",
+     "injury": "Shoulder",
+     "teams": [
+      1,
       2
      ],
-     "impact": "God Bless Vodka IR. With Bam Knight also out, Tyler Allgeier (God Bless Vodka) leads Arizona's backfield."
+     "impact": "Sheev starter. Full practice Friday, trending up. Shares the offense with Nico Collins (God Bless Vodka)."
     },
     {
-     "status": "out",
+     "status": "q",
+     "player": "Kyle Pitts Sr.",
+     "nfl": "ATL · TE",
+     "injury": "Foot",
+     "teams": [
+      4,
+      9
+     ],
+     "impact": "ClutchJuice starter. Limited Wed, DNP Thu, limited Fri, with Andy Dalton at quarterback."
+    },
+    {
+     "status": "q",
+     "player": "Chris Godwin Jr.",
+     "nfl": "TB · WR",
+     "injury": "Shoulder",
+     "teams": [
+      10
+     ],
+     "impact": "Stroke The Post bench. Full practice Friday."
+    },
+    {
+     "status": "q",
+     "player": "Deebo Samuel Sr.",
+     "nfl": "SF · WR",
+     "injury": "Shoulder",
+     "teams": [
+      3
+     ],
+     "impact": "Send Nudes bench. Limited in a non-contact jersey."
+    },
+    {
+     "status": "q",
+     "player": "Rico Dowdle",
+     "nfl": "PIT · RB",
+     "injury": "Concussion, illness",
+     "teams": [
+      10
+     ],
+     "impact": "Stroke The Post bench. DNP Saturday after a full Friday. Monday night."
+    },
+    {
+     "status": "q",
      "player": "Bhayshul Tuten",
      "nfl": "JAX · RB",
-     "injury": "Ankle, foot (IR)",
+     "injury": "Ankle, foot",
      "teams": [
       11
      ],
-     "impact": "Ben Football Team IR. Chris Rodriguez Jr. (Ben Football Team) starts."
+     "impact": "Ben Football Team bench. Limited Thu-Fri. Monday night; Jaguars' final designations pending Saturday."
     },
     {
      "status": "out",
@@ -1077,10 +1229,74 @@
      "injury": "Shoulder",
      "teams": [
       1,
-      8,
       2
      ],
-     "impact": "Sheev bench, along with Brenton Strange (concussion). More for Jakobi Meyers (Bijan Your Face 🍆💦) and Josh Cameron (God Bless Vodka)."
+     "impact": "Sheev bench. Listed out by Sleeper. More for Josh Cameron (God Bless Vodka) on Monday night."
+    },
+    {
+     "status": "out",
+     "player": "Quinshon Judkins",
+     "nfl": "CLE · RB",
+     "injury": "Concussion",
+     "teams": [
+      1,
+      9
+     ],
+     "impact": "Sheev bench. Dylan Sampson (Very Naughty Boys) gets Cleveland's backfield."
+    },
+    {
+     "status": "out",
+     "player": "Dallas Goedert",
+     "nfl": "PHI · TE",
+     "injury": "Shoulder",
+     "teams": [
+      7,
+      12,
+      8
+     ],
+     "impact": "#StopAsianHate IR. More for Zach Ertz (Jackie aCHANe) and DeVonta Smith (Bijan Your Face 🍆💦)."
+    },
+    {
+     "status": "out",
+     "player": "Ollie Gordon II",
+     "nfl": "MIA · RB",
+     "injury": "Ankle (doubtful)",
+     "teams": [
+      11,
+      3,
+      9
+     ],
+     "impact": "Ben Football Team bench. Jaylen Wright (Send Nudes bench) and Kaytron Allen (Very Naughty Boys taxi) split the work."
+    },
+    {
+     "status": "out",
+     "player": "Rashod Bateman",
+     "nfl": "BAL · WR",
+     "injury": "Illness (doubtful)",
+     "teams": [
+      7
+     ],
+     "impact": "Unrostered. More targets for Zay Flowers (#StopAsianHate)."
+    },
+    {
+     "status": "out",
+     "player": "Kayshon Boutte",
+     "nfl": "HOU · WR",
+     "injury": "Hip",
+     "teams": [
+      3
+     ],
+     "impact": "Send Nudes bench, claimed for $2 Wednesday."
+    },
+    {
+     "status": "out",
+     "player": "Kimani Vidal",
+     "nfl": "LAC · RB",
+     "injury": "Knee",
+     "teams": [
+      2
+     ],
+     "impact": "Unrostered. More for Omarion Hampton (God Bless Vodka)."
     },
     {
      "status": "out",
@@ -1088,192 +1304,119 @@
      "nfl": "CHI · TE",
      "injury": "Knee",
      "teams": [
-      9,
-      3
-     ],
-     "impact": "Very Naughty Boys bench. More for Sam Roush (Send Nudes)."
-    },
-    {
-     "status": "out",
-     "player": "Antonio Williams",
-     "nfl": "WAS · WR",
-     "injury": "Knee",
-     "teams": [
       9
      ],
-     "impact": "Very Naughty Boys bench. With Luke McCaffrey also out, more for Treylon Burks (Very Naughty Boys)."
+     "impact": "Very Naughty Boys bench."
     },
     {
      "status": "out",
-     "player": "Deebo Samuel Sr.",
-     "nfl": "SF · WR",
+     "player": "Malik Willis",
+     "nfl": "MIA · QB",
+     "injury": "Groin (IR, not activated)",
+     "teams": [
+      12,
+      1,
+      4
+     ],
+     "impact": "Jackie aCHANe bench. Kyle McCord (Sheev bench) starts, throwing to Caleb Douglas (ClutchJuice)."
+    },
+    {
+     "status": "out",
+     "player": "Michael Penix Jr.",
+     "nfl": "ATL · QB",
+     "injury": "Shoulder (IR)",
+     "teams": [
+      10,
+      8,
+      4
+     ],
+     "impact": "Stroke The Post IR. Andy Dalton (Stroke The Post bench) starts; affects Drake London, Bijan Robinson and Kyle Pitts Sr."
+    },
+    {
+     "status": "out",
+     "player": "Tyler Shough",
+     "nfl": "NO · QB",
      "injury": "Shoulder",
      "teams": [
-      3,
-      2
+      8,
+      10
      ],
-     "impact": "Send Nudes bench. More for Mike Evans and Keenan Allen (Send Nudes) and George Kittle (God Bless Vodka)."
+     "impact": "Bijan Your Face 🍆💦 IR. Spencer Rattler (Bijan starter) starts, throwing to Chris Olave (Stroke The Post)."
     },
     {
      "status": "out",
-     "player": "Jadarian Price",
-     "nfl": "SEA · RB",
-     "injury": "Torn ACL, season",
+     "player": "Lamar Jackson",
+     "nfl": "BAL · QB",
+     "injury": "Thumb (IR)",
      "teams": [
-      2,
-      1
+      1,
+      5,
+      3,
+      7,
+      12
      ],
-     "impact": "God Bless Vodka bench. Zach Charbonnet (Sheev) has Seattle's backfield on Monday night."
+     "impact": "Sheev IR. Jacoby Brissett (brimley bench) has started three straight; affects Derrick Henry, Zay Flowers and Justice Hill."
     },
     {
-     "status": "q",
-     "player": "Matthew Golden",
-     "nfl": "GB · WR",
-     "injury": "Ankle",
+     "status": "out",
+     "player": "David Montgomery",
+     "nfl": "HOU · RB",
+     "injury": "Knee (IR)",
      "teams": [
       12
      ],
-     "impact": "Jackie aCHANe starter, projected 16.86. Check the 10:30 a.m. inactives."
+     "impact": "Jackie aCHANe bench. Woody Marks (Jackie starter) leads Houston's backfield."
     },
     {
-     "status": "q",
-     "player": "DeVonta Smith",
-     "nfl": "PHI · WR",
-     "injury": "Abdomen",
+     "status": "clear",
+     "player": "Jayden Daniels",
+     "nfl": "WAS · QB",
+     "injury": "Ankle",
      "teams": [
-      8
+      1
      ],
-     "impact": "Bijan Your Face 🍆💦 starter. Did not practice Wednesday; has played through injuries this season."
+     "impact": "Sheev starter. Full practice Thursday, no designation."
     },
     {
-     "status": "q",
+     "status": "clear",
      "player": "Joe Burrow",
      "nfl": "CIN · QB",
-     "injury": "Ankle",
+     "injury": "Ankle, ribs",
      "teams": [
       3
      ],
-     "impact": "Send Nudes starter. Expected to play."
+     "impact": "Send Nudes starter. Full practice, no designation."
     },
     {
-     "status": "q",
+     "status": "clear",
      "player": "Tee Higgins",
      "nfl": "CIN · WR",
      "injury": "Hamstring",
      "teams": [
-      8
-     ],
-     "impact": "Bijan Your Face 🍆💦 starter. Sat Wednesday, practiced Friday."
-    },
-    {
-     "status": "q",
-     "player": "Mike Evans",
-     "nfl": "SF · WR",
-     "injury": "Achilles",
-     "teams": [
+      8,
       3
      ],
-     "impact": "Send Nudes starter. Limited Friday, trending toward playing."
+     "impact": "Bijan Your Face 🍆💦 starter. Returns after missing two games; cuts into Ja'Marr Chase's (Send Nudes) target share."
     },
     {
-     "status": "q",
+     "status": "clear",
      "player": "Malik Nabers",
      "nfl": "NYG · WR",
      "injury": "Heel",
      "teams": [
       5
      ],
-     "impact": "brimley starter. His coach says he'll probably play."
-    },
-    {
-     "status": "q",
-     "player": "Josh Jacobs",
-     "nfl": "GB · RB",
-     "injury": "Finger",
-     "teams": [
-      8
-     ],
-     "impact": "Bijan Your Face 🍆💦 starter. Tentatively on track."
-    },
-    {
-     "status": "q",
-     "player": "Jordan Addison",
-     "nfl": "MIN · WR",
-     "injury": "Thumb",
-     "teams": [
-      9
-     ],
-     "impact": "Very Naughty Boys starter. Limited after thumb surgery."
-    },
-    {
-     "status": "q",
-     "player": "Carnell Tate",
-     "nfl": "TEN · WR",
-     "injury": "Shoulder, neck",
-     "teams": [
-      6
-     ],
-     "impact": "Panic Trade Project starter. Practiced Friday, expected to play."
-    },
-    {
-     "status": "q",
-     "player": "Marvin Harrison Jr.",
-     "nfl": "HOU · WR",
-     "injury": "Hamstring",
-     "teams": [
-      6
-     ],
-     "impact": "Panic Trade Project starter, Sunday night. Inactives about 5:50 p.m."
-    },
-    {
-     "status": "q",
-     "player": "Pat Freiermuth",
-     "nfl": "PIT · TE",
-     "injury": "Illness",
-     "teams": [
-      7
-     ],
-     "impact": "#StopAsianHate starter, Sunday night. Inactives about 5:50 p.m."
-    },
-    {
-     "status": "clear",
-     "player": "Justin Herbert",
-     "nfl": "LAC · QB",
-     "injury": "Concussion",
-     "teams": [
-      2
-     ],
-     "impact": "God Bless Vodka starter. Cleared the protocol and expected to start."
-    },
-    {
-     "status": "clear",
-     "player": "Christian Watson",
-     "nfl": "GB · WR",
-     "injury": "Concussion, ribs",
-     "teams": [
-      5
-     ],
-     "impact": "brimley starter. Cleared the protocol Saturday."
+     "impact": "brimley starter. Expected to play."
     },
     {
      "status": "clear",
      "player": "Harold Fannin Jr.",
      "nfl": "CLE · TE",
-     "injury": "Concussion",
+     "injury": "Groin",
      "teams": [
       1
      ],
-     "impact": "Sheev starter. Cleared the protocol; Shedeur Sanders expected at quarterback."
-    },
-    {
-     "status": "clear",
-     "player": "Dalton Kincaid",
-     "nfl": "BUF · TE",
-     "injury": "Ankle, thumb",
-     "teams": [
-      9
-     ],
-     "impact": "Very Naughty Boys starter. Off the report Friday."
+     "impact": "Sheev starter. No designation."
     },
     {
      "status": "clear",
@@ -1283,7 +1426,7 @@
      "teams": [
       9
      ],
-     "impact": "Very Naughty Boys starter. Off the report Friday."
+     "impact": "Very Naughty Boys starter. Cleared."
     }
    ],
    "intel": []
@@ -1744,9 +1887,9 @@
    "intel": []
   }
  },
- "projNote": "Live projections are actual points from Thursday's Chiefs-Rams game (Chiefs 17, Rams 10) plus Sleeper's Week 13 projections for every Sunday and Monday starter, as lineups stood at our 1:51 a.m. CT Sunday data pull. Starters ruled out count zero. Vegas lines: Fox Sports (bet365), ESPN (DraftKings), SportsbookReview, CBS Sports and VegasInsider (Dec. 3-5); every source has the same favorite in every game, and lines are the majority number or split where they differ. Implied team totals in the betting strip average only the starters still to play.",
+ "projNote": "Live projections are actual points from Thursday's Vikings-Patriots game (Vikings 10, Patriots 9) plus Sleeper's Week 14 projections for every Sunday and Monday starter, as lineups stood at our 1:51 a.m. CT Sunday data pull. Empty starting slots count zero. Vegas lines: CBS Sports (DraftKings, Dec. 10), SportsbookReview (bet365, Dec. 11) and VegasInsider's consensus (updated Dec. 12); all three have the same favorite in every game, and each spread and total is the middle of the three. Implied team totals in the betting strip average only the starters still to play.",
  "dynasty": {
-  "asOf": "Sun, Dec 6, 2026",
+  "asOf": "Sun, Dec 13, 2026",
   "teams": {
    "1": {
     "players": [
@@ -1760,21 +1903,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 6438,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "11566",
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "nfl": "WAS",
-      "age": 26.0,
-      "birth": "2000-12-18",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 5649,
+      "val": 6998,
       "src": "market",
       "status": "Starter"
      },
@@ -1788,21 +1917,21 @@
       "yrs": 8,
       "inj": "IR",
       "inj_body": "Thumb",
-      "val": 5052,
+      "val": 5040,
       "src": "market",
       "status": "IR"
      },
      {
-      "id": "8137",
-      "name": "George Pickens",
-      "pos": "WR",
-      "nfl": "DAL",
-      "age": 25.7,
-      "birth": "2001-03-04",
-      "yrs": 4,
+      "id": "11566",
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "nfl": "WAS",
+      "age": 26.0,
+      "birth": "2000-12-18",
+      "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 4317,
+      "val": 4947,
       "src": "market",
       "status": "Starter"
      },
@@ -1816,21 +1945,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 4250,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "12519",
-      "name": "Luther Burden III",
-      "pos": "WR",
-      "nfl": "CHI",
-      "age": 23.0,
-      "birth": "2003-12-12",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 4119,
+      "val": 4535,
       "src": "market",
       "status": "Starter"
      },
@@ -1843,22 +1958,36 @@
       "birth": "2002-03-21",
       "yrs": 3,
       "inj": "Out",
-      "inj_body": "Shoulder",
-      "val": 4115,
+      "inj_body": "Shoulder - AC Joint",
+      "val": 4223,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "8131",
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "nfl": "NYG",
-      "age": 26.6,
-      "birth": "2000-04-18",
+      "id": "8137",
+      "name": "George Pickens",
+      "pos": "WR",
+      "nfl": "DAL",
+      "age": 25.7,
+      "birth": "2001-03-04",
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 3409,
+      "val": 4116,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "12519",
+      "name": "Luther Burden III",
+      "pos": "WR",
+      "nfl": "CHI",
+      "age": 23.0,
+      "birth": "2003-12-12",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 3686,
       "src": "market",
       "status": "Starter"
      },
@@ -1872,7 +2001,35 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 3357,
+      "val": 3671,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "8131",
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "nfl": "NYG",
+      "age": 26.6,
+      "birth": "2000-04-18",
+      "yrs": 4,
+      "inj": null,
+      "inj_body": null,
+      "val": 3600,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "8155",
+      "name": "Breece Hall",
+      "pos": "RB",
+      "nfl": "NYJ",
+      "age": 25.5,
+      "birth": "2001-05-31",
+      "yrs": 4,
+      "inj": null,
+      "inj_body": null,
+      "val": 3029,
       "src": "market",
       "status": "Starter"
      },
@@ -1886,37 +2043,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 3089,
+      "val": 2863,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "8155",
-      "name": "Breece Hall",
-      "pos": "RB",
-      "nfl": "NYJ",
-      "age": 25.5,
-      "birth": "2001-05-31",
-      "yrs": 4,
-      "inj": null,
-      "inj_body": null,
-      "val": 2959,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "12512",
-      "name": "Quinshon Judkins",
-      "pos": "RB",
-      "nfl": "CLE",
-      "age": 23.1,
-      "birth": "2003-10-29",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 2695,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "9753",
@@ -1928,9 +2057,23 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2317,
+      "val": 2680,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "12512",
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "nfl": "CLE",
+      "age": 23.1,
+      "birth": "2003-10-29",
+      "yrs": 1,
+      "inj": "Out",
+      "inj_body": "Concussion",
+      "val": 2574,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "12529",
@@ -1942,7 +2085,7 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Illness",
-      "val": 1827,
+      "val": 1834,
       "src": "market",
       "status": "IR"
      },
@@ -1954,23 +2097,9 @@
       "age": 25.9,
       "birth": "2000-12-27",
       "yrs": 3,
-      "inj": "Out",
-      "inj_body": "Concussion",
-      "val": 1574,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "9502",
-      "name": "Tank Dell",
-      "pos": "WR",
-      "nfl": "HOU",
-      "age": 27.1,
-      "birth": "1999-10-29",
-      "yrs": 3,
-      "inj": "Questionable",
-      "inj_body": "Shoulder",
-      "val": 1201,
+      "inj": null,
+      "inj_body": null,
+      "val": 1643,
       "src": "market",
       "status": "Bench"
      },
@@ -1984,9 +2113,23 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1153,
+      "val": 1177,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "9502",
+      "name": "Tank Dell",
+      "pos": "WR",
+      "nfl": "HOU",
+      "age": 27.1,
+      "birth": "1999-10-29",
+      "yrs": 3,
+      "inj": "Questionable",
+      "inj_body": "Shoulder",
+      "val": 1074,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "4972",
@@ -1998,7 +2141,7 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 960,
+      "val": 1015,
       "src": "market",
       "status": "Bench"
      },
@@ -2012,23 +2155,9 @@
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 935,
+      "val": 876,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "nfl": "MIA",
-      "age": 24.2,
-      "birth": "2002-09-19",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 875,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "13289",
@@ -2040,23 +2169,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 819,
+      "val": 826,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "11630",
-      "name": "Roman Wilson",
-      "pos": "WR",
-      "nfl": "PIT",
-      "age": 25.5,
-      "birth": "2001-06-19",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 792,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "6783",
@@ -2068,7 +2183,35 @@
       "yrs": 6,
       "inj": null,
       "inj_body": null,
-      "val": 760,
+      "val": 777,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "nfl": "MIA",
+      "age": 24.2,
+      "birth": "2002-09-19",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 608,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "11630",
+      "name": "Roman Wilson",
+      "pos": "WR",
+      "nfl": "PIT",
+      "age": 25.5,
+      "birth": "2001-06-19",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 581,
       "src": "market",
       "status": "Bench"
      }
@@ -2078,51 +2221,50 @@
       "season": 2027,
       "round": 1,
       "from": 11,
-      "val": 2581,
+      "val": 2609,
       "slot": "Late"
      },
      {
       "season": 2027,
       "round": 2,
       "from": 1,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 7,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 8,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 11,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 62662,
-    "pickVal": 7735,
-    "total": 70397,
+    "playerVal": 62373,
+    "pickVal": 7729,
+    "total": 70102,
     "wage": 25.5,
     "youngShare": 42,
     "oldShare": 11,
     "drank": 2,
     "window": "Dynasty power",
-    "allplay": 6.82,
-    "luck": -2.82,
-    "proj": 5.1,
-    "strength": 141.9,
-    "fcCount": 23,
+    "allplay": 7.55,
+    "luck": -2.55,
+    "proj": 5.6,
+    "strength": 135.2,
     "sched": [
      {
       "w": 1,
@@ -2207,6 +2349,13 @@
       "pts": 88.62,
       "oppPts": 98.66,
       "ap": 1
+     },
+     {
+      "w": 13,
+      "opp": 4,
+      "pts": 138.32,
+      "oppPts": 76.4,
+      "ap": 8
      }
     ],
     "breakdown": {
@@ -2234,23 +2383,9 @@
       "yrs": 0,
       "inj": "IR",
       "inj_body": "Ankle",
-      "val": 4927,
+      "val": 5071,
       "src": "market",
       "status": "IR"
-     },
-     {
-      "id": "7569",
-      "name": "Nico Collins",
-      "pos": "WR",
-      "nfl": "HOU",
-      "age": 27.7,
-      "birth": "1999-03-19",
-      "yrs": 5,
-      "inj": null,
-      "inj_body": null,
-      "val": 4222,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "12522",
@@ -2262,21 +2397,21 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 3590,
+      "val": 4088,
       "src": "market",
       "status": "Starter"
      },
      {
-      "id": "6797",
-      "name": "Justin Herbert",
-      "pos": "QB",
-      "nfl": "LAC",
-      "age": 28.7,
-      "birth": "1998-03-10",
-      "yrs": 6,
-      "inj": "Questionable",
-      "inj_body": "Concussion",
-      "val": 3496,
+      "id": "7569",
+      "name": "Nico Collins",
+      "pos": "WR",
+      "nfl": "HOU",
+      "age": 27.7,
+      "birth": "1999-03-19",
+      "yrs": 5,
+      "inj": null,
+      "inj_body": null,
+      "val": 3907,
       "src": "market",
       "status": "Starter"
      },
@@ -2290,7 +2425,21 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 3404,
+      "val": 3485,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "6797",
+      "name": "Justin Herbert",
+      "pos": "QB",
+      "nfl": "LAC",
+      "age": 28.7,
+      "birth": "1998-03-10",
+      "yrs": 6,
+      "inj": null,
+      "inj_body": null,
+      "val": 3477,
       "src": "market",
       "status": "Starter"
      },
@@ -2304,7 +2453,7 @@
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 2847,
+      "val": 2888,
       "src": "market",
       "status": "Starter"
      },
@@ -2318,23 +2467,9 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 2830,
+      "val": 2752,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "13286",
-      "name": "Jadarian Price",
-      "pos": "RB",
-      "nfl": "SEA",
-      "age": 23.1,
-      "birth": "2003-10-09",
-      "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Knee - ACL",
-      "val": 2494,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "9224",
@@ -2346,7 +2481,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2416,
+      "val": 2398,
       "src": "market",
       "status": "Starter"
      },
@@ -2360,21 +2495,21 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2188,
+      "val": 2319,
       "src": "market",
       "status": "Starter"
      },
      {
-      "id": "1373",
-      "name": "Geno Smith",
-      "pos": "QB",
-      "nfl": "NYJ",
-      "age": 36.1,
-      "birth": "1990-10-10",
-      "yrs": 13,
-      "inj": null,
-      "inj_body": null,
-      "val": 1617,
+      "id": "13286",
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "nfl": "SEA",
+      "age": 23.1,
+      "birth": "2003-10-09",
+      "yrs": 0,
+      "inj": "IR",
+      "inj_body": "Knee - ACL",
+      "val": 2112,
       "src": "market",
       "status": "Bench"
      },
@@ -2388,7 +2523,7 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 1537,
+      "val": 1678,
       "src": "market",
       "status": "Bench"
      },
@@ -2402,9 +2537,23 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 1319,
+      "val": 1465,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
+     },
+     {
+      "id": "1373",
+      "name": "Geno Smith",
+      "pos": "QB",
+      "nfl": "NYJ",
+      "age": 36.1,
+      "birth": "1990-10-10",
+      "yrs": 13,
+      "inj": null,
+      "inj_body": null,
+      "val": 1453,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "8110",
@@ -2416,7 +2565,7 @@
       "yrs": 4,
       "inj": "Out",
       "inj_body": "Knee",
-      "val": 1277,
+      "val": 1253,
       "src": "market",
       "status": "Bench"
      },
@@ -2430,7 +2579,21 @@
       "yrs": 3,
       "inj": "IR",
       "inj_body": "Neck",
-      "val": 1193,
+      "val": 1171,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "11610",
+      "name": "Malik Washington",
+      "pos": "WR",
+      "nfl": "MIA",
+      "age": 25.9,
+      "birth": "2001-01-04",
+      "yrs": 2,
+      "inj": "IR",
+      "inj_body": "Knee - ACL",
+      "val": 1104,
       "src": "market",
       "status": "Bench"
      },
@@ -2444,9 +2607,9 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 1171,
+      "val": 1103,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "13394",
@@ -2458,23 +2621,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1154,
+      "val": 1041,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "11610",
-      "name": "Malik Washington",
-      "pos": "WR",
-      "nfl": "MIA",
-      "age": 25.9,
-      "birth": "2001-01-04",
-      "yrs": 2,
-      "inj": "IR",
-      "inj_body": "Knee - ACL",
-      "val": 1103,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "12536",
@@ -2486,22 +2635,8 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Toe",
-      "val": 1029,
+      "val": 1003,
       "src": "market",
-      "status": "Taxi"
-     },
-     {
-      "id": "13348",
-      "name": "J'Mari Taylor",
-      "pos": "RB",
-      "nfl": "JAX",
-      "age": 24,
-      "birth": "2002-03-15",
-      "yrs": 0,
-      "inj": null,
-      "inj_body": null,
-      "val": 900,
-      "src": "est",
       "status": "Taxi"
      },
      {
@@ -2512,11 +2647,25 @@
       "age": 24.3,
       "birth": "2002-08-30",
       "yrs": 3,
-      "inj": "IR",
+      "inj": "Questionable",
       "inj_body": "Abdomen",
-      "val": 899,
+      "val": 885,
       "src": "market",
       "status": "Bench"
+     },
+     {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "nfl": "DET",
+      "age": 27.8,
+      "birth": "1999-03-02",
+      "yrs": 4,
+      "inj": "Questionable",
+      "inj_body": "Back",
+      "val": 876,
+      "src": "market",
+      "status": "IR"
      },
      {
       "id": "12497",
@@ -2528,23 +2677,23 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 438,
+      "val": 387,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "8205",
-      "name": "Isiah Pacheco",
+      "id": "13348",
+      "name": "J'Mari Taylor",
       "pos": "RB",
-      "nfl": "DET",
-      "age": 27.8,
-      "birth": "1999-03-02",
-      "yrs": 4,
-      "inj": "IR",
-      "inj_body": "Back",
-      "val": 407,
+      "nfl": "JAX",
+      "age": 24.7,
+      "birth": "2002-03-15",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 15,
       "src": "market",
-      "status": "IR"
+      "status": "Taxi"
      }
     ],
     "picks": [
@@ -2552,44 +2701,43 @@
       "season": 2027,
       "round": 3,
       "from": 2,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 2,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 12,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 2,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 46458,
-    "pickVal": 5068,
-    "total": 51526,
+    "playerVal": 45931,
+    "pickVal": 4978,
+    "total": 50909,
     "wage": 26.0,
-    "youngShare": 46,
-    "oldShare": 10,
+    "youngShare": 45,
+    "oldShare": 9,
     "drank": 10,
     "window": "Rebuild",
-    "allplay": 3.82,
-    "luck": -0.82,
-    "proj": 3.7,
-    "strength": 122.9,
-    "fcCount": 22,
+    "allplay": 4.09,
+    "luck": -1.09,
+    "proj": 3.3,
+    "strength": 117.8,
     "sched": [
      {
       "w": 1,
@@ -2674,6 +2822,13 @@
       "pts": 135.24,
       "oppPts": 104.42,
       "ap": 4
+     },
+     {
+      "w": 13,
+      "opp": 9,
+      "pts": 112.86,
+      "oppPts": 120.4,
+      "ap": 3
      }
     ],
     "breakdown": {
@@ -2699,9 +2854,9 @@
       "age": 24.7,
       "birth": "2002-03-20",
       "yrs": 3,
-      "inj": null,
-      "inj_body": null,
-      "val": 10818,
+      "inj": "Questionable",
+      "inj_body": "Ankle",
+      "val": 10797,
       "src": "market",
       "status": "Starter"
      },
@@ -2715,7 +2870,7 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 8945,
+      "val": 9119,
       "src": "market",
       "status": "Starter"
      },
@@ -2727,9 +2882,9 @@
       "age": 30.0,
       "birth": "1996-12-10",
       "yrs": 6,
-      "inj": "Questionable",
-      "inj_body": "Ankle",
-      "val": 8023,
+      "inj": null,
+      "inj_body": null,
+      "val": 7774,
       "src": "market",
       "status": "Starter"
      },
@@ -2743,7 +2898,7 @@
       "yrs": 3,
       "inj": "IR",
       "inj_body": "Knee - MCL",
-      "val": 6055,
+      "val": 6095,
       "src": "market",
       "status": "IR"
      },
@@ -2757,9 +2912,9 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 3322,
+      "val": 3233,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "8150",
@@ -2771,23 +2926,9 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 2644,
+      "val": 2385,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "3198",
-      "name": "Derrick Henry",
-      "pos": "RB",
-      "nfl": "BAL",
-      "age": 32.9,
-      "birth": "1994-01-04",
-      "yrs": 10,
-      "inj": null,
-      "inj_body": null,
-      "val": 2398,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "4892",
@@ -2799,35 +2940,21 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 2137,
+      "val": 2368,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "5859",
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "nfl": "NE",
-      "age": 29.4,
-      "birth": "1997-06-30",
-      "yrs": 7,
-      "inj": "IR",
-      "inj_body": "Hamstring",
-      "val": 2097,
-      "src": "market",
-      "status": "IR"
-     },
-     {
-      "id": "2216",
-      "name": "Mike Evans",
-      "pos": "WR",
-      "nfl": "SF",
-      "age": 33.3,
-      "birth": "1993-08-21",
-      "yrs": 12,
-      "inj": "Questionable",
-      "inj_body": "Achilles",
-      "val": 1983,
+      "id": "3198",
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "nfl": "BAL",
+      "age": 32.9,
+      "birth": "1994-01-04",
+      "yrs": 10,
+      "inj": null,
+      "inj_body": null,
+      "val": 2292,
       "src": "market",
       "status": "Starter"
      },
@@ -2841,9 +2968,37 @@
       "yrs": 14,
       "inj": null,
       "inj_body": null,
-      "val": 1940,
+      "val": 2018,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "2216",
+      "name": "Mike Evans",
+      "pos": "WR",
+      "nfl": "SF",
+      "age": 33.3,
+      "birth": "1993-08-21",
+      "yrs": 12,
+      "inj": "Questionable",
+      "inj_body": "Achilles",
+      "val": 1827,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "5859",
+      "name": "A.J. Brown",
+      "pos": "WR",
+      "nfl": "NE",
+      "age": 29.4,
+      "birth": "1997-06-30",
+      "yrs": 7,
+      "inj": "IR",
+      "inj_body": "Hamstring",
+      "val": 1803,
+      "src": "market",
+      "status": "IR"
      },
      {
       "id": "5872",
@@ -2853,23 +3008,9 @@
       "age": 30.9,
       "birth": "1996-01-15",
       "yrs": 7,
-      "inj": "Out",
+      "inj": "Questionable",
       "inj_body": "Shoulder",
-      "val": 1390,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11603",
-      "name": "AJ Barner",
-      "pos": "TE",
-      "nfl": "SEA",
-      "age": 24.6,
-      "birth": "2002-05-03",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1195,
+      "val": 1331,
       "src": "market",
       "status": "Bench"
      },
@@ -2883,7 +3024,7 @@
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 1185,
+      "val": 1310,
       "src": "market",
       "status": "Starter"
      },
@@ -2897,21 +3038,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1129,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "13322",
-      "name": "Sam Roush",
-      "pos": "TE",
-      "nfl": "CHI",
-      "age": 23.2,
-      "birth": "2003-09-06",
-      "yrs": 0,
-      "inj": null,
-      "inj_body": null,
-      "val": 1021,
+      "val": 1113,
       "src": "market",
       "status": "Starter"
      },
@@ -2925,9 +3052,23 @@
       "yrs": 13,
       "inj": null,
       "inj_body": null,
-      "val": 916,
+      "val": 1073,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
+     },
+     {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "nfl": "DET",
+      "age": 25.3,
+      "birth": "2001-07-30",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1017,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "11655",
@@ -2937,11 +3078,25 @@
       "age": 27.0,
       "birth": "1999-11-23",
       "yrs": 2,
-      "inj": "IR",
+      "inj": "Questionable",
       "inj_body": "Hamstring",
-      "val": 736,
+      "val": 834,
       "src": "market",
       "status": "Bench"
+     },
+     {
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "nfl": "DET",
+      "age": 24.8,
+      "birth": "2002-02-20",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 745,
+      "src": "market",
+      "status": "Taxi"
      },
      {
       "id": "11569",
@@ -2958,18 +3113,32 @@
       "status": "Taxi"
      },
      {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "nfl": "DET",
-      "age": 24.8,
-      "birth": "2002-02-20",
-      "yrs": 1,
+      "id": "11643",
+      "name": "Jaylen Wright",
+      "pos": "RB",
+      "nfl": "MIA",
+      "age": 23.7,
+      "birth": "2003-04-01",
+      "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 637,
+      "val": 636,
       "src": "market",
-      "status": "Taxi"
+      "status": "Bench"
+     },
+     {
+      "id": "9504",
+      "name": "Kayshon Boutte",
+      "pos": "WR",
+      "nfl": "HOU",
+      "age": 24.6,
+      "birth": "2002-05-07",
+      "yrs": 3,
+      "inj": "Out",
+      "inj_body": "Hip",
+      "val": 560,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "19",
@@ -2981,21 +3150,7 @@
       "yrs": 18,
       "inj": null,
       "inj_body": null,
-      "val": 370,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11729",
-      "name": "Sione Vaki",
-      "pos": "RB",
-      "nfl": "DET",
-      "age": 25.3,
-      "birth": "2001-07-30",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 329,
+      "val": 288,
       "src": "market",
       "status": "Bench"
      },
@@ -3019,51 +3174,50 @@
       "season": 2027,
       "round": 3,
       "from": 3,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 11,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 3,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 3,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 3,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 60042,
-    "pickVal": 6989,
-    "total": 67031,
+    "playerVal": 59390,
+    "pickVal": 6897,
+    "total": 66287,
     "wage": 27.9,
-    "youngShare": 31,
+    "youngShare": 30,
     "oldShare": 37,
     "drank": 4,
     "window": "Dynasty power",
-    "allplay": 9.45,
-    "luck": -1.45,
-    "proj": 9.5,
-    "strength": 153.3,
-    "fcCount": 22,
+    "allplay": 10.27,
+    "luck": -2.27,
+    "proj": 8.8,
+    "strength": 152.9,
     "sched": [
      {
       "w": 1,
@@ -3148,20 +3302,27 @@
       "pts": 139.08,
       "oppPts": 179.94,
       "ap": 6
+     },
+     {
+      "w": 13,
+      "opp": 8,
+      "pts": 144.52,
+      "oppPts": 159.4,
+      "ap": 9
      }
     ],
     "breakdown": {
      "by": "simone",
-     "asOf": 11,
-     "headline": "8-2, Three of the Six Most Valuable Players, and the Oldest Roster in the League",
+     "asOf": 14,
+     "headline": "8-5, Three Straight Losses, and Still the Oldest Roster in the League",
      "p": [
-      "Here's what I'm hearing: the champs don't care how old they are as long as they're 8-2. Send Nudes scores 176.1 a game, second in the league, its all-play record of 8.36 wins is second, and it projects for 11.5 wins. It's third in dynasty value at 69,261, down 1,012 since last Sunday.",
-      "The top is elite. Jahmyr Gibbs (10,454), Ja'Marr Chase (9,211) and Joe Burrow (7,919) are the second, fourth and sixth most valuable players in the league, and Chase gained 406 and Burrow 228 this week. The drops were everywhere else: Kyren Williams lost 719, A.J. Brown lost 500 and is on injured reserve, Tyler Warren lost 277 and Derrick Henry 237.",
-      "Forty percent of the value is in players 29 or older, the highest share in the league, and the weighted age, 28.4, is the oldest. The quarterback room is Burrow, Kirk Cousins, Baker Mayfield and, since Dec. 2, Joe Flacco (41.9), who replaced Aaron Rodgers. Send Nudes has spent $60 of FAAB all season, $30 of it in the Dec. 2 waiver run on Sam Roush, Tyrone Tracy Jr., AJ Barner and Flacco. Roush replaced Mike Gesicki at tight end.",
-      "The picks don't help much. Send Nudes holds its own 2027 third, Ben Football Team's 2027 third and its own 2028 first, second and third: 6,837, eighth in the league. Its 2027 first and second belong to Very Naughty Boys."
+      "Here's what I'm hearing: the champs are limping into the playoffs. Send Nudes is 8-5 and has lost three straight, but it scores 168.1 a game, second in the league, and its all-play record of 10.27 wins is also second. Its luck factor, -2.27, is the second-worst, and it has played the third-toughest schedule, 139.8 points allowed a game. It projects for 8.8 wins. Dynasty value is 66,287, fourth, down 744 since last Sunday.",
+      "The top of this roster is still the envy of the league. Jahmyr Gibbs (10,797) is the most valuable player in the league, Ja'Marr Chase (9,119, up 174) is fifth and Joe Burrow (7,774) is eighth. Burrow lost 249 this week, and the rest of the losses came from the veterans: A.J. Brown lost 294 on injured reserve, Kyren Williams 259, Mike Evans 156 and Derrick Henry 106. Baker Mayfield gained 231 on the bench, and Sione Vaki went from 329 to 1,017, which tells you the market thinks he's the man if Gibbs' ankle doesn't cooperate.",
+      "Thirty-seven percent of the value is in players 29 or older, the highest share in the league, and the weighted age, 27.9, is the oldest. Puka Nacua (6,095) sits on injured reserve. On Wednesday Send Nudes paid $3 for Dolphins back Jaylen Wright, cutting Sam Roush, and $2 for Texans receiver Kayshon Boutte, cutting AJ Barner. Boutte was ruled out Friday with a hip injury. Wright could get real work with Ollie Gordon II doubtful, in an offense implied for 12.0. Send Nudes has $35 left.",
+      "The picks don't move the needle: its own 2027 third, Ben Football Team's 2027 third and its own 2028 first, second and third, worth 6,897, eighth in the league. Its 2027 first and second belong to Very Naughty Boys."
      ],
-     "verdict": "The best roster in the league for the next six weeks, and one of the fastest-aging.",
-     "move": "Win the title now. In the offseason, sell Henry, Cousins and Mike Evans before the market does it for you."
+     "verdict": "The most valuable player in the league, the oldest roster in the league, and a three-game skid at the worst time.",
+     "move": "Play for the title with Gibbs and Chase. In the offseason, sell Henry, Evans and Cousins while someone still pays for them."
     }
    },
    "4": {
@@ -3176,9 +3337,23 @@
       "yrs": 2,
       "inj": "Out",
       "inj_body": "Ankle",
-      "val": 6305,
+      "val": 6273,
       "src": "market",
       "status": "IR"
+     },
+     {
+      "id": "11576",
+      "name": "Braelon Allen",
+      "pos": "RB",
+      "nfl": "NYJ",
+      "age": 22.9,
+      "birth": "2004-01-20",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1943,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "7553",
@@ -3188,9 +3363,23 @@
       "age": 26.2,
       "birth": "2000-10-06",
       "yrs": 5,
+      "inj": "Questionable",
+      "inj_body": "Foot",
+      "val": 1841,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "12492",
+      "name": "Pat Bryant",
+      "pos": "WR",
+      "nfl": "DEN",
+      "age": 24.0,
+      "birth": "2002-12-10",
+      "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1908,
+      "val": 1810,
       "src": "market",
       "status": "Starter"
      },
@@ -3204,23 +3393,9 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1791,
+      "val": 1712,
       "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11576",
-      "name": "Braelon Allen",
-      "pos": "RB",
-      "nfl": "NYJ",
-      "age": 22.9,
-      "birth": "2004-01-20",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1777,
-      "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "13274",
@@ -3232,21 +3407,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1706,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "13296",
-      "name": "Caleb Douglas",
-      "pos": "WR",
-      "nfl": "MIA",
-      "age": 23.2,
-      "birth": "2003-09-09",
-      "yrs": 0,
-      "inj": null,
-      "inj_body": null,
-      "val": 1670,
+      "val": 1593,
       "src": "market",
       "status": "Starter"
      },
@@ -3260,23 +3421,23 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1636,
+      "val": 1574,
       "src": "market",
       "status": "Starter"
      },
      {
-      "id": "7527",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "nfl": "SF",
-      "age": 28.2,
-      "birth": "1998-09-05",
-      "yrs": 5,
-      "inj": "Questionable",
-      "inj_body": "Ankle",
-      "val": 1447,
+      "id": "13296",
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "nfl": "MIA",
+      "age": 23.2,
+      "birth": "2003-09-09",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 1561,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "11638",
@@ -3288,51 +3449,9 @@
       "yrs": 2,
       "inj": "IR",
       "inj_body": "Knee - PCL",
-      "val": 1339,
+      "val": 1286,
       "src": "market",
       "status": "IR"
-     },
-     {
-      "id": "13272",
-      "name": "Carson Beck",
-      "pos": "QB",
-      "nfl": "ARI",
-      "age": 24.0,
-      "birth": "2002-11-19",
-      "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Back",
-      "val": 1336,
-      "src": "market",
-      "status": "Taxi"
-     },
-     {
-      "id": "12492",
-      "name": "Pat Bryant",
-      "pos": "WR",
-      "nfl": "DEN",
-      "age": 24.0,
-      "birth": "2002-12-10",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 1254,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "13419",
-      "name": "Jaydn Ott",
-      "pos": "RB",
-      "nfl": "KC",
-      "age": 23,
-      "birth": "2002-12-16",
-      "yrs": 0,
-      "inj": null,
-      "inj_body": null,
-      "val": 1200,
-      "src": "est",
-      "status": "Starter"
      },
      {
       "id": "11292",
@@ -3344,9 +3463,51 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1021,
+      "val": 1074,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "nfl": "BUF",
+      "age": 23.5,
+      "birth": "2003-05-17",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1029,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "9754",
+      "name": "Quentin Johnston",
+      "pos": "WR",
+      "nfl": "LAC",
+      "age": 25.2,
+      "birth": "2001-09-06",
+      "yrs": 3,
+      "inj": null,
+      "inj_body": null,
+      "val": 1018,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "13272",
+      "name": "Carson Beck",
+      "pos": "QB",
+      "nfl": "ARI",
+      "age": 24.0,
+      "birth": "2002-11-19",
+      "yrs": 0,
+      "inj": "Out",
+      "inj_body": "Back",
+      "val": 968,
+      "src": "market",
+      "status": "Taxi"
      },
      {
       "id": "12498",
@@ -3358,35 +3519,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 691,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "12510",
-      "name": "Jalen Milroe",
-      "pos": "QB",
-      "nfl": "SEA",
-      "age": 24.0,
-      "birth": "2002-12-13",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 526,
-      "src": "market",
-      "status": "Taxi"
-     },
-     {
-      "id": "13302",
-      "name": "Adam Randall",
-      "pos": "RB",
-      "nfl": "BAL",
-      "age": 22.4,
-      "birth": "2004-07-14",
-      "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Coach's Decision",
-      "val": 496,
+      "val": 942,
       "src": "market",
       "status": "Bench"
      },
@@ -3400,9 +3533,51 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 448,
+      "val": 697,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "13302",
+      "name": "Adam Randall",
+      "pos": "RB",
+      "nfl": "BAL",
+      "age": 22.4,
+      "birth": "2004-07-14",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 534,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "12510",
+      "name": "Jalen Milroe",
+      "pos": "QB",
+      "nfl": "SEA",
+      "age": 24.0,
+      "birth": "2002-12-13",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 412,
+      "src": "market",
+      "status": "Taxi"
+     },
+     {
+      "id": "11577",
+      "name": "Will Shipley",
+      "pos": "RB",
+      "nfl": "PHI",
+      "age": 24.3,
+      "birth": "2002-08-29",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 347,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "13402",
@@ -3428,7 +3603,7 @@
       "yrs": 0,
       "inj": "IR",
       "inj_body": "Knee",
-      "val": 320,
+      "val": 258,
       "src": "market",
       "status": "Bench"
      },
@@ -3440,25 +3615,11 @@
       "age": 23.5,
       "birth": "2003-05-28",
       "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Coach's Decision",
-      "val": 288,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "12547",
-      "name": "Kyle Williams",
-      "pos": "WR",
-      "nfl": "NE",
-      "age": 24.0,
-      "birth": "2002-11-13",
-      "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 251,
+      "val": 233,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
       "id": "12485",
@@ -3470,23 +3631,23 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 235,
+      "val": 193,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
-      "id": "12531",
-      "name": "Trevor Etienne",
-      "pos": "RB",
-      "nfl": "CAR",
-      "age": 22.4,
-      "birth": "2004-07-09",
+      "id": "12547",
+      "name": "Kyle Williams",
+      "pos": "WR",
+      "nfl": "NE",
+      "age": 24.0,
+      "birth": "2002-11-13",
       "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 148,
+      "inj": "Out",
+      "inj_body": "Coach's Decision",
+      "val": 189,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      }
     ],
     "picks": [
@@ -3494,107 +3655,106 @@
       "season": 2027,
       "round": 1,
       "from": 4,
-      "val": 5003,
+      "val": 5095,
       "slot": "Early"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 5,
-      "val": 3295,
-      "slot": "Mid"
+      "val": 2609,
+      "slot": "Late"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 7,
-      "val": 3295,
+      "val": 3355,
       "slot": "Mid"
      },
      {
       "season": 2027,
       "round": 2,
       "from": 4,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 2,
       "from": 6,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 2,
       "from": 12,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 7,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 9,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 1,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 4,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 4,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 4,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 5,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 28131,
-    "pickVal": 26841,
-    "total": 54972,
-    "wage": 24.4,
-    "youngShare": 80,
+    "playerVal": 27825,
+    "pickVal": 26193,
+    "total": 54018,
+    "wage": 24.2,
+    "youngShare": 81,
     "oldShare": 0,
     "drank": 9,
     "window": "Rebuild",
     "allplay": 1.91,
     "luck": 1.09,
-    "proj": 3.2,
-    "strength": 75.3,
-    "fcCount": 22,
+    "proj": 3.1,
+    "strength": 80.6,
     "sched": [
      {
       "w": 1,
@@ -3679,6 +3839,13 @@
       "pts": 104.42,
       "oppPts": 135.24,
       "ap": 3
+     },
+     {
+      "w": 13,
+      "opp": 1,
+      "pts": 76.4,
+      "oppPts": 138.32,
+      "ap": 0
      }
     ],
     "breakdown": {
@@ -3706,7 +3873,21 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 6336,
+      "val": 6513,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "nfl": "MIN",
+      "age": 27.5,
+      "birth": "1999-06-16",
+      "yrs": 6,
+      "inj": null,
+      "inj_body": null,
+      "val": 6306,
       "src": "market",
       "status": "Starter"
      },
@@ -3718,9 +3899,9 @@
       "age": 23.3,
       "birth": "2003-07-28",
       "yrs": 2,
-      "inj": "Questionable",
-      "inj_body": "Heel",
-      "val": 6331,
+      "inj": null,
+      "inj_body": null,
+      "val": 6056,
       "src": "market",
       "status": "Starter"
      },
@@ -3734,35 +3915,7 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 5922,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "6794",
-      "name": "Justin Jefferson",
-      "pos": "WR",
-      "nfl": "MIN",
-      "age": 27.5,
-      "birth": "1999-06-16",
-      "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 5909,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "6804",
-      "name": "Jordan Love",
-      "pos": "QB",
-      "nfl": "GB",
-      "age": 28.1,
-      "birth": "1998-11-02",
-      "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 5247,
+      "val": 5662,
       "src": "market",
       "status": "Starter"
      },
@@ -3776,7 +3929,21 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 5016,
+      "val": 5312,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "6804",
+      "name": "Jordan Love",
+      "pos": "QB",
+      "nfl": "GB",
+      "age": 28.1,
+      "birth": "1998-11-02",
+      "yrs": 6,
+      "inj": null,
+      "inj_body": null,
+      "val": 5248,
       "src": "market",
       "status": "Starter"
      },
@@ -3788,9 +3955,9 @@
       "age": 27.6,
       "birth": "1999-05-12",
       "yrs": 4,
-      "inj": "Questionable",
-      "inj_body": "Concussion",
-      "val": 4066,
+      "inj": null,
+      "inj_body": null,
+      "val": 4371,
       "src": "market",
       "status": "Starter"
      },
@@ -3804,21 +3971,7 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 2202,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "4983",
-      "name": "DJ Moore",
-      "pos": "WR",
-      "nfl": "BUF",
-      "age": 29.6,
-      "birth": "1997-04-14",
-      "yrs": 8,
-      "inj": null,
-      "inj_body": null,
-      "val": 2169,
+      "val": 2482,
       "src": "market",
       "status": "Starter"
      },
@@ -3832,21 +3985,7 @@
       "yrs": 7,
       "inj": null,
       "inj_body": null,
-      "val": 1978,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "7543",
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "nfl": "NO",
-      "age": 27.8,
-      "birth": "1999-01-26",
-      "yrs": 5,
-      "inj": null,
-      "inj_body": null,
-      "val": 1868,
+      "val": 2076,
       "src": "market",
       "status": "Starter"
      },
@@ -3860,9 +3999,37 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1708,
+      "val": 2045,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "7543",
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "nfl": "NO",
+      "age": 27.8,
+      "birth": "1999-01-26",
+      "yrs": 5,
+      "inj": null,
+      "inj_body": null,
+      "val": 2039,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "4983",
+      "name": "DJ Moore",
+      "pos": "WR",
+      "nfl": "BUF",
+      "age": 29.6,
+      "birth": "1997-04-14",
+      "yrs": 8,
+      "inj": null,
+      "inj_body": null,
+      "val": 2037,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "2449",
@@ -3874,7 +4041,7 @@
       "yrs": 11,
       "inj": null,
       "inj_body": null,
-      "val": 1616,
+      "val": 1361,
       "src": "market",
       "status": "Bench"
      },
@@ -3888,7 +4055,7 @@
       "yrs": 10,
       "inj": null,
       "inj_body": null,
-      "val": 1341,
+      "val": 1240,
       "src": "market",
       "status": "Bench"
      },
@@ -3902,23 +4069,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1293,
+      "val": 1236,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "8121",
-      "name": "Romeo Doubs",
-      "pos": "WR",
-      "nfl": "NE",
-      "age": 26.6,
-      "birth": "2000-04-13",
-      "yrs": 4,
-      "inj": "Questionable",
-      "inj_body": "Shoulder",
-      "val": 1204,
-      "src": "market",
-      "status": "IR"
      },
      {
       "id": "6803",
@@ -3930,7 +4083,7 @@
       "yrs": 6,
       "inj": null,
       "inj_body": null,
-      "val": 1198,
+      "val": 1172,
       "src": "market",
       "status": "Bench"
      },
@@ -3944,37 +4097,37 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1120,
+      "val": 1078,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "2505",
-      "name": "Darren Waller",
-      "pos": "TE",
-      "nfl": "CAR",
-      "age": 34.2,
-      "birth": "1992-09-13",
-      "yrs": 11,
+      "id": "8121",
+      "name": "Romeo Doubs",
+      "pos": "WR",
+      "nfl": "NE",
+      "age": 26.6,
+      "birth": "2000-04-13",
+      "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 786,
+      "val": 1033,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "12467",
-      "name": "Jordan James",
+      "id": "11579",
+      "name": "Audric Estime",
       "pos": "RB",
-      "nfl": "SF",
-      "age": 22,
-      "birth": "2004-03-29",
-      "yrs": 1,
+      "nfl": "NO",
+      "age": 23.2,
+      "birth": "2003-09-06",
+      "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 700,
-      "src": "est",
-      "status": "Taxi"
+      "val": 820,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "8154",
@@ -3986,37 +4139,37 @@
       "yrs": 4,
       "inj": "IR",
       "inj_body": "Hamstring",
-      "val": 619,
+      "val": 645,
       "src": "market",
       "status": "IR"
      },
      {
-      "id": "11577",
-      "name": "Will Shipley",
-      "pos": "RB",
-      "nfl": "PHI",
-      "age": 24.3,
-      "birth": "2002-08-29",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 528,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "4177",
-      "name": "Mack Hollins",
-      "pos": "WR",
-      "nfl": "NE",
-      "age": 33.2,
-      "birth": "1993-09-16",
+      "id": "4033",
+      "name": "David Njoku",
+      "pos": "TE",
+      "nfl": "LAC",
+      "age": 30.4,
+      "birth": "1996-07-10",
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 391,
+      "val": 353,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
+     },
+     {
+      "id": "12467",
+      "name": "Jordan James",
+      "pos": "RB",
+      "nfl": "SF",
+      "age": 22.7,
+      "birth": "2004-03-29",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 61,
+      "src": "market",
+      "status": "Taxi"
      }
     ],
     "picks": [
@@ -4024,58 +4177,57 @@
       "season": 2027,
       "round": 2,
       "from": 5,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 5,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 10,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 5,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 5,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 1,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 59548,
-    "pickVal": 8644,
-    "total": 68192,
-    "wage": 27.2,
+    "playerVal": 59146,
+    "pickVal": 8537,
+    "total": 67683,
+    "wage": 27.0,
     "youngShare": 26,
-    "oldShare": 18,
+    "oldShare": 16,
     "drank": 3,
     "window": "Dynasty power",
-    "allplay": 8.55,
+    "allplay": 9.55,
     "luck": -0.55,
-    "proj": 9.6,
-    "strength": 158.9,
-    "fcCount": 22,
+    "proj": 9.8,
+    "strength": 153.4,
     "sched": [
      {
       "w": 1,
@@ -4160,6 +4312,13 @@
       "pts": 137.44,
       "oppPts": 188.28,
       "ap": 5
+     },
+     {
+      "w": 13,
+      "opp": 7,
+      "pts": 171.02,
+      "oppPts": 126.44,
+      "ap": 11
      }
     ],
     "breakdown": {
@@ -4185,9 +4344,9 @@
       "age": 21.9,
       "birth": "2005-01-19",
       "yrs": 0,
-      "inj": "Questionable",
-      "inj_body": "Shoulder",
-      "val": 4284,
+      "inj": null,
+      "inj_body": null,
+      "val": 5306,
       "src": "market",
       "status": "Starter"
      },
@@ -4201,21 +4360,7 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Knee - Meniscus",
-      "val": 3945,
-      "src": "market",
-      "status": "IR"
-     },
-     {
-      "id": "6904",
-      "name": "Jalen Hurts",
-      "pos": "QB",
-      "nfl": "PHI",
-      "age": 28.3,
-      "birth": "1998-08-07",
-      "yrs": 6,
-      "inj": "IR",
-      "inj_body": "Calf",
-      "val": 3251,
+      "val": 3786,
       "src": "market",
       "status": "IR"
      },
@@ -4229,9 +4374,23 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 2955,
+      "val": 3388,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "6904",
+      "name": "Jalen Hurts",
+      "pos": "QB",
+      "nfl": "PHI",
+      "age": 28.3,
+      "birth": "1998-08-07",
+      "yrs": 6,
+      "inj": "IR",
+      "inj_body": "Calf",
+      "val": 3101,
+      "src": "market",
+      "status": "IR"
      },
      {
       "id": "13294",
@@ -4243,7 +4402,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 2459,
+      "val": 2376,
       "src": "market",
       "status": "Starter"
      },
@@ -4255,11 +4414,11 @@
       "age": 23.0,
       "birth": "2003-12-14",
       "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Ankle",
-      "val": 2228,
+      "inj": null,
+      "inj_body": null,
+      "val": 2205,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "13275",
@@ -4269,11 +4428,25 @@
       "age": 23.9,
       "birth": "2002-12-21",
       "yrs": 0,
-      "inj": "Out",
-      "inj_body": "Coach's Decision",
-      "val": 2010,
+      "inj": null,
+      "inj_body": null,
+      "val": 2035,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "11628",
+      "name": "Marvin Harrison Jr.",
+      "pos": "WR",
+      "nfl": "HOU",
+      "age": 24.3,
+      "birth": "2002-08-11",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1966,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "11646",
@@ -4285,21 +4458,7 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 1989,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "11628",
-      "name": "Marvin Harrison Jr.",
-      "pos": "WR",
-      "nfl": "HOU",
-      "age": 24.3,
-      "birth": "2002-08-11",
-      "yrs": 2,
-      "inj": "Questionable",
-      "inj_body": "Hamstring",
-      "val": 1855,
+      "val": 1885,
       "src": "market",
       "status": "Starter"
      },
@@ -4313,21 +4472,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1812,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "11557",
-      "name": "Joe Milton",
-      "pos": "QB",
-      "nfl": "PHI",
-      "age": 26.7,
-      "birth": "2000-03-06",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1742,
+      "val": 1745,
       "src": "market",
       "status": "Starter"
      },
@@ -4341,7 +4486,7 @@
       "yrs": 0,
       "inj": "IR",
       "inj_body": "Ankle",
-      "val": 1624,
+      "val": 1655,
       "src": "market",
       "status": "Bench"
      },
@@ -4355,7 +4500,21 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1368,
+      "val": 1520,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "11557",
+      "name": "Joe Milton",
+      "pos": "QB",
+      "nfl": "PHI",
+      "age": 26.7,
+      "birth": "2000-03-06",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1511,
       "src": "market",
       "status": "Starter"
      },
@@ -4369,7 +4528,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1346,
+      "val": 1463,
       "src": "market",
       "status": "Taxi"
      },
@@ -4383,63 +4542,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1299,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11583",
-      "name": "Jonathon Brooks",
-      "pos": "RB",
-      "nfl": "CAR",
-      "age": 23.4,
-      "birth": "2003-07-21",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1186,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "11637",
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "nfl": "BUF",
-      "age": 23.5,
-      "birth": "2003-05-17",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1068,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "12530",
-      "name": "Travis Hunter",
-      "pos": "DB",
-      "nfl": "JAX",
-      "age": 23.5,
-      "birth": "2003-05-18",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 874,
-      "src": "market",
-      "status": "Taxi"
-     },
-     {
-      "id": "12504",
-      "name": "Kaleb Johnson",
-      "pos": "RB",
-      "nfl": "GB",
-      "age": 23.3,
-      "birth": "2003-08-14",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 807,
+      "val": 1248,
       "src": "market",
       "status": "Bench"
      },
@@ -4453,9 +4556,51 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 756,
+      "val": 1110,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "11583",
+      "name": "Jonathon Brooks",
+      "pos": "RB",
+      "nfl": "CAR",
+      "age": 23.4,
+      "birth": "2003-07-21",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1104,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "13670",
+      "name": "Harrison Wallace III",
+      "pos": "WR",
+      "nfl": "ARI",
+      "age": 23.6,
+      "birth": "2003-04-23",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 1104,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "12530",
+      "name": "Travis Hunter",
+      "pos": "DB",
+      "nfl": "JAX",
+      "age": 23.5,
+      "birth": "2003-05-18",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 891,
+      "src": "market",
+      "status": "Taxi"
      },
      {
       "id": "11618",
@@ -4465,9 +4610,23 @@
       "age": 25.0,
       "birth": "2001-12-07",
       "yrs": 2,
-      "inj": "Questionable",
-      "inj_body": "Knee - PCL",
-      "val": 639,
+      "inj": null,
+      "inj_body": null,
+      "val": 595,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "12504",
+      "name": "Kaleb Johnson",
+      "pos": "RB",
+      "nfl": "GB",
+      "age": 23.3,
+      "birth": "2003-08-14",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 561,
       "src": "market",
       "status": "Bench"
      },
@@ -4481,21 +4640,21 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 416,
+      "val": 502,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "13670",
-      "name": "Harrison Wallace III",
-      "pos": "WR",
-      "nfl": "ARI",
-      "age": 23.6,
-      "birth": "2003-04-23",
+      "id": "13307",
+      "name": "Marlin Klein",
+      "pos": "TE",
+      "nfl": "HOU",
+      "age": 24.2,
+      "birth": "2002-09-17",
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 221,
+      "val": 321,
       "src": "market",
       "status": "Bench"
      }
@@ -4505,93 +4664,92 @@
       "season": 2027,
       "round": 1,
       "from": 6,
-      "val": 5003,
+      "val": 5095,
       "slot": "Early"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 10,
-      "val": 2581,
+      "val": 2609,
       "slot": "Late"
      },
      {
       "season": 2027,
       "round": 2,
       "from": 10,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 2,
       "from": 11,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 12,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 6,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 7,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 6,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 10,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 6,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 12,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 40134,
-    "pickVal": 21536,
-    "total": 61670,
-    "wage": 24.1,
-    "youngShare": 81,
+    "playerVal": 41378,
+    "pickVal": 21580,
+    "total": 62958,
+    "wage": 24.0,
+    "youngShare": 82,
     "oldShare": 0,
     "drank": 5,
     "window": "Rising",
-    "allplay": 2.82,
-    "luck": 1.18,
-    "proj": 4.4,
-    "strength": 95.6,
-    "fcCount": 23,
+    "allplay": 3.45,
+    "luck": 1.55,
+    "proj": 5.2,
+    "strength": 97.4,
     "sched": [
      {
       "w": 1,
@@ -4676,6 +4834,13 @@
       "pts": 150.44,
       "oppPts": 173.88,
       "ap": 7
+     },
+     {
+      "w": 13,
+      "opp": 12,
+      "pts": 135.36,
+      "oppPts": 86.3,
+      "ap": 7
      }
     ],
     "breakdown": {
@@ -4703,7 +4868,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 10328,
+      "val": 10103,
       "src": "market",
       "status": "Starter"
      },
@@ -4717,7 +4882,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 5774,
+      "val": 5704,
       "src": "market",
       "status": "Starter"
      },
@@ -4731,7 +4896,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 4968,
+      "val": 5159,
       "src": "market",
       "status": "Starter"
      },
@@ -4745,9 +4910,9 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 4336,
+      "val": 4437,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "11563",
@@ -4759,7 +4924,7 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 3152,
+      "val": 3452,
       "src": "market",
       "status": "Starter"
      },
@@ -4773,21 +4938,7 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 2973,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "12514",
-      "name": "Emeka Egbuka",
-      "pos": "WR",
-      "nfl": "TB",
-      "age": 24.1,
-      "birth": "2002-10-14",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 2811,
+      "val": 2926,
       "src": "market",
       "status": "Starter"
      },
@@ -4801,9 +4952,23 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 2547,
+      "val": 2722,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "12514",
+      "name": "Emeka Egbuka",
+      "pos": "WR",
+      "nfl": "TB",
+      "age": 24.1,
+      "birth": "2002-10-14",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 2661,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "10229",
@@ -4815,7 +4980,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2465,
+      "val": 2274,
       "src": "market",
       "status": "Starter"
      },
@@ -4827,9 +4992,9 @@
       "age": 24.8,
       "birth": "2002-02-05",
       "yrs": 1,
-      "inj": "Out",
-      "inj_body": "Calf",
-      "val": 2212,
+      "inj": null,
+      "inj_body": null,
+      "val": 2245,
       "src": "market",
       "status": "Bench"
      },
@@ -4843,7 +5008,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 2203,
+      "val": 2240,
       "src": "market",
       "status": "Bench"
      },
@@ -4857,7 +5022,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 2077,
+      "val": 2010,
       "src": "market",
       "status": "Taxi"
      },
@@ -4871,9 +5036,9 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 1953,
+      "val": 1943,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
       "id": "12489",
@@ -4883,25 +5048,11 @@
       "age": 25.8,
       "birth": "2001-02-04",
       "yrs": 1,
-      "inj": "Questionable",
-      "inj_body": "Knee",
-      "val": 1508,
+      "inj": null,
+      "inj_body": null,
+      "val": 1798,
       "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "7567",
-      "name": "Kenny Gainwell",
-      "pos": "RB",
-      "nfl": "TB",
-      "age": 27.7,
-      "birth": "1999-03-14",
-      "yrs": 5,
-      "inj": "IR",
-      "inj_body": "Shoulder",
-      "val": 1092,
-      "src": "market",
-      "status": "IR"
+      "status": "Starter"
      },
      {
       "id": "7600",
@@ -4911,9 +5062,9 @@
       "age": 28.1,
       "birth": "1998-10-25",
       "yrs": 5,
-      "inj": "Questionable",
-      "inj_body": "Illness",
-      "val": 1039,
+      "inj": null,
+      "inj_body": null,
+      "val": 1203,
       "src": "market",
       "status": "Starter"
      },
@@ -4927,35 +5078,49 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 904,
+      "val": 936,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "6819",
-      "name": "Michael Pittman Jr.",
-      "pos": "WR",
-      "nfl": "PIT",
-      "age": 29.2,
-      "birth": "1997-10-05",
-      "yrs": 6,
-      "inj": "Questionable",
-      "inj_body": "Foot",
-      "val": 899,
+      "id": "7567",
+      "name": "Kenny Gainwell",
+      "pos": "RB",
+      "nfl": "TB",
+      "age": 27.7,
+      "birth": "1999-03-14",
+      "yrs": 5,
+      "inj": "IR",
+      "inj_body": "Shoulder",
+      "val": 836,
       "src": "market",
-      "status": "Bench"
+      "status": "IR"
      },
      {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "nfl": "NYG",
-      "age": 29.2,
-      "birth": "1997-09-03",
-      "yrs": 7,
+      "id": "5022",
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "nfl": "PHI",
+      "age": 31.9,
+      "birth": "1995-01-03",
+      "yrs": 8,
+      "inj": "Out",
+      "inj_body": "Shoulder",
+      "val": 797,
+      "src": "market",
+      "status": "IR"
+     },
+     {
+      "id": "2307",
+      "name": "Marcus Mariota",
+      "pos": "QB",
+      "nfl": "WAS",
+      "age": 33.1,
+      "birth": "1993-10-30",
+      "yrs": 11,
       "inj": null,
       "inj_body": null,
-      "val": 719,
+      "val": 791,
       "src": "market",
       "status": "Bench"
      },
@@ -4969,23 +5134,9 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 705,
+      "val": 585,
       "src": "market",
       "status": "Bench"
-     },
-     {
-      "id": "5022",
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "nfl": "PHI",
-      "age": 31.9,
-      "birth": "1995-01-03",
-      "yrs": 8,
-      "inj": "Out",
-      "inj_body": "Shoulder",
-      "val": 676,
-      "src": "market",
-      "status": "IR"
      },
      {
       "id": "12491",
@@ -4997,7 +5148,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 531,
+      "val": 409,
       "src": "market",
       "status": "Bench"
      },
@@ -5011,7 +5162,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 73,
+      "val": 143,
       "src": "market",
       "status": "Taxi"
      }
@@ -5021,37 +5172,36 @@
       "season": 2027,
       "round": 2,
       "from": 7,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 4,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 7,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 55945,
-    "pickVal": 3781,
-    "total": 59726,
+    "playerVal": 55374,
+    "pickVal": 3722,
+    "total": 59096,
     "wage": 25.8,
-    "youngShare": 34,
-    "oldShare": 4,
+    "youngShare": 33,
+    "oldShare": 3,
     "drank": 7,
     "window": "Win-now",
-    "allplay": 7.45,
-    "luck": -0.45,
-    "proj": 8.3,
-    "strength": 146.4,
-    "fcCount": 23,
+    "allplay": 8.0,
+    "luck": -1.0,
+    "proj": 7.6,
+    "strength": 150.7,
     "sched": [
      {
       "w": 1,
@@ -5136,6 +5286,13 @@
       "pts": 179.94,
       "oppPts": 139.08,
       "ap": 9
+     },
+     {
+      "w": 13,
+      "opp": 5,
+      "pts": 126.44,
+      "oppPts": 171.02,
+      "ap": 6
      }
     ],
     "breakdown": {
@@ -5163,7 +5320,7 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 10072,
+      "val": 9708,
       "src": "market",
       "status": "Starter"
      },
@@ -5177,7 +5334,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 9388,
+      "val": 9300,
       "src": "market",
       "status": "Starter"
      },
@@ -5189,11 +5346,11 @@
       "age": 24.0,
       "birth": "2002-12-13",
       "yrs": 2,
-      "inj": "Out",
+      "inj": "Questionable",
       "inj_body": "Ankle",
-      "val": 7603,
+      "val": 7782,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "7547",
@@ -5205,7 +5362,7 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 7159,
+      "val": 7352,
       "src": "market",
       "status": "Starter"
      },
@@ -5219,21 +5376,7 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 4891,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "3294",
-      "name": "Dak Prescott",
-      "pos": "QB",
-      "nfl": "DAL",
-      "age": 33.3,
-      "birth": "1993-07-29",
-      "yrs": 10,
-      "inj": null,
-      "inj_body": null,
-      "val": 4595,
+      "val": 4956,
       "src": "market",
       "status": "Starter"
      },
@@ -5247,9 +5390,23 @@
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 4308,
+      "val": 4515,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "3294",
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "nfl": "DAL",
+      "age": 33.3,
+      "birth": "1993-07-29",
+      "yrs": 10,
+      "inj": null,
+      "inj_body": null,
+      "val": 4321,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "6801",
@@ -5259,9 +5416,9 @@
       "age": 27.9,
       "birth": "1999-01-18",
       "yrs": 6,
-      "inj": "Questionable",
-      "inj_body": "Hamstring",
-      "val": 3985,
+      "inj": null,
+      "inj_body": null,
+      "val": 3869,
       "src": "market",
       "status": "Starter"
      },
@@ -5273,9 +5430,9 @@
       "age": 28.0,
       "birth": "1998-11-14",
       "yrs": 5,
-      "inj": "Questionable",
-      "inj_body": "Back",
-      "val": 3394,
+      "inj": null,
+      "inj_body": null,
+      "val": 3467,
       "src": "market",
       "status": "Starter"
      },
@@ -5289,7 +5446,7 @@
       "yrs": 1,
       "inj": "Out",
       "inj_body": "Shoulder - AC Joint",
-      "val": 2749,
+      "val": 2580,
       "src": "market",
       "status": "IR"
      },
@@ -5303,35 +5460,7 @@
       "yrs": 7,
       "inj": "Questionable",
       "inj_body": "Finger",
-      "val": 2249,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "2133",
-      "name": "Davante Adams",
-      "pos": "WR",
-      "nfl": "LAR",
-      "age": 33.9,
-      "birth": "1992-12-24",
-      "yrs": 12,
-      "inj": "IR",
-      "inj_body": "Hamstring",
-      "val": 1982,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "5844",
-      "name": "T.J. Hockenson",
-      "pos": "TE",
-      "nfl": "MIN",
-      "age": 29.4,
-      "birth": "1997-07-03",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 1973,
+      "val": 2143,
       "src": "market",
       "status": "Starter"
      },
@@ -5345,9 +5474,37 @@
       "yrs": 3,
       "inj": "IR",
       "inj_body": "Neck",
-      "val": 1970,
+      "val": 2049,
       "src": "market",
       "status": "IR"
+     },
+     {
+      "id": "5844",
+      "name": "T.J. Hockenson",
+      "pos": "TE",
+      "nfl": "MIN",
+      "age": 29.4,
+      "birth": "1997-07-03",
+      "yrs": 7,
+      "inj": null,
+      "inj_body": null,
+      "val": 1996,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "2133",
+      "name": "Davante Adams",
+      "pos": "WR",
+      "nfl": "LAR",
+      "age": 33.9,
+      "birth": "1992-12-24",
+      "yrs": 12,
+      "inj": "IR",
+      "inj_body": "Hamstring",
+      "val": 1925,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "13414",
@@ -5373,7 +5530,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 1414,
+      "val": 1434,
       "src": "market",
       "status": "Bench"
      },
@@ -5387,9 +5544,9 @@
       "yrs": 7,
       "inj": null,
       "inj_body": null,
-      "val": 1401,
+      "val": 1425,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
       "id": "8134",
@@ -5401,49 +5558,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 1296,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "nfl": "DAL",
-      "age": 27.1,
-      "birth": "1999-10-27",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1087,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11562",
-      "name": "Spencer Rattler",
-      "pos": "QB",
-      "nfl": "NO",
-      "age": 26.2,
-      "birth": "2000-09-28",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1064,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "11834",
-      "name": "Devaughn Vele",
-      "pos": "WR",
-      "nfl": "NO",
-      "age": 29.0,
-      "birth": "1997-12-12",
-      "yrs": 2,
-      "inj": null,
-      "inj_body": null,
-      "val": 1004,
+      "val": 1403,
       "src": "market",
       "status": "Bench"
      },
@@ -5457,9 +5572,37 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 994,
+      "val": 1166,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "11834",
+      "name": "Devaughn Vele",
+      "pos": "WR",
+      "nfl": "NO",
+      "age": 29.0,
+      "birth": "1997-12-12",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1079,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "11562",
+      "name": "Spencer Rattler",
+      "pos": "QB",
+      "nfl": "NO",
+      "age": 26.2,
+      "birth": "2000-09-28",
+      "yrs": 2,
+      "inj": null,
+      "inj_body": null,
+      "val": 1057,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "12502",
@@ -5471,9 +5614,23 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 869,
+      "val": 914,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "10218",
+      "name": "Xavier Hutchinson",
+      "pos": "WR",
+      "nfl": "HOU",
+      "age": 26.5,
+      "birth": "2000-06-01",
+      "yrs": 3,
+      "inj": null,
+      "inj_body": null,
+      "val": 892,
+      "src": "market",
+      "status": "Bench"
      }
     ],
     "picks": [
@@ -5481,58 +5638,57 @@
       "season": 2027,
       "round": 1,
       "from": 2,
-      "val": 5003,
+      "val": 5095,
       "slot": "Early"
      },
      {
       "season": 2027,
       "round": 2,
       "from": 2,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 8,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 11,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 8,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 11,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      }
     ],
-    "playerVal": 76913,
-    "pickVal": 14160,
-    "total": 91073,
-    "wage": 27.6,
+    "playerVal": 76799,
+    "pickVal": 14233,
+    "total": 91032,
+    "wage": 27.5,
     "youngShare": 31,
     "oldShare": 33,
     "drank": 1,
     "window": "Dynasty power",
-    "allplay": 10.18,
-    "luck": 0.82,
-    "proj": 12.8,
-    "strength": 173.0,
-    "fcCount": 23,
+    "allplay": 11.09,
+    "luck": 0.91,
+    "proj": 12.9,
+    "strength": 175.0,
     "sched": [
      {
       "w": 1,
@@ -5617,6 +5773,13 @@
       "pts": 188.28,
       "oppPts": 137.44,
       "ap": 10
+     },
+     {
+      "w": 13,
+      "opp": 3,
+      "pts": 159.4,
+      "oppPts": 144.52,
+      "ap": 10
      }
     ],
     "breakdown": {
@@ -5644,23 +5807,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 4572,
+      "val": 4511,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "13345",
-      "name": "Jonah Coleman",
-      "pos": "RB",
-      "nfl": "DEN",
-      "age": 23.3,
-      "birth": "2003-08-20",
-      "yrs": 0,
-      "inj": null,
-      "inj_body": null,
-      "val": 3837,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "12517",
@@ -5672,9 +5821,23 @@
       "yrs": 1,
       "inj": "Out",
       "inj_body": "Knee",
-      "val": 3829,
+      "val": 3903,
       "src": "market",
       "status": "Bench"
+     },
+     {
+      "id": "13345",
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "nfl": "DEN",
+      "age": 23.3,
+      "birth": "2003-08-20",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 3843,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "13298",
@@ -5686,7 +5849,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 2684,
+      "val": 3036,
       "src": "market",
       "status": "Starter"
      },
@@ -5700,7 +5863,7 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 2355,
+      "val": 2110,
       "src": "market",
       "status": "Starter"
      },
@@ -5714,7 +5877,21 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 2021,
+      "val": 2044,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "10236",
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "nfl": "BUF",
+      "age": 27.1,
+      "birth": "1999-10-18",
+      "yrs": 3,
+      "inj": null,
+      "inj_body": null,
+      "val": 1974,
       "src": "market",
       "status": "Starter"
      },
@@ -5728,23 +5905,9 @@
       "yrs": 0,
       "inj": "Out",
       "inj_body": "Knee - Meniscus",
-      "val": 1923,
+      "val": 1831,
       "src": "market",
       "status": "Bench"
-     },
-     {
-      "id": "10236",
-      "name": "Dalton Kincaid",
-      "pos": "TE",
-      "nfl": "BUF",
-      "age": 27.1,
-      "birth": "1999-10-18",
-      "yrs": 3,
-      "inj": null,
-      "inj_body": null,
-      "val": 1863,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "9756",
@@ -5754,9 +5917,9 @@
       "age": 24.8,
       "birth": "2002-01-27",
       "yrs": 3,
-      "inj": "Questionable",
-      "inj_body": "Thumb",
-      "val": 1738,
+      "inj": null,
+      "inj_body": null,
+      "val": 1791,
       "src": "market",
       "status": "Starter"
      },
@@ -5770,7 +5933,21 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1617,
+      "val": 1492,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "12469",
+      "name": "Dylan Sampson",
+      "pos": "RB",
+      "nfl": "CLE",
+      "age": 22.2,
+      "birth": "2004-09-14",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 1341,
       "src": "market",
       "status": "Starter"
      },
@@ -5784,23 +5961,9 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Knee - ACL",
-      "val": 1339,
+      "val": 1311,
       "src": "market",
       "status": "IR"
-     },
-     {
-      "id": "12469",
-      "name": "Dylan Sampson",
-      "pos": "RB",
-      "nfl": "CLE",
-      "age": 22.2,
-      "birth": "2004-09-14",
-      "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 1203,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "12509",
@@ -5811,8 +5974,22 @@
       "birth": "2002-02-28",
       "yrs": 1,
       "inj": "Questionable",
-      "inj_body": "Arm",
-      "val": 1116,
+      "inj_body": "Back",
+      "val": 1086,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "6806",
+      "name": "J.K. Dobbins",
+      "pos": "RB",
+      "nfl": "JAX",
+      "age": 28.0,
+      "birth": "1998-12-17",
+      "yrs": 6,
+      "inj": null,
+      "inj_body": null,
+      "val": 991,
       "src": "market",
       "status": "Bench"
      },
@@ -5826,37 +6003,9 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1070,
+      "val": 957,
       "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "6806",
-      "name": "J.K. Dobbins",
-      "pos": "RB",
-      "nfl": null,
-      "age": 28.0,
-      "birth": "1998-12-17",
-      "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 972,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "9486",
-      "name": "Dontayvion Wicks",
-      "pos": "WR",
-      "nfl": "PHI",
-      "age": 25.5,
-      "birth": "2001-06-16",
-      "yrs": 3,
-      "inj": "IR",
-      "inj_body": "Ankle",
-      "val": 780,
-      "src": "market",
-      "status": "IR"
+      "status": "Starter"
      },
      {
       "id": "9501",
@@ -5868,9 +6017,23 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 732,
+      "val": 790,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "9486",
+      "name": "Dontayvion Wicks",
+      "pos": "WR",
+      "nfl": "PHI",
+      "age": 25.5,
+      "birth": "2001-06-16",
+      "yrs": 3,
+      "inj": "IR",
+      "inj_body": "Ankle",
+      "val": 607,
+      "src": "market",
+      "status": "IR"
      },
      {
       "id": "8135",
@@ -5882,21 +6045,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 402,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "4663",
-      "name": "Austin Ekeler",
-      "pos": "RB",
-      "nfl": "WAS",
-      "age": 31.5,
-      "birth": "1995-05-17",
-      "yrs": 9,
-      "inj": null,
-      "inj_body": null,
-      "val": 273,
+      "val": 461,
       "src": "market",
       "status": "Bench"
      },
@@ -5910,37 +6059,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 202,
+      "val": 382,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "nfl": "ATL",
-      "age": 26.7,
-      "birth": "2000-03-22",
-      "yrs": 4,
-      "inj": "Out",
-      "inj_body": "Hamstring",
-      "val": 200,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "5906",
-      "name": "Dawson Knox",
-      "pos": "TE",
-      "nfl": "BUF",
-      "age": 30.0,
-      "birth": "1996-11-14",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 133,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "13423",
@@ -5952,7 +6073,7 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 78,
+      "val": 55,
       "src": "market",
       "status": "Taxi"
      }
@@ -5962,79 +6083,78 @@
       "season": 2027,
       "round": 1,
       "from": 1,
-      "val": 3295,
+      "val": 3355,
       "slot": "Mid"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 3,
-      "val": 2581,
-      "slot": "Late"
+      "val": 3355,
+      "slot": "Mid"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 9,
-      "val": 5003,
+      "val": 5095,
       "slot": "Early"
      },
      {
       "season": 2027,
       "round": 2,
       "from": 3,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 2,
       "from": 8,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2027,
       "round": 2,
       "from": 9,
-      "val": 1655,
+      "val": 1640,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 9,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 9,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 9,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 34939,
-    "pickVal": 20609,
-    "total": 55548,
-    "wage": 24.4,
-    "youngShare": 73,
-    "oldShare": 8,
+    "playerVal": 34516,
+    "pickVal": 21490,
+    "total": 56006,
+    "wage": 24.2,
+    "youngShare": 76,
+    "oldShare": 6,
     "drank": 8,
     "window": "Rebuild",
-    "allplay": 2.73,
-    "luck": -1.73,
-    "proj": 1.5,
-    "strength": 105.8,
-    "fcCount": 23,
+    "allplay": 3.18,
+    "luck": -1.18,
+    "proj": 2.3,
+    "strength": 103.7,
     "sched": [
      {
       "w": 1,
@@ -6119,6 +6239,13 @@
       "pts": 98.66,
       "oppPts": 88.62,
       "ap": 2
+     },
+     {
+      "w": 13,
+      "opp": 2,
+      "pts": 120.4,
+      "oppPts": 112.86,
+      "ap": 5
      }
     ],
     "breakdown": {
@@ -6146,7 +6273,7 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 7561,
+      "val": 7798,
       "src": "market",
       "status": "Starter"
      },
@@ -6158,11 +6285,11 @@
       "age": 27.7,
       "birth": "1999-04-08",
       "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 7010,
+      "inj": "Questionable",
+      "inj_body": "Ankle",
+      "val": 7157,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
       "id": "8138",
@@ -6174,7 +6301,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 5185,
+      "val": 5370,
       "src": "market",
       "status": "Starter"
      },
@@ -6188,7 +6315,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 4903,
+      "val": 4944,
       "src": "market",
       "status": "Starter"
      },
@@ -6202,9 +6329,9 @@
       "yrs": 6,
       "inj": null,
       "inj_body": null,
-      "val": 4341,
+      "val": 4120,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "8144",
@@ -6216,21 +6343,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 4327,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "7588",
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "nfl": "DAL",
-      "age": 26.6,
-      "birth": "2000-04-25",
-      "yrs": 5,
-      "inj": null,
-      "inj_body": null,
-      "val": 3693,
+      "val": 3992,
       "src": "market",
       "status": "Starter"
      },
@@ -6244,7 +6357,21 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 3439,
+      "val": 3558,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "7588",
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "nfl": "DAL",
+      "age": 26.6,
+      "birth": "2000-04-25",
+      "yrs": 5,
+      "inj": "Questionable",
+      "inj_body": "Ankle",
+      "val": 3435,
       "src": "market",
       "status": "Bench"
      },
@@ -6256,9 +6383,9 @@
       "age": 27.9,
       "birth": "1999-01-14",
       "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 3214,
+      "inj": "Questionable",
+      "inj_body": "Knee",
+      "val": 2905,
       "src": "market",
       "status": "Starter"
      },
@@ -6270,9 +6397,9 @@
       "age": 38.8,
       "birth": "1988-02-07",
       "yrs": 17,
-      "inj": "Questionable",
-      "inj_body": "Shoulder",
-      "val": 2081,
+      "inj": null,
+      "inj_body": null,
+      "val": 1931,
       "src": "market",
       "status": "Starter"
      },
@@ -6284,11 +6411,11 @@
       "age": 26.6,
       "birth": "2000-05-08",
       "yrs": 2,
-      "inj": "Questionable",
-      "inj_body": "Back",
-      "val": 1748,
+      "inj": "IR",
+      "inj_body": "Shoulder",
+      "val": 1573,
       "src": "market",
-      "status": "Bench"
+      "status": "IR"
      },
      {
       "id": "1466",
@@ -6300,7 +6427,7 @@
       "yrs": 13,
       "inj": null,
       "inj_body": null,
-      "val": 1688,
+      "val": 1558,
       "src": "market",
       "status": "Starter"
      },
@@ -6314,7 +6441,7 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Ankle",
-      "val": 1436,
+      "val": 1430,
       "src": "market",
       "status": "IR"
      },
@@ -6328,9 +6455,37 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 1277,
+      "val": 1299,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "7021",
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "nfl": "PIT",
+      "age": 28.5,
+      "birth": "1998-06-14",
+      "yrs": 6,
+      "inj": "Questionable",
+      "inj_body": "Concussion",
+      "val": 1152,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "nfl": "BAL",
+      "age": 31.2,
+      "birth": "1995-09-06",
+      "yrs": 8,
+      "inj": null,
+      "inj_body": null,
+      "val": 1143,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "3214",
@@ -6342,21 +6497,7 @@
       "yrs": 10,
       "inj": null,
       "inj_body": null,
-      "val": 1195,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "7021",
-      "name": "Rico Dowdle",
-      "pos": "RB",
-      "nfl": "PIT",
-      "age": 28.5,
-      "birth": "1998-06-14",
-      "yrs": 6,
-      "inj": null,
-      "inj_body": null,
-      "val": 1191,
+      "val": 1142,
       "src": "market",
       "status": "Bench"
      },
@@ -6370,35 +6511,21 @@
       "yrs": 0,
       "inj": "Out",
       "inj_body": "Hamstring",
-      "val": 1079,
+      "val": 1042,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "4037",
-      "name": "Chris Godwin Jr.",
+      "id": "6819",
+      "name": "Michael Pittman Jr.",
       "pos": "WR",
-      "nfl": "TB",
-      "age": 30.8,
-      "birth": "1996-02-27",
-      "yrs": 9,
+      "nfl": "PIT",
+      "age": 29.2,
+      "birth": "1997-10-05",
+      "yrs": 6,
       "inj": null,
       "inj_body": null,
-      "val": 962,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "4035",
-      "name": "Alvin Kamara",
-      "pos": "RB",
-      "nfl": "NO",
-      "age": 31.4,
-      "birth": "1995-07-25",
-      "yrs": 9,
-      "inj": null,
-      "inj_body": null,
-      "val": 706,
+      "val": 913,
       "src": "market",
       "status": "Bench"
      },
@@ -6412,22 +6539,36 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 572,
+      "val": 760,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "260",
-      "name": "Josh Johnson",
+      "id": "4037",
+      "name": "Chris Godwin Jr.",
+      "pos": "WR",
+      "nfl": "TB",
+      "age": 30.8,
+      "birth": "1996-02-27",
+      "yrs": 9,
+      "inj": "Questionable",
+      "inj_body": "Shoulder",
+      "val": 747,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "829",
+      "name": "Andy Dalton",
       "pos": "QB",
-      "nfl": "ARI",
-      "age": 40,
-      "birth": "1986-05-15",
-      "yrs": 18,
+      "nfl": "ATL",
+      "age": 39.1,
+      "birth": "1987-10-29",
+      "yrs": 15,
       "inj": null,
       "inj_body": null,
-      "val": 150,
-      "src": "est",
+      "val": 680,
+      "src": "market",
       "status": "Bench"
      },
      {
@@ -6440,7 +6581,7 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Ankle",
-      "val": 85,
+      "val": 55,
       "src": "market",
       "status": "Taxi"
      }
@@ -6450,30 +6591,29 @@
       "season": 2028,
       "round": 1,
       "from": 10,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 3,
       "from": 10,
-      "val": 1014,
+      "val": 1016,
       "slot": null
      }
     ],
-    "playerVal": 57843,
-    "pickVal": 3294,
-    "total": 61137,
-    "wage": 27.5,
+    "playerVal": 58704,
+    "pickVal": 3317,
+    "total": 62021,
+    "wage": 27.6,
     "youngShare": 17,
-    "oldShare": 12,
+    "oldShare": 14,
     "drank": 6,
     "window": "Dynasty power",
-    "allplay": 9.27,
-    "luck": -0.27,
-    "proj": 10.6,
-    "strength": 153.5,
-    "fcCount": 21,
+    "allplay": 9.64,
+    "luck": 0.36,
+    "proj": 10.8,
+    "strength": 154.2,
     "sched": [
      {
       "w": 1,
@@ -6558,20 +6698,27 @@
       "pts": 195.2,
       "oppPts": 62.46,
       "ap": 11
+     },
+     {
+      "w": 13,
+      "opp": 11,
+      "pts": 120.3,
+      "oppPts": 85.92,
+      "ap": 4
      }
     ],
     "breakdown": {
      "by": "margaret",
-     "asOf": 11,
-     "headline": "7-3, Down to Sixth in Value, and the Youngest Share in the League Is the Smallest",
+     "asOf": 14,
+     "headline": "Six Straight Wins, One Win From a Bye, and No 2027 Picks",
      "p": [
-      "Stroke The Post is 7-3, has won three straight, and scores 161.8 a game, third in the league. Its all-play record, 7.27 wins, is also third, and its luck factor is -0.27, so the record is about what the scoring deserves. It projects for 10.1 wins.",
-      "The value went the other way again. Stroke lost 1,233 since last Sunday and slipped from fifth to sixth at 62,376. Jonathan Taylor lost 758 to 4,320, the biggest drop on the roster, and on Thursday he ran 11 times for 21 yards. Chris Olave lost 513 and Drake London 258. Matthew Stafford (up 257) and James Cook III (up 207) were the risers.",
-      "Only 17% of the value is in players 25 or younger, the lowest share in the league, and the weighted age, 27.4, is third-oldest. Caleb Williams (7,484) and CeeDee Lamb (7,028) are the core, and Travis Kelce is 37. The only move this week was an $8 claim on Emari Demercado for Savion Williams, and Demercado started Thursday.",
-      "The pick drawer holds Stroke's own 2028 first and third, 3,223, 11th in the league and ahead of only Ben Football Team. Its 2027 first and second and its 2028 second belong to Panic Trade Project, and its 2027 third belongs to brimley."
+      "Stroke The Post is 10-3 and has won six straight. It scores 161.2 a game, third in the league, and its all-play record of 9.64 wins is also third, so the luck factor of +0.36 says the record is honest. It has also played the softest schedule in the league: opponents average 114.0 points against it. A win over Panic Trade Project clinches the second seed. Projected wins: 10.8. Dynasty value is 62,021, sixth, up 884 since last Sunday.",
+      "The quarterback carried the gain. Caleb Williams rose 237 to 7,798, the sixth-most valuable player in the league, James Cook III rose 185 to 5,370 and CeeDee Lamb 147 to 7,157. The losses came from the backs and the old guard: Chris Olave fell 335 to 3,992, D'Andre Swift 309, Javonte Williams 258, Jonathan Taylor 221 to 4,120, Michael Penix Jr. 175, Matthew Stafford 150 and Travis Kelce 130.",
+      "The waiver work has been about this season. Stroke paid $11 for Mark Andrews after Bijan Your Face 🍆💦 cut him, $11 for Andy Dalton, cutting Alvin Kamara, and claimed Michael Pittman Jr. for $0 on Wednesday. Penix is on injured reserve, so Dalton starts for Atlanta on Sunday, throwing to Stroke's own Drake London. Only 17% of the value is in players 25 or younger, the lowest share in the league, and the weighted age, 27.6, is second-oldest. Stroke has $10 left.",
+      "The pick drawer is thin: Stroke's own 2028 first and third, 3,317, 11th in the league and ahead of only Ben Football Team. Its 2027 first and second and its 2028 second belong to Panic Trade Project, and its 2027 third belongs to brimley."
      ],
-     "verdict": "A contender built for this season, with no 2027 capital to rebuild with later.",
-     "move": "Ride it. Stroke's own 2027 first belongs to Panic, so losing helps nobody here. If a back is the price of a title push, Taylor's value is falling anyway."
+     "verdict": "The hottest team in the league, with a bye one win away and nothing in the 2027 draft.",
+     "move": "Win now. There is no 2027 first to protect, so the only thing this roster is for is a title this month."
     }
    },
    "11": {
@@ -6586,21 +6733,7 @@
       "yrs": 9,
       "inj": null,
       "inj_body": null,
-      "val": 5607,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "3163",
-      "name": "Jared Goff",
-      "pos": "QB",
-      "nfl": "DET",
-      "age": 32.1,
-      "birth": "1994-10-14",
-      "yrs": 10,
-      "inj": null,
-      "inj_body": null,
-      "val": 4045,
+      "val": 5521,
       "src": "market",
       "status": "Starter"
      },
@@ -6614,7 +6747,21 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 3808,
+      "val": 3871,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "3163",
+      "name": "Jared Goff",
+      "pos": "QB",
+      "nfl": "DET",
+      "age": 32.1,
+      "birth": "1994-10-14",
+      "yrs": 10,
+      "inj": null,
+      "inj_body": null,
+      "val": 3818,
       "src": "market",
       "status": "Starter"
      },
@@ -6626,11 +6773,11 @@
       "age": 23.8,
       "birth": "2003-02-14",
       "yrs": 1,
-      "inj": "Out",
+      "inj": "Questionable",
       "inj_body": "Ankle",
-      "val": 3377,
+      "val": 3147,
       "src": "market",
-      "status": "IR"
+      "status": "Bench"
      },
      {
       "id": "10859",
@@ -6642,7 +6789,21 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2987,
+      "val": 2939,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "13346",
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "nfl": "CLE",
+      "age": 23.0,
+      "birth": "2003-12-06",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 2391,
       "src": "market",
       "status": "Starter"
      },
@@ -6656,23 +6817,9 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 2520,
+      "val": 2211,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "13346",
-      "name": "Denzel Boston",
-      "pos": "WR",
-      "nfl": "CLE",
-      "age": 23.0,
-      "birth": "2003-12-06",
-      "yrs": 0,
-      "inj": "Questionable",
-      "inj_body": "Quadriceps",
-      "val": 2320,
-      "src": "market",
-      "status": "Bench"
      },
      {
       "id": "7526",
@@ -6684,7 +6831,7 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 1909,
+      "val": 1859,
       "src": "market",
       "status": "Starter"
      },
@@ -6696,25 +6843,11 @@
       "age": 22.9,
       "birth": "2004-01-15",
       "yrs": 1,
-      "inj": null,
-      "inj_body": null,
-      "val": 1766,
+      "inj": "Doubtful",
+      "inj_body": "Ankle",
+      "val": 1617,
       "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "5846",
-      "name": "DK Metcalf",
-      "pos": "WR",
-      "nfl": "PIT",
-      "age": 29.0,
-      "birth": "1997-12-14",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 1463,
-      "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
       "id": "9482",
@@ -6726,9 +6859,23 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1394,
+      "val": 1401,
       "src": "market",
       "status": "Bench"
+     },
+     {
+      "id": "5846",
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "nfl": "PIT",
+      "age": 29.0,
+      "birth": "1997-12-14",
+      "yrs": 7,
+      "inj": null,
+      "inj_body": null,
+      "val": 1398,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "13305",
@@ -6740,7 +6887,21 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 1386,
+      "val": 1350,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "13311",
+      "name": "Chris Bell",
+      "pos": "WR",
+      "nfl": "MIA",
+      "age": 22.5,
+      "birth": "2004-06-07",
+      "yrs": 0,
+      "inj": null,
+      "inj_body": null,
+      "val": 1256,
       "src": "market",
       "status": "Bench"
      },
@@ -6754,9 +6915,9 @@
       "yrs": 2,
       "inj": null,
       "inj_body": null,
-      "val": 1291,
+      "val": 1249,
       "src": "market",
-      "status": "Bench"
+      "status": "Starter"
      },
      {
       "id": "10219",
@@ -6768,21 +6929,21 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1253,
+      "val": 1144,
       "src": "market",
-      "status": "Starter"
+      "status": "Bench"
      },
      {
-      "id": "13311",
-      "name": "Chris Bell",
-      "pos": "WR",
-      "nfl": "MIA",
-      "age": 22.5,
-      "birth": "2004-06-07",
-      "yrs": 0,
+      "id": "11435",
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "nfl": "SEA",
+      "age": 27.6,
+      "birth": "1999-05-08",
+      "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 1228,
+      "val": 872,
       "src": "market",
       "status": "Bench"
      },
@@ -6796,23 +6957,9 @@
       "yrs": 0,
       "inj": "IR",
       "inj_body": "Knee",
-      "val": 740,
+      "val": 698,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
-      "nfl": "SEA",
-      "age": 33.5,
-      "birth": "1993-06-15",
-      "yrs": 9,
-      "inj": null,
-      "inj_body": null,
-      "val": 642,
-      "src": "market",
-      "status": "Starter"
      },
      {
       "id": "13319",
@@ -6824,9 +6971,23 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 347,
+      "val": 453,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "nfl": "TEN",
+      "age": 24.6,
+      "birth": "2002-04-12",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 424,
+      "src": "market",
+      "status": "Starter"
      },
      {
       "id": "7591",
@@ -6838,7 +6999,7 @@
       "yrs": 5,
       "inj": null,
       "inj_body": null,
-      "val": 301,
+      "val": 297,
       "src": "market",
       "status": "Bench"
      },
@@ -6852,39 +7013,24 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 113,
+      "val": 71,
       "src": "market",
       "status": "Taxi"
-     },
-     {
-      "id": "7812",
-      "name": "Simi Fehoko",
-      "pos": "WR",
-      "nfl": "ARI",
-      "age": 29.1,
-      "birth": "1997-11-05",
-      "yrs": 5,
-      "inj": null,
-      "inj_body": null,
-      "val": 39,
-      "src": "market",
-      "status": "Bench"
      }
     ],
     "picks": [],
-    "playerVal": 38536,
+    "playerVal": 37987,
     "pickVal": 0,
-    "total": 38536,
-    "wage": 26.9,
+    "total": 37987,
+    "wage": 26.7,
     "youngShare": 39,
-    "oldShare": 31,
+    "oldShare": 28,
     "drank": 12,
     "window": "Rebuild",
-    "allplay": 5.91,
-    "luck": 3.09,
-    "proj": 9.9,
-    "strength": 125.3,
-    "fcCount": 21,
+    "allplay": 6.0,
+    "luck": 3.0,
+    "proj": 9.5,
+    "strength": 125.7,
     "sched": [
      {
       "w": 1,
@@ -6969,6 +7115,13 @@
       "pts": 173.88,
       "oppPts": 150.44,
       "ap": 8
+     },
+     {
+      "w": 13,
+      "opp": 10,
+      "pts": 85.92,
+      "oppPts": 120.3,
+      "ap": 1
      }
     ],
     "breakdown": {
@@ -6994,9 +7147,9 @@
       "age": 23.3,
       "birth": "2003-08-01",
       "yrs": 1,
-      "inj": "Questionable",
-      "inj_body": "Ankle",
-      "val": 4513,
+      "inj": null,
+      "inj_body": null,
+      "val": 4987,
       "src": "market",
       "status": "Starter"
      },
@@ -7010,7 +7163,7 @@
       "yrs": 3,
       "inj": "IR",
       "inj_body": "Knee - ACL",
-      "val": 3659,
+      "val": 3734,
       "src": "market",
       "status": "IR"
      },
@@ -7024,7 +7177,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 3561,
+      "val": 3734,
       "src": "market",
       "status": "Starter"
      },
@@ -7038,7 +7191,7 @@
       "yrs": 3,
       "inj": null,
       "inj_body": null,
-      "val": 2568,
+      "val": 2404,
       "src": "market",
       "status": "Starter"
      },
@@ -7052,7 +7205,7 @@
       "yrs": 4,
       "inj": "IR",
       "inj_body": "Heel",
-      "val": 1568,
+      "val": 1743,
       "src": "market",
       "status": "IR"
      },
@@ -7066,63 +7219,7 @@
       "yrs": 4,
       "inj": "IR",
       "inj_body": "Groin",
-      "val": 1560,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "5892",
-      "name": "David Montgomery",
-      "pos": "RB",
-      "nfl": "HOU",
-      "age": 29.5,
-      "birth": "1997-06-07",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 1459,
-      "src": "market",
-      "status": "Starter"
-     },
-     {
-      "id": "8126",
-      "name": "Wan'Dale Robinson",
-      "pos": "WR",
-      "nfl": "TEN",
-      "age": 25.9,
-      "birth": "2001-01-05",
-      "yrs": 4,
-      "inj": "IR",
-      "inj_body": "Ankle",
-      "val": 1290,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "5849",
-      "name": "Kyler Murray",
-      "pos": "QB",
-      "nfl": "MIN",
-      "age": 29.3,
-      "birth": "1997-08-07",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 1251,
-      "src": "market",
-      "status": "Bench"
-     },
-     {
-      "id": "5870",
-      "name": "Daniel Jones",
-      "pos": "QB",
-      "nfl": "ATL",
-      "age": 29.5,
-      "birth": "1997-05-27",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 1246,
+      "val": 1665,
       "src": "market",
       "status": "Bench"
      },
@@ -7136,9 +7233,37 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 1229,
+      "val": 1420,
       "src": "market",
       "status": "Starter"
+     },
+     {
+      "id": "5892",
+      "name": "David Montgomery",
+      "pos": "RB",
+      "nfl": "HOU",
+      "age": 29.5,
+      "birth": "1997-06-07",
+      "yrs": 7,
+      "inj": "IR",
+      "inj_body": "Foot",
+      "val": 1400,
+      "src": "market",
+      "status": "Bench"
+     },
+     {
+      "id": "8126",
+      "name": "Wan'Dale Robinson",
+      "pos": "WR",
+      "nfl": "TEN",
+      "age": 25.9,
+      "birth": "2001-01-05",
+      "yrs": 4,
+      "inj": "IR",
+      "inj_body": "Ankle",
+      "val": 1238,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "5927",
@@ -7150,21 +7275,21 @@
       "yrs": 7,
       "inj": "IR",
       "inj_body": "Knee",
-      "val": 1119,
+      "val": 1222,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "5995",
-      "name": "Justice Hill",
-      "pos": "RB",
-      "nfl": "BAL",
-      "age": 29.0,
-      "birth": "1997-11-14",
+      "id": "5870",
+      "name": "Daniel Jones",
+      "pos": "QB",
+      "nfl": "ATL",
+      "age": 29.5,
+      "birth": "1997-05-27",
       "yrs": 7,
       "inj": null,
       "inj_body": null,
-      "val": 997,
+      "val": 1196,
       "src": "market",
       "status": "Bench"
      },
@@ -7178,9 +7303,37 @@
       "yrs": 1,
       "inj": null,
       "inj_body": null,
-      "val": 973,
+      "val": 1036,
       "src": "market",
       "status": "Taxi"
+     },
+     {
+      "id": "5995",
+      "name": "Justice Hill",
+      "pos": "RB",
+      "nfl": "BAL",
+      "age": 29.0,
+      "birth": "1997-11-14",
+      "yrs": 7,
+      "inj": null,
+      "inj_body": null,
+      "val": 970,
+      "src": "market",
+      "status": "Starter"
+     },
+     {
+      "id": "5849",
+      "name": "Kyler Murray",
+      "pos": "QB",
+      "nfl": "MIN",
+      "age": 29.3,
+      "birth": "1997-08-07",
+      "yrs": 7,
+      "inj": null,
+      "inj_body": null,
+      "val": 923,
+      "src": "market",
+      "status": "Bench"
      },
      {
       "id": "8111",
@@ -7192,7 +7345,7 @@
       "yrs": 4,
       "inj": null,
       "inj_body": null,
-      "val": 872,
+      "val": 754,
       "src": "market",
       "status": "Starter"
      },
@@ -7206,7 +7359,7 @@
       "yrs": 8,
       "inj": null,
       "inj_body": null,
-      "val": 831,
+      "val": 650,
       "src": "market",
       "status": "Starter"
      },
@@ -7218,23 +7371,23 @@
       "age": 22.7,
       "birth": "2004-03-29",
       "yrs": 0,
-      "inj": "Questionable",
-      "inj_body": "Hamstring",
-      "val": 573,
+      "inj": null,
+      "inj_body": null,
+      "val": 634,
       "src": "market",
       "status": "Bench"
      },
      {
-      "id": "11647",
-      "name": "Kimani Vidal",
-      "pos": "RB",
-      "nfl": "LAC",
-      "age": 25.3,
-      "birth": "2001-08-28",
-      "yrs": 2,
-      "inj": "Out",
-      "inj_body": "Knee - MCL",
-      "val": 413,
+      "id": "12496",
+      "name": "Tai Felton",
+      "pos": "WR",
+      "nfl": "MIN",
+      "age": 23.7,
+      "birth": "2003-03-15",
+      "yrs": 1,
+      "inj": null,
+      "inj_body": null,
+      "val": 353,
       "src": "market",
       "status": "Starter"
      },
@@ -7248,21 +7401,35 @@
       "yrs": 1,
       "inj": "IR",
       "inj_body": "Shoulder",
-      "val": 258,
+      "val": 273,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "12496",
-      "name": "Tai Felton",
+      "id": "6427",
+      "name": "Ashton Dulin",
       "pos": "WR",
-      "nfl": "MIN",
-      "age": 23.7,
-      "birth": "2003-03-15",
-      "yrs": 1,
+      "nfl": "IND",
+      "age": 29,
+      "birth": "1997-05-15",
+      "yrs": 7,
       "inj": null,
       "inj_body": null,
-      "val": 210,
+      "val": 150,
+      "src": "est",
+      "status": "Bench"
+     },
+     {
+      "id": "6039",
+      "name": "Ty Johnson",
+      "pos": "RB",
+      "nfl": "BUF",
+      "age": 29.2,
+      "birth": "1997-09-17",
+      "yrs": 7,
+      "inj": null,
+      "inj_body": null,
+      "val": 132,
       "src": "market",
       "status": "Starter"
      },
@@ -7276,37 +7443,23 @@
       "yrs": 0,
       "inj": null,
       "inj_body": null,
-      "val": 187,
+      "val": 126,
       "src": "market",
       "status": "Taxi"
      },
      {
-      "id": "6039",
-      "name": "Ty Johnson",
-      "pos": "RB",
-      "nfl": "BUF",
-      "age": 29.2,
-      "birth": "1997-09-17",
-      "yrs": 7,
+      "id": "1339",
+      "name": "Zach Ertz",
+      "pos": "TE",
+      "nfl": "PHI",
+      "age": 36.1,
+      "birth": "1990-11-10",
+      "yrs": 13,
       "inj": null,
       "inj_body": null,
-      "val": 155,
+      "val": 92,
       "src": "market",
       "status": "Starter"
-     },
-     {
-      "id": "6427",
-      "name": "Ashton Dulin",
-      "pos": "WR",
-      "nfl": "IND",
-      "age": 29.5,
-      "birth": "1997-05-15",
-      "yrs": 7,
-      "inj": null,
-      "inj_body": null,
-      "val": 15,
-      "src": "market",
-      "status": "Bench"
      }
     ],
     "picks": [
@@ -7314,72 +7467,71 @@
       "season": 2027,
       "round": 1,
       "from": 8,
-      "val": 2581,
+      "val": 2609,
       "slot": "Late"
      },
      {
       "season": 2027,
       "round": 1,
       "from": 12,
-      "val": 3295,
+      "val": 3355,
       "slot": "Mid"
      },
      {
       "season": 2027,
       "round": 3,
       "from": 1,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 6,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2027,
       "round": 3,
       "from": 8,
-      "val": 1112,
+      "val": 1066,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 2,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 1,
       "from": 12,
-      "val": 2280,
+      "val": 2301,
       "slot": null
      },
      {
       "season": 2028,
       "round": 2,
       "from": 1,
-      "val": 1471,
+      "val": 1448,
       "slot": null
      }
     ],
-    "playerVal": 30507,
-    "pickVal": 15243,
-    "total": 45750,
-    "wage": 26.3,
-    "youngShare": 22,
-    "oldShare": 23,
+    "playerVal": 30836,
+    "pickVal": 15212,
+    "total": 46048,
+    "wage": 26.2,
+    "youngShare": 24,
+    "oldShare": 22,
     "drank": 11,
     "window": "Rebuild",
-    "allplay": 3.09,
-    "luck": 1.91,
-    "proj": 5.3,
-    "strength": 91.9,
-    "fcCount": 23,
+    "allplay": 3.27,
+    "luck": 1.73,
+    "proj": 5.2,
+    "strength": 92.5,
     "sched": [
      {
       "w": 1,
@@ -7464,24 +7616,31 @@
       "pts": 62.46,
       "oppPts": 195.2,
       "ap": 0
+     },
+     {
+      "w": 13,
+      "opp": 6,
+      "pts": 86.3,
+      "oppPts": 135.36,
+      "ap": 2
      }
     ],
     "breakdown": {
      "by": "anita",
-     "asOf": 11,
-     "headline": "5-5, Three Sales in Half an Hour, and the Biggest Drop in the League",
+     "asOf": 14,
+     "headline": "Five Straight Losses, Two 2027 Firsts, and Three Tight Ends",
      "p": [
-      "Jackie aCHANe is 5-5 and has lost two straight. It lost 2,618 in dynasty value since last Sunday, the most in the league, and fell to 11th at 48,413. It scores 107.8 a game, eighth, against the softest schedule in the league, 113.1. Its all-play record is 2.91 wins, its luck factor of +2.09 is the second-best, and its lineup efficiency, 82%, is 11th. It projects for 5.9 wins.",
-      "The trades. Within half an hour on the Friday of Week 10, Jackie sent Chris Rodriguez Jr. to Ben Football Team for Ricky Pearsall and Ben's 2027 fifth, sent Pearsall to ClutchJuice for ClutchJuice's 2028 fourth, and sent Jakobi Meyers to Bijan for its own 2027 fifth. Two starters went out for two fifths and a fourth.",
-      "The rest of the chart reads like a ward. De'Von Achane (3,828), Malik Willis, Alec Pierce, Wan'Dale Robinson, Terry McLaurin and Jayden Reed all carry injured-reserve designations, and Kyler Murray and Woody Marks are out this week. Matthew Golden (5,099) is the most valuable player on the roster and is on bye. Bryce Young lost 327, Tucker Kraft 264 and Daniel Jones 226.",
-      "The picks are the healthy part: 14,919, fourth in the league. Jackie holds two 2027 firsts (its own, projected mid, and Bijan's, projected late), the 2027 thirds of Sheev, Panic Trade Project and Bijan, two 2028 firsts (its own and God Bless Vodka's) and Sheev's 2028 second. Its own 2027 second belongs to ClutchJuice, its 2027 and 2028 thirds to Panic and its 2028 second to God Bless Vodka."
+      "Jackie aCHANe is 5-8, has lost five straight and is eliminated. It scores 101.4 a game, ninth, against the second-softest schedule in the league, 121.0 allowed a game. Its all-play record is 3.27 wins and its luck factor, +1.73, is the second-best, so the record flatters it. Lineup efficiency is 82%, the lowest in the league. It projects for 5.2 wins. Dynasty value is 46,048, 11th, up 298 since last Sunday.",
+      "The chart still reads like a ward. De'Von Achane (3,734), Alec Pierce, Malik Willis, David Montgomery, Wan'Dale Robinson and Terry McLaurin all carry injured-reserve designations, and Willis sits on the bench because Miami did not activate him Saturday. Jackie swapped Kimani Vidal for Zach Ertz last Sunday; Vidal is out with a knee injury again, and Ertz is one of three tight ends in this week's lineup, with Cade Otton at superflex.",
+      "The healthy part of the roster gained. Matthew Golden rose 474 to 4,987, the most valuable player here, Woody Marks rose 191 to 1,420 with Montgomery on injured reserve, Bryce Young 173 to 3,734 and Pierce 175. Kyler Murray fell 328, Courtland Sutton 181, Tucker Kraft 164 and Otton 118.",
+      "The picks are the asset: 15,212, fourth in the league, a third of the team's value. Jackie holds two 2027 firsts, its own (projected mid) and Bijan Your Face 🍆💦's (projected late), the 2027 thirds of Sheev, Panic Trade Project and Bijan, two 2028 firsts (its own and God Bless Vodka's) and Sheev's 2028 second. Its own 2027 second belongs to ClutchJuice."
      ],
-     "verdict": "A team selling like a rebuild while sitting in a tie for sixth.",
-     "move": "Pick one. The sales say rebuild, so finish it: Young and David Montgomery aren't part of the next good Jackie team."
+     "verdict": "An 11th-place roster with a fourth-place pick drawer.",
+     "move": "Rebuild through the draft. Golden, Young and Marks are the keepers; the veterans on injured reserve are not the next good Jackie team."
     }
    }
   },
-  "method": "Dynasty score = market value of every rostered player plus draft picks. Player values come from FantasyCalc's superflex, 12-team PPR dynasty market, which covers about 400 players and already prices in age; deeper depth players get a small estimate by years in the league. Pick values also come from FantasyCalc, with 2027 firsts valued early, mid or late by the original owner's current standing. Rosters and pick ownership come straight from Sleeper. Updated with each Sunday Edition. Projected wins add the current record to 2 remaining games, played at a rate that blends all-play win rate with a strength score (half points per game, half this week's lineup projection)."
+  "method": "Dynasty score = market value of every rostered player plus draft picks. Player values come from FantasyCalc's superflex, 12-team PPR dynasty market, which covers about 400 players and already prices in age; deeper depth players get a small estimate by years in the league. Pick values also come from FantasyCalc, with 2027 firsts valued early, mid or late by the original owner's current standing. Rosters and pick ownership come straight from Sleeper. Updated with each Sunday Edition. Projected wins add the current record to the 1 remaining game, played at a rate that blends all-play win rate with a strength score (half points per game, half this week's lineup projection)."
  },
  "tradeGrades": {
   "writer": "mona",
