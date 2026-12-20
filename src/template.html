@@ -102,7 +102,7 @@ article.story{padding:18px 18px 22px;display:grid;gap:14px;align-content:start}
 .pk .win::before{content:"PICK ";font:700 11px/1 var(--mono);letter-spacing:.1em;color:var(--gold-ink);vertical-align:4px}
 .pk .note{font-size:13px;color:var(--muted)}
 .pk.upset{border:2px solid var(--gold);background:var(--gold-soft)}
-.upset-box{display:grid;gap:6px;padding:16px;border-radius:6px;background:var(--ink);color:var(--bg)}
+.upset-box{display:grid;min-width:0;overflow-wrap:anywhere;gap:6px;padding:16px;border-radius:6px;background:var(--ink);color:var(--bg)}
 .upset-box .lbl{font:700 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .upset-box .big{font:900 clamp(28px,4.8vw,40px)/.95 var(--display);text-transform:uppercase}
 .upset-box .big span{opacity:.6;font-weight:700;font-size:.55em;vertical-align:.3em;margin-inline:6px}
@@ -463,7 +463,7 @@ function story(s,ed,wide){
   const seen=new Set();
   const color=["blue","gold","teal"].includes(s.color)?s.color:"red";
   const img=AV[s.avatar]?`<img class="portrait" src="${AV[s.avatar]}" alt="">`:"";
-  const up=s.upset?`<div class="upset-box"><span class="lbl">Upset of the week</span><span class="big">${esc(T(s.upset.team).team)}<span>over</span>${esc(T(s.upset.over).team)}</span><p>${esc(s.upset.why)}</p></div>`:"";
+  const up=s.upset?`<div class="upset-box"><span class="lbl">Upset of the week</span><span class="big">${esc(T(s.upset.team).team)} <span>over</span> ${esc(T(s.upset.over).team)}</span><p>${esc(s.upset.why)}</p></div>`:"";
   const intro=paras(s.intro,seen)+paras(s.paragraphs,seen);
   const secs=(s.sections||[]).length?`<div class="secs">${s.sections.map(x=>section(x,ed,seen)).join("")}</div>`:"";
   return `<article class="panel story ${color} ${s.serif?"serif":""} ${wide?"wide":""} ${wide&&!secs?"flow":""}">
