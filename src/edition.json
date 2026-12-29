@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "throughWeek": 15,
- "current": "sunday",
+ "throughWeek": 16,
+ "current": "tuesday",
  "order": [
   "sunday",
   "thursday",
@@ -364,6 +364,20 @@
    "10": 130.84,
    "11": 108.84,
    "12": 91.6
+  },
+  "16": {
+   "1": 150.76,
+   "2": 114.42,
+   "3": 143.42,
+   "4": 127.68,
+   "5": 111.0,
+   "6": 105.5,
+   "7": 148.5,
+   "8": 161.42,
+   "9": 93.1,
+   "10": 133.74,
+   "11": 99.94,
+   "12": 83.9
   }
  },
  "movesNote": "Weeks 15 and 16",
@@ -384,6 +398,23 @@
     }
    ],
    "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 16,
+   "sides": [
+    {
+     "team": 8,
+     "adds": [
+      "Juwan Johnson"
+     ],
+     "drops": [
+      "Mack Hollins"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 1
   },
   {
    "type": "waiver",
@@ -1314,101 +1345,135 @@
   "tuesday": {
    "key": "tuesday",
    "label": "Tuesday Edition",
-   "week": 15,
-   "published": "Tue, Dec 22, 2026",
+   "week": 16,
+   "published": "Tue, Dec 29, 2026",
    "scoreboard": {
     "mode": "final",
-    "label": "Week 15",
+    "label": "Week 16",
     "sublabel": "Final",
     "games": [
      {
-      "a": 3,
+      "a": 8,
+      "b": 3,
+      "aPts": 161.42,
+      "bPts": 143.42,
+      "status": "Final"
+     },
+     {
+      "a": 10,
+      "b": 5,
+      "aPts": 133.74,
+      "bPts": 111.0,
+      "status": "Final"
+     },
+     {
+      "a": 7,
       "b": 11,
-      "aPts": 154.56,
-      "bPts": 108.84,
+      "aPts": 148.5,
+      "bPts": 99.94,
       "status": "Final"
      },
      {
-      "a": 5,
-      "b": 7,
-      "aPts": 179.02,
-      "bPts": 156.74,
-      "status": "Final"
-     },
-     {
-      "a": 2,
-      "b": 9,
-      "aPts": 109.7,
-      "bPts": 88.36,
+      "a": 1,
+      "b": 2,
+      "aPts": 150.76,
+      "bPts": 114.42,
       "status": "Final"
      },
      {
       "a": 4,
-      "b": 6,
-      "aPts": 122.1,
-      "bPts": 107.28,
+      "b": 12,
+      "aPts": 127.68,
+      "bPts": 83.9,
+      "status": "Final"
+     },
+     {
+      "a": 6,
+      "b": 9,
+      "aPts": 105.5,
+      "bPts": 93.1,
       "status": "Final"
      }
     ]
    },
    "lead": {
-    "flag": "Front page · Tuesday Edition · Week 15",
-    "headline": "Champs Snap Skid, Send Ben Packing",
-    "deck": "Send Nudes ended a four-game slide by beating Ben Football Team 154.56 to 108.84, brimley beat #StopAsianHate 179.02 to 156.74 without its starting quarterback, and the semifinals are set: Bijan Your Face 🍆💦 against the champs, Stroke The Post against brimley."
+    "flag": "Front page · Tuesday Edition · Week 16",
+    "headline": "Champs Dethroned; Bijan Meets Stroke for Title",
+    "deck": "Bijan Your Face 🍆💦 erased a 27.18-point Saturday deficit to knock out defending champion Send Nudes 161.42 to 143.42, Stroke The Post beat brimley 133.74 to 111.0 with two quarterbacks who combined for 13.04, and the 1 and 2 seeds play for the title in Week 17."
    },
    "stories": [
     {
      "writer": "Margaret Lee",
      "role": "Matchup Recaps",
-     "kicker": "Week 15 recap",
+     "kicker": "Week 16 recap",
      "avatar": "margaret",
      "color": "blue",
      "serif": true,
-     "headline": "The Champion Remembers Itself, and the Six Seed Benches Its Way Out",
+     "headline": "Bijan Erases 27 Points, and the Champs' Reign Is Over",
      "paragraphs": [],
      "intro": [
-      "Round one is done, and both playoff games went to the favorites by more than 20. Send Nudes beat Ben Football Team 154.56 to 108.84, and brimley beat #StopAsianHate 179.02 to 156.74. That sets the semifinals: No. 1 Bijan Your Face 🍆💦 against No. 5 Send Nudes, and No. 2 Stroke The Post against No. 3 brimley. Both are rematches. Bijan beat Send Nudes in Week 1 and again in Week 13, and brimley beat Stroke 195.64 to 168.72 in Week 7. The top two seeds spent their byes very differently: Bijan scored 209.18, the most of anyone this week, and Stroke scored 130.84. Neither number counted. Sheev (152.96) and Jackie aCHANe (91.6) also played without an opponent."
+      "The semifinals went chalk on the seed line and sideways on the betting board. No. 1 Bijan Your Face 🍆💦 beat No. 5 Send Nudes 161.42 to 143.42, and No. 2 Stroke The Post beat No. 3 brimley 133.74 to 111.0. Both winners trailed or were projected to lose on Sunday morning, and neither game was close by the time Monday night kicked off. Send Nudes, the 2026 champion of record, is out, so the league gets a new name on the trophy. The final is Bijan against Stroke in Week 17, a rematch of Week 5, which Bijan won 160.02 to 143.12. Bijan's 161.42 was the week's high score, ahead of Sheev's 150.76 in a consolation game."
      ],
      "sections": [
       {
-       "a": 3,
+       "a": 8,
+       "b": 3,
+       "tag": "Semifinal",
+       "p": [
+        "Bijan Your Face 🍆💦 beat Send Nudes 161.42 to 143.42 after trailing 96.92 to 69.74 when Saturday ended. From Sunday on, Bijan outscored Send Nudes 91.68 to 46.5. Ashton Jeanty scored 25.7, Dak Prescott 21.88, Brock Bowers 19.0, Christian McCaffrey 9.7, and Amon-Ra St. Brown, questionable all week with his ribs, played Monday night and scored 15.4. Jeff Longwood had those five projected for 92.38. They scored 91.68, which is about as close to the script as fantasy football gets. Josh Allen (26.14) and Khalil Shakir (23.3) had built the Saturday floor.",
+        "Send Nudes' last four were projected for 61.8 and scored 46.5. Jahmyr Gibbs did his part on Monday with 24.4 and Keenan Allen added 14.9, but Derrick Henry, projected for 13.96 against Cleveland, scored 0.4, and Tyrone Tracy Jr. scored 6.8. Kyren Williams scored 10.6 on the bench, and the quarterback room finally broke even: Kirk Cousins started and scored 14.34, Baker Mayfield sat and scored 14.08. Send Nudes' best possible lineup was 153.62, still 7.8 short. Bijan had more to spare on its own bench: Spencer Rattler 24.52, Jakobi Meyers 15.6 and Juwan Johnson, claimed for $1 on Christmas, 11.2."
+       ],
+       "note": "Bijan is 3-0 against Send Nudes this season: 183.46 to 159.6 in Week 1, 159.4 to 144.52 in Week 13 and now this. The champs' reign ends in the semifinal with a 9-7 record counting the playoffs."
+      },
+      {
+       "a": 10,
+       "b": 5,
+       "tag": "Upset of the week",
+       "p": [
+        "Stroke The Post beat brimley 133.74 to 111.0 with the worst quarterback day of anybody left in the bracket. Caleb Williams scored 7.4 and Matthew Stafford 5.64. Everybody else carried it. Garrett Wilson scored 25.6, including a touchdown catch from Cade Klubnik in the Jets' 34-0 win over New England. D'Andre Swift added 22.0, Chris Olave 16.9, James Cook III 13.6, Jonathan Taylor 13.5, Travis Kelce 12.0 and CeeDee Lamb 11.2. Seven Stroke starters reached double digits.",
+        "brimley's Sunday went the other way. On Sunday morning it trailed by 8.98 with six starters left, projected for 97.16. Those six scored 57.84. Tony Pollard (20.5) and Trevor Lawrence (14.64) were the only two to reach double digits. Travis Etienne Jr. scored 6.7, Malik Nabers 6.6, Brian Robinson Jr. 5.2 and Trey McBride 4.2. The detail that stings: Audric Estime, Etienne's New Orleans teammate, scored 23.7 on brimley's bench. Even with him, brimley's best possible lineup was 129.54, 4.2 short. Its 111.0 was its second-lowest score of the season, ahead of only Week 2's 106.36."
+       ],
+       "note": "Revenge for Week 7, when brimley won 195.64 to 168.72. Jeff had brimley by 11.9 on Sunday, so Stroke was the underdog that won. brimley's 10-4 regular season ends in the semifinal."
+      },
+      {
+       "a": 7,
        "b": 11,
-       "tag": "Champs advance",
-       "p": [
-        "Send Nudes beat Ben Football Team 154.56 to 108.84 and ended a four-game losing streak in the one week it had to. Jahmyr Gibbs, back after missing Week 14 with his ankle, scored 30.2. Ja'Marr Chase scored 27.1 and Joe Burrow 17.18, the Cincinnati stack Jeff Longwood built his pick around. Mike Evans added 15.6, Kyren Williams 13.9 and Derrick Henry 13.4. Jeff had Send Nudes laying 30.8, and it covered by 14.92.",
-        "The quarterback room is still a puzzle. Baker Mayfield, who scored 28.24 on the bench last week, started this time and scored 5.88. Kirk Cousins scored 20.78 on the bench. Send Nudes left 68.16 points there, and its best possible lineup was 180.66. It didn't matter, because Ben's quarterbacks were worse: Jared Goff scored 6.58 and Patrick Mahomes 6.46. Chuba Hubbard scored 26.0, and Tommy Tremble, claimed for $0 on Sunday morning, scored 17.0 at tight end. No other Ben starter reached 14. Even Ben's best possible lineup, 126.14, loses by 28.42."
-       ],
-       "note": "Send Nudes moves on to Bijan Your Face 🍆💦, which beat it 183.46 to 159.60 in Week 1 and 159.40 to 144.52 in Week 13. Ben Football Team's season ends after a 10-4 regular season."
-      },
-      {
-       "a": 5,
-       "b": 7,
-       "tag": "Game of the week",
-       "p": [
-        "brimley beat #StopAsianHate 179.02 to 156.74 with Trevor Lawrence out with a concussion. Shedeur Sanders started in his place and scored 6.52, and it barely mattered. DJ Moore's 29.3 on Saturday night was the head start. Jordan Love added 27.3, Malik Nabers 21.4, Justin Jefferson 19.4, Tony Pollard 17.8 and Christian Watson 17.6. Nine of brimley's ten starters scored at least 12. Its 179.02 was the second-highest score of the week, behind only Bijan's 209.18 on a bye.",
-        "#StopAsianHate got 24.8 from Kenneth Walker III, 23.4 from Blake Corum, 23.04 from Bo Nix and 21.3 from Sean Tucker. The problem was the lineup card. Cam Skattebo (19.2), Reggie Virgil (18.9), Rhamondre Stevenson (16.4) and Kenyon Sadiq (14.8) all sat, while Ladd McConkey scored 4.3 and C.J. Stroud 10.9. #StopAsianHate left 85.7 points on its bench, the most of any team that had an opponent this week. Its best possible lineup was 189.74. That would have beaten brimley by 10.72. Last week a perfect lineup would have lost by 1.30."
-       ],
-       "note": "brimley gets Stroke The Post in the semifinal, a team it beat by 26.92 in Week 7. #StopAsianHate finishes 7-7. Jeff's upset pick lost by 22.28, inside the 25.9 he was getting."
-      },
-      {
-       "a": 2,
-       "b": 9,
        "tag": "Consolation",
        "p": [
-        "God Bless Vodka beat Very Naughty Boys 109.7 to 88.36 in the consolation bracket by setting a nearly perfect lineup. Justin Herbert scored 22.44, Cam Ward 18.76, and George Kittle and Jameson Williams 13.8 apiece. Vodka's best possible lineup was 110.30. It missed by 0.60.",
-        "Very Naughty Boys could have won this from the bench. Fernando Mendoza scored 28.96 there while J.J. McCarthy started and scored 8.52. Antonio Williams added 14.6 on the bench. Jordan Addison (23.6) and Jonah Coleman (18.2) did their part, but Jack Bech, Jacory Croskey-Merritt and Dalton Kincaid combined for 3.0. Their best possible lineup was 128.6, enough to beat Vodka by 18.9."
+        "#StopAsianHate beat Ben Football Team 148.5 to 99.94 while playing a man short. Pat Freiermuth was ruled out and stayed in the tight end spot for 0.0. Jaxon Smith-Njigba scored 27.2, Sean Tucker 21.9, Bo Nix 18.44 and Kenneth Walker III 17.1. Its bench had another big day: Emeka Egbuka scored 22.9 and Rashee Rice 19.6, and its best possible lineup was 176.8.",
+        "Ben got 18.9 from Denzel Boston and 17.7 from Chuba Hubbard, then not much. Both quarterbacks were modest, Patrick Mahomes at 14.84 and Jared Goff at 13.0. Adonai Mitchell scored 0.0 and Tommy Tremble, last week's 17.0-point waiver hero, scored -0.1. Emanuel Wilson's 13.9 on Christmas sat on the bench. Ben's best possible lineup, 124.54, would still have lost by 23.96."
        ],
-       "note": "Vodka was Jeff's lock at 28.9. It won by 21.34 and didn't cover. Very Naughty Boys' three-game winning streak from the regular season doesn't carry into the bracket."
+       "note": "Jeff laid 25.1 with #StopAsianHate, and it won by 48.56. Ben Football Team went 10-4 in the regular season and has lost both playoff-bracket games since."
+      },
+      {
+       "a": 1,
+       "b": 2,
+       "tag": "Lock of the week",
+       "p": [
+        "Sheev beat God Bless Vodka 150.76 to 114.42, and two players did most of it. Samaje Perine scored 31.6 on Saturday and George Pickens, acquired from Panic Trade Project in Week 11, scored 31.3 on Sunday night. Isaiah Likely added 22.6 and Tetairoa McMillan 21.7. Brock Purdy scored 4.64. Sheev's 150.76 was the second-highest score of the week.",
+        "Vodka lost with a perfect lineup. Its 114.42 was exactly its best possible score, and last week it missed perfect by 0.60. Justin Herbert scored 19.92, Jameson Williams 16.0 and Tyler Allgeier 15.5, but Nico Collins (4.3), George Kittle (4.7) and Josh Downs (6.2) gave it nothing to work with. Geno Smith, on Vodka's bench, hurt his knee early in the Jets' game and is now listed out."
+       ],
+       "note": "Jeff's lock at 32.1 covered by 4.24. Sheev won two of three meetings this season."
       },
       {
        "a": 4,
-       "b": 6,
+       "b": 12,
+       "tag": "Sunday",
+       "p": [
+        "ClutchJuice beat Jackie aCHANe 127.68 to 83.9 for its second straight win and its third-best score of the season, behind 141.64 in Week 7 and 127.86 in Week 5. Pat Bryant scored 27.1, Caleb Douglas 26.0, Anthony Richardson Sr. 20.42 and Braelon Allen 20.0, who ran for 105 yards and a touchdown against New England and reached 1,000 yards for the season. The quarterback on the other side of that game was ClutchJuice's own Tommy DeVito, who scored 1.96.",
+        "Jackie got 17.3 from Justice Hill and 16.5 from Matthew Golden. The rest was thin: Courtland Sutton scored 1.8, Zach Ertz 0.0 and Cade Otton 4.6. Malik Willis scored 7.32 and is now listed out with an abdomen injury. Jackie's best possible lineup was 88.9."
+       ],
+       "note": "Jackie won the Week 1 meeting 121.96 to 67.46. Jeff laid 28.7 with ClutchJuice, and it won by 43.78."
+      },
+      {
+       "a": 6,
+       "b": 9,
        "tag": "Toilet bowl",
        "p": [
-        "ClutchJuice beat Panic Trade Project 122.1 to 107.28 after trailing by 37. Panic led 50.9 to 13.9 after Saturday, with Joe Milton's 22.8, Rome Odunze's 15.2 and Kyle Monangai's 12.9 already in. From Sunday on, ClutchJuice outscored Panic 108.2 to 56.38. Pat Bryant scored 21.4, Braelon Allen 20.6 and Kyle Pitts Sr. 17.7, and both quarterbacks, Anthony Richardson Sr. and Tommy DeVito, scored 16.4.",
-        "Panic's Sunday was a list of small numbers. Carnell Tate scored 5.1, Jalen Coker 4.8, Jonathon Brooks 4.5, Kedon Slovis 3.68 and Omar Cooper Jr. 2.4. Harrison Wallace III (19.4) and Eli Raridon (16.5) were the only Panic starters after Saturday to reach double digits, and Marvin Harrison Jr. scored 15.8 on the bench."
+        "Panic Trade Project beat Very Naughty Boys 105.5 to 93.1 with a quarterback Sleeper projected for zero. Cade Klubnik wasn't supposed to start for the Jets. Then Geno Smith hurt his knee on New York's second series, and Klubnik went 18 of 27 for 260 yards and two touchdowns in a 34-0 win over New England. That was 19.1 points. Marvin Harrison Jr. scored 18.6, Omar Cooper Jr., who caught one of Klubnik's touchdowns, 16.2, and Jalen Coker 14.8.",
+        "Very Naughty Boys had this won on paper. Jacory Croskey-Merritt scored 21.2 and Dalton Kincaid 18.1, but Jack Bech scored 0.0, DeMario Douglas 1.3 and KC Concepcion Jr. 5.5. Antonio Williams scored 21.3 on the bench, after 14.6 there last week. Very Naughty Boys finished 29.9 points short of their best possible lineup, the biggest gap of any team this week, and that lineup, 123.0, would have won by 17.5."
        ],
-       "note": "It's ClutchJuice's first win of any kind since Week 7 and its third-best score of the season. Jeff had Panic by 30.1."
+       "note": "Jeff had Very Naughty Boys by 31.1. They lost straight up. Panic is 2-0 against them this season."
       }
      ]
     },
@@ -1418,14 +1483,14 @@
      "kicker": "Hot takes",
      "avatar": "kenny",
      "color": "red",
-     "headline": "They Finally Started Baker, and Kirk Scored 20.78 on the Bench",
+     "headline": "The Champs Led by 27, Then Derrick Henry Scored 0.4",
      "paragraphs": [
-      "Last week I told you Baker Mayfield had outscored a Send Nudes starting quarterback four weeks running. So this week, in a win-or-go-home playoff game, they finally started Baker. He scored 5.88. Kirk Cousins scored 20.78 on the bench. I am not making this up, and I'm starting to think they do it to keep me employed. They won by 45.72 anyway, because Jahmyr Gibbs (30.2) and Ja'Marr Chase (27.1) made the quarterback question irrelevant. The defending champs are in the semifinals, and they still don't know who their quarterback is.",
-      "Bijan Your Face 🍆💦 scored 209.18 points this week and got nothing for it. That's the highest score in the league by 30.16, on a bye, with Amon-Ra St. Brown scoring 6.4. Josh Allen had 33.54, Christian McCaffrey 28.2, Dak Prescott 28.04. Khalil Shakir scored 25.0 on the bench. Send Nudes, your prize for surviving is the team that's already beaten you twice and just warmed up with 209. Congratulations?",
-      "#StopAsianHate, I need a word. Last week your perfect lineup would have lost by 1.30, and I felt for you. This week your perfect lineup would have won by 10.72. Four bench players outscored five of your starters. Cam Skattebo sat with 19.2 while Ladd McConkey started and scored 4.3. That's not bad luck. That's growth, in the wrong direction.",
-      "Jeff Longwood went 2-2 straight up and 2-2 against his own numbers. His lock didn't cover, his toilet bowl favorite blew a 37-point lead to a team that hadn't won since Week 7, and his upset pick lost by 22.28. He was getting 25.9, so he'll call that a win until the sun burns out. Jeff, a cover is not a parade.",
-      "Stroke The Post spent its bye starting Drake London, who scored 0.0, and playing Matthew Stafford (15.0) over Andy Dalton (25.26). Stroke left 90.66 points on its bench. That's fine on a bye. Against brimley, a team that just scored 179.02 with its backup quarterback and beat Stroke by 26.92 in Week 7, it's a eulogy. Hot take: the 3 seed is the team to beat.",
-      "And a note for the commissioner. Tetairoa McMillan scored 34.1 for Sheev, the most by any player on any roster in the league this week, in a week Sheev didn't have an opponent. Commish, that's not how this works."
+      "Send Nudes went into Sunday with a 27.18-point lead in a semifinal. A lead like that is supposed to come with a parking spot. Then Derrick Henry, projected for 13.96, scored 0.4, and the team scored 46.5 points the rest of the way while Bijan Your Face 🍆💦 scored 91.68. Bijan is 3-0 against the champs this season. That's not a rivalry. That's a landlord collecting rent.",
+      "Last week I wrote, and I quote myself because nobody else will, 'Hot take: the 3 seed is the team to beat.' brimley scored 111.0, its second-lowest score of the season, and lost to a team whose two quarterbacks combined for 13.04. Six brimley starters were projected for 97.16 on Sunday and scored 57.84. I'd like my take back, and I'd like brimley to look at Audric Estime's 23.7 on its bench and think about what it's done.",
+      "Stroke The Post won a semifinal with Caleb Williams at 7.4 and Matthew Stafford at 5.64. Do you understand how hard that is? Garrett Wilson (25.6) and D'Andre Swift (22.0) did it the old-fashioned way, and seven Stroke starters hit double digits. Stroke closed the regular season on a seven-game win streak and has now beaten brimley when it counted. Bijan beat Stroke 160.02 to 143.12 in Week 5, and Bijan has Spencer Rattler (24.52) sitting on the bench as a luxury. Title game, Bijan by a touchdown, and I'll be wrong again in a week.",
+      "Jeff Longwood went 3-3 straight up and 3-3 against his numbers. The lock covered by 4.24, and both games he laid big numbers with #StopAsianHate and ClutchJuice covered easily. His upset lost by 18.0. His brimley pick lost by 22.74. And his toilet bowl pick lost because, in his words, Panic's quarterback 'isn't starting for the Jets, and Sleeper projects him for zero.' Cade Klubnik scored 19.1. Jeff, the Jets have a backup quarterback, and so does every NFL team. That's why they're called backups.",
+      "God Bless Vodka set a perfect lineup and lost by 36.34. Last week it was 0.60 short of perfect and won. Vodka has figured out start-sit just in time for the season to end. That's like learning to parallel park on the day they take your license.",
+      "And for the commissioner: last week Sheev scored 152.96 on a bye. This week it scored 150.76, the second-highest score in the league, in a consolation game, with George Pickens going for 31.3. Commish, you are peaking at the exact moment it's no longer allowed to matter. Inspiring stuff."
      ]
     }
    ],
