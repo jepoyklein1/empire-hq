@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "throughWeek": 16,
- "current": "tuesday",
+ "current": "thursday",
  "order": [
   "sunday",
   "thursday",
@@ -380,8 +380,76 @@
    "12": 83.9
   }
  },
- "movesNote": "Weeks 15 and 16",
+ "movesNote": "Weeks 16 and 17",
  "moves": [
+  {
+   "type": "waiver",
+   "leg": 16,
+   "sides": [
+    {
+     "team": 8,
+     "adds": [
+      "Demarcus Robinson"
+     ],
+     "drops": [
+      "Josh Williams"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 0
+  },
+  {
+   "type": "waiver",
+   "leg": 16,
+   "sides": [
+    {
+     "team": 8,
+     "adds": [
+      "Sione Vaki"
+     ],
+     "drops": [
+      "Devaughn Vele"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 1
+  },
+  {
+   "type": "waiver",
+   "leg": 16,
+   "sides": [
+    {
+     "team": 10,
+     "adds": [
+      "Jameis Winston"
+     ],
+     "drops": [
+      "Jawhar Jordan"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 4
+  },
+  {
+   "type": "waiver",
+   "leg": 16,
+   "sides": [
+    {
+     "team": 10,
+     "adds": [
+      "Ryan Flournoy"
+     ],
+     "drops": [
+      "Will Howard"
+     ],
+     "picks": []
+    }
+   ],
+   "bid": 2
+  },
   {
    "type": "waiver",
    "leg": 16,
@@ -463,153 +531,6 @@
     }
    ],
    "bid": 0
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 5,
-     "adds": [
-      "Juwan Johnson"
-     ],
-     "drops": [
-      "Tyler Higbee"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 10,
-     "adds": [
-      "Will Howard"
-     ],
-     "drops": [
-      "Quinn Ewers"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 3,
-     "adds": [
-      "Kevin Coleman Jr."
-     ],
-     "drops": [
-      "Mack Hollins"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 4
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 3,
-     "adds": [
-      "Ryan Flournoy"
-     ],
-     "drops": [
-      "Chris Godwin Jr."
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 5
-  },
-  {
-   "type": "free_agent",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 11,
-     "adds": [
-      "Joshua Dobbs"
-     ],
-     "drops": [],
-     "picks": []
-    }
-   ]
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 11,
-     "adds": [
-      "Tommy Tremble"
-     ],
-     "drops": [
-      "Treylon Burks"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 3,
-     "adds": [
-      "Mack Hollins"
-     ],
-     "drops": [
-      "Sione Vaki"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "type": "waiver",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 11,
-     "adds": [
-      "Treylon Burks"
-     ],
-     "drops": [
-      "Ameer Abdullah"
-     ],
-     "picks": []
-    }
-   ],
-   "bid": 0
-  },
-  {
-   "type": "free_agent",
-   "leg": 15,
-   "sides": [
-    {
-     "team": 11,
-     "adds": [],
-     "drops": [
-      "Chris Rodriguez Jr."
-     ],
-     "picks": []
-    }
-   ]
   }
  ],
  "editions": {
@@ -1047,300 +968,221 @@
   "thursday": {
    "key": "thursday",
    "label": "Thursday Edition",
-   "week": 16,
-   "published": "Thu, Dec 24, 2026",
+   "week": 17,
+   "published": "Thu, Dec 31, 2026",
    "scoreboard": {
     "mode": "upcoming",
-    "label": "Week 16",
+    "label": "Week 17",
     "sublabel": "Projected",
     "games": [
      {
-      "a": 3,
-      "b": 8,
-      "aProj": 157.5,
-      "bProj": 177.8,
-      "status": "Semifinal"
+      "a": 8,
+      "b": 10,
+      "aProj": 183.5,
+      "bProj": 161.1,
+      "status": "Title game"
      },
      {
       "a": 5,
-      "b": 10,
-      "aProj": 156.1,
-      "bProj": 154.1,
-      "status": "Semifinal"
-     },
-     {
-      "a": 7,
-      "b": 11,
-      "aProj": 153.7,
-      "bProj": 129.5,
-      "status": "Thu–Mon"
+      "b": 3,
+      "aProj": 152.3,
+      "bProj": 143.7,
+      "status": "3rd place"
      },
      {
       "a": 1,
-      "b": 2,
-      "aProj": 144.9,
-      "bProj": 129.6,
-      "status": "Thu–Mon"
+      "b": 4,
+      "aProj": 148.3,
+      "bProj": 93.5,
+      "status": "Consolation"
      },
      {
-      "a": 4,
+      "a": 2,
       "b": 12,
-      "aProj": 102.5,
-      "bProj": 77.5,
-      "status": "Thu–Mon"
-     },
-     {
-      "a": 6,
-      "b": 9,
-      "aProj": 75.4,
-      "bProj": 106.1,
-      "status": "Thu–Mon"
+      "aProj": 117.2,
+      "bProj": 75.0,
+      "status": "Consolation"
      }
     ]
    },
    "lead": {
-    "flag": "Front page · Thursday Edition · Week 16",
-    "headline": "Champs Cut Their $18 Receiver After One Week",
-    "deck": "Send Nudes spent every FAAB dollar of the week, $9 on two receivers, and released Chris Godwin Jr., who scored 0.0 on its bench. brimley took a tight end out from under its semifinal opponent, and Stroke The Post got a starting quarterback for $0."
+    "flag": "Front page · Thursday Edition · Week 17",
+    "headline": "Stroke Outbids Bijan for a Title-Game Quarterback",
+    "deck": "Stroke The Post paid $4 for Giants starter Jameis Winston and $2 for Ryan Flournoy on Wednesday, topping $1 bids from Bijan Your Face 🍆💦 on both, and Winston goes straight into its championship lineup. Bijan still projects 183.5 to 161.1."
    },
-   "intel": [
+   "stories": [
     {
-     "a": 3,
-     "b": 8,
-     "A": {
-      "rec": "8-6",
-      "ppg": 162.1,
-      "last": 154.56,
-      "proj": 157.5,
-      "pag": 140.4,
-      "eff": 91
-     },
-     "B": {
-      "rec": "13-1",
-      "ppg": 179.2,
-      "last": 209.18,
-      "proj": 177.8,
-      "pag": 128.9,
-      "eff": 91
-     },
-     "ga": {
-      "QB": 41.7,
-      "RB": 61.4,
-      "WR": 42.9,
-      "TE": 11.6
-     },
-     "gb": {
-      "QB": 43.2,
-      "RB": 68.0,
-      "WR": 48.2,
-      "TE": 18.4
-     },
-     "note": "Semifinal. Bijan Your Face 🍆💦 projects 177.8 to Send Nudes' 157.5, and the No. 1 seed leads at every position: quarterback 43.2 to 41.7, running back 68.0 to 61.4, receiver 48.2 to 42.9 and tight end 18.4 to 11.6. Bijan won both meetings, 183.46 to 159.6 in Week 1 and 159.4 to 144.52 in Week 13. Seven Bijan starters play in offenses implied for 25 or more, the most in the league. Send Nudes' starters have the best average implied total, 25.23, because Joe Burrow (23.63) and Ja'Marr Chase (19.25) play in Indianapolis, where Cincinnati is implied for 30.5, the most on the board. Bijan's Tee Higgins (17.18) is in the same offense. Jahmyr Gibbs (27.26) has the top projection of any starter in the league. Sleeper lists Burrow (undisclosed) and four Bijan starters as questionable: Amon-Ra St. Brown (ribs), Brock Bowers (ankle), Bijan Robinson (knee) and Josh Jacobs (illness), who plays Christmas Day."
+     "writer": "Simone Hart",
+     "role": "Senior Insider · Waiver Wire",
+     "kicker": "The wire",
+     "color": "red",
+     "avatar": "simone",
+     "headline": "The Finalists Fight Over the Wire, and Stroke Wins Both Bids",
+     "paragraphs": [
+      "Here's what I'm hearing: the last waiver run of the season was a two-team affair, and the two teams were the finalists. From last Thursday morning through Wednesday, eight claims cleared, and seven of them went to Stroke The Post or Bijan Your Face 🍆💦. Only $8 changed hands, all of it theirs. Six claims failed, and four of those were Bijan's.",
+      "The headline move cleared Wednesday morning. Stroke paid $4 for Jameis Winston, who is first on the Giants' depth chart with Jaxson Dart on injured reserve and J.J. McCarthy listed out. Bijan bid $1 and lost. Winston projects 17.8 against Dallas in the highest-total game of the week, 53.5, and he goes straight into Stroke's lineup at superflex, ahead of Matthew Stafford (15.13). The Giants are implied for 25.0. Stroke cut Jawhar Jordan, who scored 0.0 on its bench in Week 16.",
+      "Same run, same result. Stroke paid $2 for Cowboys receiver Ryan Flournoy, and Bijan's $1 bid failed again. Flournoy is now on his sixth stop in this league this season and his second with Stroke, after ClutchJuice, brimley, Stroke, Bijan and Send Nudes. He projects 8.25 against the Giants and sits on Stroke's bench. To make room Stroke released Will Howard, the quarterback it claimed for $0 a week ago. Howard sat in the semifinal for 0.64, and Sleeper now lists him fourth on Pittsburgh's depth chart.",
+      "Bijan didn't leave empty-handed. It paid $1 for Lions running back Sione Vaki, cutting Devaughn Vele, and $0 for 49ers receiver Demarcus Robinson, cutting Josh Williams. Vaki is questionable with a rib injury and projects 2.58. Robinson projects 7.34 against Philadelphia, with San Francisco implied for 28.5. Neither starts. Bijan also bid $0 on Packers receiver Savion Williams, and that claim failed because its roster was full. Its Sunday claim for Robinson failed the same way, which is why it tried again.",
+      "The best story of the cycle is a tight end. Juwan Johnson started the week on brimley, which won him on a tiebreak over Stroke and released him on Christmas Eve. Bijan put in a $1 claim on Christmas Day. brimley put in a $0 claim to get him back, and so did Send Nudes. Bijan's dollar won, Johnson scored 11.2 on Bijan's bench in the semifinal, and he projects 7.97 this week. Bijan cut Mack Hollins to make room, a $0 claim from Christmas morning who was gone before the Patriots played.",
+      "Stroke's other pickup came last Thursday morning: Falcons receiver Jahan Dotson for $0, with Andy Dalton cut. Dotson scored 12.7 on Stroke's bench in the semifinal and projects 7.28 this week. Send Nudes swapped Flournoy for 49ers receiver Jordan Watkins for $0, a claim it put in on Christmas night. Watkins scored 0.0 on its bench and projects 5.13.",
+      "Best value of the cycle: Winston, a starting quarterback for $4 in the week that decides the title. Runner-up: Johnson, $1 and 11.2 points. Worst value: Bijan's bidding. It lost both head-to-head claims by $3 and $1, and it had only $2 to spend all week.",
+      "Who has money left: brimley $34, Very Naughty Boys $26, God Bless Vodka $25, Send Nudes $8 and Jackie aCHANe $3. Everybody else, both finalists included, is at zero. brimley's $34 is the most left by any team, with four days of football to go."
+     ]
     },
     {
-     "a": 5,
+     "writer": "Kenny Park",
+     "role": "Matchup Intelligence",
+     "kicker": "Here's what matters",
+     "color": "blue",
+     "serif": true,
+     "avatar": "kenny",
+     "headline": "Bijan Leads the Title Game by 22 Points on Paper",
+     "paragraphs": [
+      "No picks here. Jeff Longwood makes those Sunday. This is the scouting file for the final week, and four games are left: the championship, the third-place game and two consolation games. Week 17 runs five days. Ravens at Bengals is tonight, New Year's Eve, at 7:15 p.m. Central. Commanders at Jaguars and Chiefs at Chargers are Saturday, twelve games are Sunday, including Broncos at Patriots that night, and Texans at Packers closes it Monday.",
+      "Follow the implied totals. Cincinnati leads at 31.0, then Buffalo at 30.0, Dallas and San Francisco at 28.5 and Chicago at 27.0. Philadelphia is implied for 12.0 and Miami for 13.5, the two lowest. Giants at Cowboys has the highest total, 53.5, and Vikings at Jets the lowest, 37.5. Bijan Your Face 🍆💦 has seven starters in offenses implied for 25 or more and the best average implied total of any team still playing, 26.62. Stroke The Post has six, second-most.",
+      "The title game: No. 1 Bijan against No. 2 Stroke, and Bijan projects 183.5 to 161.1. Bijan leads at quarterback, 46.4 to 38.6, running back, 70.4 to 47.8, and tight end, 18.5 to 12.4. Stroke leads at receiver, 62.4 to 48.2. They met once, in Week 5, and Bijan won 160.02 to 143.12. Bijan's last two scores are 209.18, on a bye, and 161.42 in the semifinal. Stroke's are 130.84, also on a bye, and 133.74. Bijan's lineup carries no injury designation. Stroke's has two: CeeDee Lamb (shoulder) and Drake London (concussion), both questionable.",
+      "Four NFL games decide most of it, because both teams have players on both sides. Bills at Dolphins: Josh Allen (24.7) and Khalil Shakir (12.08) for Bijan, James Cook III (17.0) for Stroke, with Buffalo implied for 30.0. Giants at Cowboys: Dak Prescott (21.66) for Bijan, Lamb (18.6) and Winston (17.8) for Stroke. Saints at Falcons: Bijan Robinson (18.18) against Chris Olave and London (15.57 each). Lions at Bears: Amon-Ra St. Brown (18.05) for Bijan, Caleb Williams (20.79) and D'Andre Swift (17.27) for Stroke, with Chicago implied for 27.0. Tee Higgins (18.12) plays tonight for Bijan, and Josh Jacobs (15.18) closes the season for Bijan on Monday night.",
+      "Two bench decisions to watch. Stroke starts Jonathan Taylor (13.5) at flex, with Indianapolis implied for 18.0, and has Javonte Williams (14.66) on the bench, with Dallas implied for 28.5. Bijan has Spencer Rattler (16.86) on its bench, more than three of its starters project. That's the difference between these teams in one line: Bijan's spare quarterback outprojects Stroke's flex.",
+      "Third place: brimley projects 152.3 to Send Nudes' 143.7, and they split two meetings: Send Nudes won 193.66 to 130.66 in Week 3, brimley won 148.28 to 83.32 in Week 14. The gap is mostly one empty slot. Send Nudes starts Mike Evans, questionable with Achilles tendinitis and no projection, while Keenan Allen (10.49) sits. With Allen in, Send Nudes projects 154.2 and leads. Send Nudes also has the highest-projected starter left in the league, Joe Burrow (25.63), and he, Ja'Marr Chase (20.84) and Derrick Henry (11.41) play tonight, 57.88 projected points before anyone else kicks off. brimley leads at receiver, 74.4 to 33.3, and has three questionable starters: DJ Moore (knee), Trey McBride (knee) and Stefon Diggs (illness).",
+      "The consolation games are lopsided. Sheev projects 148.3 to ClutchJuice's 93.5, the widest gap of the week, and won both meetings this season. God Bless Vodka projects 117.2 to Jackie aCHANe's 75.0. Jackie starts Malik Willis, on injured reserve after abdomen surgery, at superflex, and Daniel Jones (12.18) is on its bench. Projections don't account for lineup changes that haven't happened yet."
+     ]
+    }
+   ],
+   "intel": [
+    {
+     "a": 8,
      "b": 10,
      "A": {
-      "rec": "10-4",
-      "ppg": 157.0,
-      "last": 179.02,
-      "proj": 156.1,
-      "pag": 144.0,
-      "eff": 89
+      "rec": "13-1",
+      "ppg": 179.2,
+      "last": 161.42,
+      "proj": 183.5,
+      "pag": 128.9,
+      "eff": 91
      },
      "B": {
       "rec": "11-3",
       "ppg": 162.2,
-      "last": 130.84,
-      "proj": 154.1,
+      "last": 133.74,
+      "proj": 161.1,
       "pag": 113.5,
       "eff": 89
      },
      "ga": {
-      "QB": 34.0,
-      "RB": 30.9,
-      "WR": 74.7,
-      "TE": 16.4
+      "QB": 46.4,
+      "RB": 70.4,
+      "WR": 48.2,
+      "TE": 18.5
      },
      "gb": {
-      "QB": 30.2,
-      "RB": 48.0,
-      "WR": 63.8,
-      "TE": 12.2
+      "QB": 38.6,
+      "RB": 47.8,
+      "WR": 62.4,
+      "TE": 12.4
      },
-     "note": "Semifinal, and the closest game of the week: brimley 156.1, Stroke The Post 154.1. brimley won the only meeting, 195.64 to 168.72 in Week 7. brimley leads at receiver, 74.7 to 63.8, with Justin Jefferson (17.88), Malik Nabers (16.43) and Christian Watson (15.18, questionable, quadriceps). Stroke leads at running back, 48.0 to 30.9. The lineup to watch is brimley's: Shedeur Sanders (16.19) starts at superflex, and Trevor Lawrence (21.07, questionable, concussion) is on the bench. Jacksonville's coach said Monday he expects Lawrence to clear the protocol, and the Jaguars are implied for 29.0, second on the board. Starting him would lift brimley to about 161.0. Stroke starts Will Howard (12.65) at quarterback, claimed for $0 on Wednesday, and has D'Andre Swift (13.90) on the bench. Drake London (14.60, questionable, concussion) scored 0.0 for Stroke in Week 15."
+     "note": "Championship. Bijan Your Face 🍆💦 projects 183.5 to Stroke The Post's 161.1 and leads at quarterback, running back and tight end. Stroke leads at receiver, 62.4 to 48.2. Bijan won the only meeting, 160.02 to 143.12 in Week 5. Seven Bijan starters play in offenses implied for 25 or more, Stroke has six. Both teams have starters in Bills–Dolphins, Giants–Cowboys, Saints–Falcons and Lions–Bears. Jameis Winston (17.8), claimed for $4 on Wednesday, starts for Stroke against Dak Prescott's Cowboys. CeeDee Lamb (shoulder) and Drake London (concussion) are questionable. Stroke starts Jonathan Taylor (13.5) with Javonte Williams (14.66) on the bench. Bijan's Spencer Rattler (16.86) sits. Tee Higgins plays tonight."
     },
     {
-     "a": 7,
-     "b": 11,
+     "a": 5,
+     "b": 3,
      "A": {
-      "rec": "7-7",
-      "ppg": 148.0,
-      "last": 156.74,
-      "proj": 153.7,
-      "pag": 138.5,
+      "rec": "10-4",
+      "ppg": 157.0,
+      "last": 111.0,
+      "proj": 152.3,
+      "pag": 144.0,
       "eff": 89
      },
      "B": {
-      "rec": "10-4",
-      "ppg": 128.9,
-      "last": 108.84,
-      "proj": 129.5,
-      "pag": 126.0,
-      "eff": 90
+      "rec": "8-6",
+      "ppg": 162.1,
+      "last": 143.42,
+      "proj": 143.7,
+      "pag": 140.4,
+      "eff": 91
      },
      "ga": {
-      "QB": 32.0,
-      "RB": 60.3,
-      "WR": 53.3,
-      "TE": 8.1
+      "QB": 36.5,
+      "RB": 25.2,
+      "WR": 74.4,
+      "TE": 16.2
      },
      "gb": {
-      "QB": 35.8,
-      "RB": 35.9,
-      "WR": 37.9,
-      "TE": 19.9
+      "QB": 42.3,
+      "RB": 58.3,
+      "WR": 33.3,
+      "TE": 9.8
      },
-     "note": "Both teams lost in the first round. #StopAsianHate projects 153.7 to Ben Football Team's 129.5. Ben won the Week 8 meeting 130.58 to 112.96. #StopAsianHate leads at running back, 60.3 to 35.9, and receiver, 53.3 to 37.9, with Jaxon Smith-Njigba (23.04) its top projection. None of its starters play in an offense implied for 25 or more. Ben's edge is tight end, 19.9 to 8.1, because it starts two: Sam LaPorta (10.78) and Tommy Tremble (9.14), who scored 17.0 last week. Chuba Hubbard (19.56) leads Ben. Bhayshul Tuten (16.32) is questionable with an ankle injury. Rhamondre Stevenson (15.07, questionable) is on #StopAsianHate's bench, 4.86 above starting flex RJ Harvey. C.J. Stroud starts tonight in Philadelphia, where Houston is implied for 22.0."
+     "note": "Third place. brimley projects 152.3 to Send Nudes' 143.7. They split two meetings: Send Nudes 193.66 to 130.66 in Week 3, brimley 148.28 to 83.32 in Week 14. Send Nudes starts Mike Evans (questionable, Achilles tendinitis), who has no projection, while Keenan Allen (10.49) sits. Swapping them would make it Send Nudes 154.2, brimley 152.3. Joe Burrow (25.63) is the top-projected starter left in the league, and he, Ja'Marr Chase and Derrick Henry play tonight, with Cincinnati implied for 31.0. brimley leads at receiver, 74.4 to 33.3, but DJ Moore, Trey McBride and Stefon Diggs are questionable. Shedeur Sanders (17.54) is on brimley's bench."
     },
     {
      "a": 1,
-     "b": 2,
+     "b": 4,
      "A": {
       "rec": "5-9",
       "ppg": 140.6,
-      "last": 152.96,
-      "proj": 144.9,
+      "last": 150.76,
+      "proj": 148.3,
       "pag": 135.0,
       "eff": 89
      },
      "B": {
-      "rec": "4-10",
-      "ppg": 114.6,
-      "last": 109.7,
-      "proj": 129.6,
-      "pag": 141.1,
-      "eff": 85
-     },
-     "ga": {
-      "QB": 36.0,
-      "RB": 23.2,
-      "WR": 58.7,
-      "TE": 27.0
-     },
-     "gb": {
-      "QB": 36.9,
-      "RB": 37.4,
-      "WR": 42.0,
-      "TE": 13.3
-     },
-     "note": "Consolation bracket. Sheev projects 144.9 to God Bless Vodka's 129.6. They split two meetings: Sheev won 178.32 to 144.84 in Week 10, and Vodka won 148.12 to 137.04 in Week 14. Sheev's edge is tight end, 27.0 to 13.3, with Isaiah Likely (14.42) and Harold Fannin Jr. (12.54) both starting, and receiver, 58.7 to 42.0. Brock Purdy (19.79) leads Sheev, against Kansas City with San Francisco implied for 25.25. Vodka leads at running back, 37.4 to 23.2, and at quarterback, 36.9 to 36.0. Josh Cameron (5.54) starts at receiver for Vodka while Tank Bigsby (10.09) sits. Nico Collins plays tonight."
-    },
-    {
-     "a": 4,
-     "b": 12,
-     "A": {
       "rec": "3-11",
       "ppg": 87.9,
-      "last": 122.1,
-      "proj": 102.5,
+      "last": 127.68,
+      "proj": 93.5,
       "pag": 131.2,
       "eff": 95
+     },
+     "ga": {
+      "QB": 38.3,
+      "RB": 24.8,
+      "WR": 58.7,
+      "TE": 26.5
+     },
+     "gb": {
+      "QB": 27.7,
+      "RB": 10.3,
+      "WR": 46.5,
+      "TE": 9.1
+     },
+     "note": "Consolation, and the widest gap of the week: Sheev 148.3, ClutchJuice 93.5. Sheev won both meetings, 146.54 to 74.26 in Week 9 and 138.32 to 76.4 in Week 13, and leads at every position. Its tight ends, Isaiah Likely (14.7) and Harold Fannin Jr. (11.8), project 26.5, almost three times ClutchJuice's. Five Sheev starters play in offenses implied for 25 or more, led by Brock Purdy (20.85), whose 49ers are 16.5-point favorites over Philadelphia. ClutchJuice starts Will Shipley (0.82, questionable, oblique) in that game, for an Eagles team implied for 12.0. ClutchJuice has won two straight, 122.1 and 127.68. Zach Charbonnet (14.44) is questionable with a concussion."
+    },
+    {
+     "a": 2,
+     "b": 12,
+     "A": {
+      "rec": "4-10",
+      "ppg": 114.6,
+      "last": 114.42,
+      "proj": 117.2,
+      "pag": 141.1,
+      "eff": 85
      },
      "B": {
       "rec": "5-9",
       "ppg": 102.8,
-      "last": 91.6,
-      "proj": 77.5,
+      "last": 83.9,
+      "proj": 75.0,
       "pag": 122.3,
       "eff": 82
      },
      "ga": {
-      "QB": 32.8,
-      "RB": 11.3,
-      "WR": 49.8,
-      "TE": 8.6
+      "QB": 29.5,
+      "RB": 39.9,
+      "WR": 35.0,
+      "TE": 12.7
      },
      "gb": {
-      "QB": 17.0,
-      "RB": 23.9,
-      "WR": 28.6,
-      "TE": 8.0
+      "QB": 15.0,
+      "RB": 27.2,
+      "WR": 25.3,
+      "TE": 7.5
      },
-     "note": "Consolation bracket. ClutchJuice projects 102.5 to Jackie aCHANe's 77.5. Jackie won the Week 1 meeting 121.96 to 67.46. ClutchJuice leads at quarterback, 32.8 to 17.0, behind Anthony Richardson Sr. (17.44) and Tommy DeVito (15.32, questionable, chest). Jackie's quarterback total is Bryce Young (17.01) alone. Five Jackie starters project under 5: Zach Ertz (1.05), whose Eagles are implied for 14.5, the lowest on the board, Tai Felton (3.95), Courtland Sutton (4.05), Zachariah Branch (4.61) and Ty Johnson (4.68). ClutchJuice starts Adam Randall (0.23). Jackie has averaged 99.2 over its last three games, ClutchJuice 101.8."
-    },
-    {
-     "a": 6,
-     "b": 9,
-     "A": {
-      "rec": "5-9",
-      "ppg": 98.5,
-      "last": 107.28,
-      "proj": 75.4,
-      "pag": 135.7,
-      "eff": 88
-     },
-     "B": {
-      "rec": "3-11",
-      "ppg": 102.3,
-      "last": 88.36,
-      "proj": 106.1,
-      "pag": 127.6,
-      "eff": 91
-     },
-     "ga": {
-      "QB": 0,
-      "RB": 12.8,
-      "WR": 56.6,
-      "TE": 6.0
-     },
-     "gb": {
-      "QB": 31.7,
-      "RB": 29.7,
-      "WR": 36.7,
-      "TE": 8.0
-     },
-     "note": "Consolation bracket, and the widest gap of the week: Very Naughty Boys 106.1, Panic Trade Project 75.4. Panic won the Week 7 meeting 114.98 to 108.72. Panic's quarterback total is zero. Cade Klubnik, third on the Jets' depth chart, starts and has no projection. None of Panic's other quarterbacks has a projection either: Jalen Hurts and Jaxson Dart are on injured reserve, Joe Milton has an ankle injury and Kedon Slovis is questionable with an abdomen injury. Panic's receivers project 56.6, more than any position group Very Naughty Boys has. J.J. McCarthy (16.90) and Sam Darnold (14.79) give Very Naughty Boys 31.7 at quarterback. Marvin Harrison Jr. and Makai Lemon play tonight, for Houston and Philadelphia."
+     "note": "Consolation. God Bless Vodka projects 117.2 to Jackie aCHANe's 75.0 and leads at every position. Jackie won the only meeting, 142.34 to 103.42 in Week 4. Jackie's quarterback total is Bryce Young (14.99) alone: Malik Willis, on injured reserve after abdomen surgery, is in its superflex spot, and Daniel Jones (12.18) is on the bench. Zach Ertz (1.03) starts at tight end for an Eagles team implied for 12.0. Vodka's lineup has no injury designations. Cam Ward (15.1) leads it. Geno Smith (13.7, questionable) sits. Justice Hill plays tonight for Jackie."
     }
    ],
-   "intelNote": "Proj = the sum of Sleeper's Week 16 projections for each team's starters, as lineups stood early Thursday (data pulled 1:49 a.m. Central), before tonight's Texans–Eagles game. Injury designations are Sleeper's as of that pull. Vegas lines are from FOX Sports' bet365 board (Dec. 23), VegasInsider's consensus (Dec. 23) and CBS Sports' DraftKings lines (Dec. 21), and each spread and total is the middle of the three. VegasInsider did not list Buccaneers–Falcons, so that line is the average of the other two (Tampa Bay by 2.75, total 42.5). Implied team total = (game total − spread) / 2. Last = Week 15 score; Bijan Your Face 🍆💦 and Stroke The Post had byes, but Sleeper still scored their lineups. Eff = actual points as a share of optimal lineup points.",
-   "stories": [
-    {
-     "color": "red",
-     "avatar": "simone",
-     "writer": "Simone Hart",
-     "role": "Senior Insider · Waiver Wire",
-     "kicker": "The wire",
-     "headline": "Send Nudes Spends Every Dollar, and Stroke Gets Its Quarterback Free",
-     "paragraphs": [
-      "Here's what I'm hearing: the semifinal waiver run was small, cheap and one-sided. From last Thursday morning through Wednesday, seven claims cleared and one free agent was signed. Only $9 changed hands, and all of it came from Send Nudes. Three claims failed, two of them for lack of roster space.",
-      "Start with the champs. Wednesday morning Send Nudes paid $5 for Cowboys receiver Ryan Flournoy and $4 for Dolphins receiver Kevin Coleman Jr. To make room it cut Chris Godwin Jr., the receiver it paid $18 for one week ago. Nobody else bid on Godwin then. He scored 0.0 on Send Nudes' bench in Week 15 and projects 4.35 this week. So an $18 claim lasted seven days and produced nothing. Flournoy projects 8.28 against Jacksonville, and Send Nudes is his fifth team in this league this season, after ClutchJuice, brimley, Stroke The Post and Bijan Your Face 🍆💦. Coleman, who spent two weeks on ClutchJuice earlier this season, projects 6.01 against the Chargers. Both went to the bench, and Send Nudes released Flournoy on Christmas Day for 49ers receiver Jordan Watkins.",
-      "Coleman cost Send Nudes Mack Hollins, a $0 claim from last Friday who scored 8.2 on its bench. And the roster crunch cost it something else. Send Nudes also bid $2 on Steelers quarterback Will Howard, and the claim failed because its roster would have been over the limit. Send Nudes isn't short at quarterback, with Joe Burrow, Kirk Cousins, Baker Mayfield and Joe Flacco, so read it as an attempt to keep Howard away from Stroke.",
-      "Stroke got him anyway, for $0. Howard is first on Pittsburgh's depth chart, projects 12.65 against Carolina and goes straight into Stroke's lineup ahead of Matthew Stafford (11.9). Stroke cut Quinn Ewers to make room. Ewers scored 2.9 on its bench last week and is now questionable with a hip injury, and Trevor Lawrence, the Jacksonville starter he was covering for, is expected to clear the concussion protocol.",
-      "Here's the one Stroke will remember. It put in a $0 claim for Saints tight end Juwan Johnson, and so did brimley, its semifinal opponent. brimley won the tie. Johnson projects 8.06 against Arizona and sits behind Trey McBride, so this is depth, but it was depth Stroke wanted. brimley released him Thursday morning anyway. brimley cut Tyler Higbee, who scored 1.4 on its bench. It also tried for Packers running back Chris Brooks, Josh Jacobs' backup, and that claim failed for roster space. Jacobs plays for Bijan and is questionable with an illness.",
-      "Ben Football Team was busy for a team that's done. It claimed Commanders receiver Treylon Burks for $0 last Thursday, then cut him Sunday morning for Panthers tight end Tommy Tremble, also $0. Tremble started a few hours later and scored 17.0. Burks is now doubtful. Ben also signed Lions backup quarterback Joshua Dobbs on Sunday morning. He scored 0.0 on the bench.",
-      "Best value of the cycle: Tremble, $0 and 17.0 points in a playoff game, even a losing one. He starts again this week, projecting 9.14. Runner-up: Howard, a starting quarterback for nothing, one week before the semifinals. Worst value: Godwin, $18 for zero points and a release.",
-      "Who has money left: brimley $34, Very Naughty Boys $26, God Bless Vodka $25, Send Nudes $8, Stroke $6, Jackie aCHANe $3 and Bijan $2. Sheev, ClutchJuice, Panic Trade Project, #StopAsianHate and Ben are at zero. Among the four semifinalists, brimley has more than the other three combined."
-     ]
-    },
-    {
-     "color": "blue",
-     "serif": true,
-     "avatar": "kenny",
-     "writer": "Kenny Park",
-     "role": "Matchup Intelligence",
-     "kicker": "Here's what matters",
-     "headline": "The Top Seed Leads Everywhere. The Other Semi Is a Coin Flip.",
-     "paragraphs": [
-      "No picks here. Jeff Longwood makes those Sunday, after the injury report settles. This is the scouting file for the semifinals, and Week 16 is spread over five days: Texans at Eagles tonight at 7:15 p.m. Central, three games on Christmas Day, two on Saturday, nine on Sunday and Giants at Lions on Monday night. Tonight's game has the lowest total on the board, 36.5, and Philadelphia is implied for 14.5, the fewest points of any team.",
-      "Follow the implied totals. Cincinnati leads at 30.5, then Jacksonville at 29.0, Detroit at 28.25, Buffalo at 27.75 and Las Vegas at 27.0. Jaguars at Cowboys has the highest total, 54.5. Send Nudes' starters play in the best offenses of any team, 25.23 implied points on average. Bijan Your Face 🍆💦 is next at 24.81, and it has seven starters in offenses implied for 25 or more, the most in the league. #StopAsianHate and ClutchJuice have none.",
-      "No. 1 Bijan against No. 5 Send Nudes is the third meeting. Bijan won the first two by 23.86 and 14.88, and it projects 177.8 to 157.5. Bijan leads at all four positions. Its last three scores are 159.4, 168.92 and 209.18. Send Nudes' are 144.52, 83.32 and 154.56. The case for the champs is Cincinnati. Joe Burrow and Ja'Marr Chase are in the best offense on the board, and Jahmyr Gibbs (27.26) is the highest-projected starter in the league, against a Giants team the Lions are favored to beat by 6. The Bengals help Bijan too: Tee Higgins starts for it. Burrow is questionable with an undisclosed injury and four Bijan starters are questionable, so check the inactives before each kickoff. One more detail: Kirk Cousins starts again for Send Nudes, at 18.09, and Baker Mayfield sits at 15.64.",
-      "No. 2 Stroke The Post against No. 3 brimley is the closest game of the week, 2.0 points: brimley 156.1, Stroke 154.1. brimley won the Week 7 meeting by 26.92. Stroke won its last seven regular-season games and gave up 113.5 a week, the fewest in the league. brimley has averaged 166.1 over its last three. The gap could grow before Sunday. brimley has Shedeur Sanders (16.19) in its lineup and Trevor Lawrence (21.07) on the bench. Lawrence missed Week 15 with a concussion, Jacksonville's coach expects him back, and the Jaguars are implied for 29.0. Starting him would make brimley about a 6.9-point favorite.",
-      "Stroke's own choices: Will Howard (12.65), signed Wednesday, starts at quarterback, and D'Andre Swift (13.90) sits. Drake London (14.60) is questionable with a concussion again, after scoring 0.0 in Stroke's lineup during its bye. Stroke's case is running back, 48.0 to 30.9, and five starters in offenses implied for 25 or more, to brimley's two. Its most interesting player is Caleb Williams (17.52), who plays the Packers on Christmas. brimley starts Jordan Love and Christian Watson on the other side of that game, so the noon kickoff on Christmas will move this semifinal early.",
-      "For everyone else: #StopAsianHate projects 153.7 to Ben Football Team's 129.5, with Rhamondre Stevenson (15.07) on the bench again. Sheev projects 144.9 to God Bless Vodka's 129.6. ClutchJuice projects 102.5 to Jackie aCHANe's 77.5. Very Naughty Boys projects 106.1 to Panic Trade Project's 75.4, the widest gap of the week, because Panic's starting quarterback is Cade Klubnik, third on the Jets' depth chart, with no projection. Projections don't account for lineup changes that haven't happened yet. Four teams are still making theirs for real."
-     ]
-    }
-   ]
+   "intelNote": "Proj = the sum of Sleeper's Week 17 projections for each team's starters, as lineups stood early Thursday (data pulled 1:49 a.m. Central), before tonight's Ravens–Bengals game. Injury designations and depth charts are Sleeper's as of that pull. Vegas lines are from VegasInsider's consensus (Dec. 30), FOX Sports' bet365 board (Dec. 29) and ESPN's DraftKings lines (Dec. 30), and each spread and total is the middle of the three. VegasInsider listed only the opening line for Texans–Packers, so that line is the average of the other two (Green Bay by 3.5, total 42.0). Implied team total = (game total − spread) / 2. Last = Week 16 score. Eff = actual points as a share of optimal lineup points. Bijan Your Face 🍆💦 and Stroke The Post had Week 15 byes, but Sleeper still scored their lineups."
   },
   "tuesday": {
    "key": "tuesday",
